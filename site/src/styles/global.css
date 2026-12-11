@@ -1,43 +1,32 @@
 :root {
   color-scheme: light;
-  --page: #f9f9f9;
+  --page: #f4f4f2;
   --surface-1: #ffffff;
-  --text-primary: #191919;
+  --surface-2: #fafaf9;
+  --text-primary: #1f1f1f;
   --text-secondary: #666666;
-  --grid: #e7e7e7;
+  --grid: #ebebeb;
   --axis: #c2c2c2;
-  --border: rgba(11, 11, 11, 0.1);
+  --border: rgba(11, 11, 11, 0.09);
   --series-1: #257de0;
   --series-2: #f47230;
-  --muted-mark: #b5b5b5;
-  --accent-wash: rgba(37, 125, 224, 0.1);
+  --muted-mark: #c4c4c4;
+  --accent-wash: rgba(37, 125, 224, 0.06);
   --link: #1b64be;
+  --art-line: #b4b4b0;
+  --art-fill: #efefec;
   --font: system-ui, -apple-system, "Segoe UI", sans-serif;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --page: #0b0b0b;
-    --surface-1: #191919;
-    --text-primary: #efefef;
-    --text-secondary: #9c9c9c;
-    --grid: #303030;
-    --axis: #474747;
-    --border: rgba(255, 255, 255, 0.1);
-    --series-1: #338ced;
-    --series-2: #e76624;
-    --muted-mark: #5a5a5a;
-    --accent-wash: rgba(51, 140, 237, 0.14);
-    --link: #6aabf1;
-  }
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
 }
 
 * { box-sizing: border-box; }
 html { font-family: var(--font); background: var(--page); color: var(--text-primary); line-height: 1.5; }
-body { margin: 0; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
 a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 2px; }
 h1, h2, h3 { line-height: 1.2; font-weight: 650; }
-h1 { font-size: 2rem; margin: 0 0 0.25rem; }
+h1, h2 { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.005em; }
+h1 { font-size: 2.25rem; margin: 0 0 0.25rem; }
 h2 { font-size: 1.25rem; margin: 2.5rem 0 0.75rem; }
 h3 { font-size: 1rem; margin: 0 0 0.5rem; }
 p { margin: 0 0 1rem; }
@@ -47,17 +36,21 @@ p { margin: 0 0 1rem; }
 .small { font-size: 0.875rem; }
 
 .site-header { border-bottom: 1px solid var(--border); background: var(--surface-1); }
-.site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
-.brand { font-weight: 700; color: var(--text-primary); text-decoration: none; letter-spacing: -0.01em; }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-display); font-size: 1.125rem; font-weight: 600; color: var(--text-primary); text-decoration: none; }
+.brand-mark { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; background: var(--page); border: 1px solid var(--border); color: #3a3a3a; }
 .site-header nav a { margin-left: 20px; color: var(--text-secondary); text-decoration: none; font-size: 0.9375rem; }
 .site-header nav a:hover { color: var(--text-primary); }
 
 main { padding: 32px 0 64px; }
-.site-footer { border-top: 1px solid var(--border); padding: 24px 0 48px; font-size: 0.8125rem; color: var(--text-secondary); }
+.site-footer { border-top: 1px solid var(--border); background: var(--surface-1); padding: 28px 0 48px; font-size: 0.8125rem; color: var(--text-secondary); }
+.site-footer .wrap { display: flex; gap: 16px; align-items: flex-start; }
+.site-footer .foot-icon { flex: none; color: var(--art-line); margin-top: 2px; }
 
-.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 20px; box-shadow: 0 1px 2px rgba(0,0,0,0.03); }
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
-.tile .label { font-size: 0.8125rem; color: var(--text-secondary); }
+.tile .label { display: flex; align-items: center; gap: 8px; font-size: 0.8125rem; color: var(--text-secondary); }
+.tile .label svg { color: #8a8a86; }
 .tile .value { font-size: 1.75rem; font-weight: 600; margin: 2px 0; }
 .tile .sub { font-size: 0.8125rem; color: var(--text-secondary); }
 
@@ -69,7 +62,7 @@ main { padding: 32px 0 64px; }
 
 table { border-collapse: collapse; width: 100%; font-size: 0.9375rem; }
 th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--grid); vertical-align: middle; }
-th { font-size: 0.8125rem; font-weight: 600; color: var(--text-secondary); white-space: nowrap; }
+th { font-size: 0.8125rem; font-weight: 600; color: var(--text-secondary); white-space: nowrap; background: var(--surface-2); }
 td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
 .table-wrap { overflow-x: auto; background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; }
 .table-wrap table tr:last-child td { border-bottom: none; }
@@ -81,3 +74,6 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
 .tooltip .tt-row { display: flex; align-items: center; gap: 8px; }
 .tooltip .tt-row strong { font-variant-numeric: tabular-nums; }
 .tooltip .tt-key { width: 12px; height: 2px; border-radius: 1px; flex: none; }
+
+.section-title { display: flex; align-items: center; gap: 10px; }
+.section-title svg { color: #8a8a86; }

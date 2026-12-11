@@ -2,24 +2,45 @@
 import Base from "../layouts/Base.astro";
 import PeerStrip from "../components/PeerStrip.astro";
 import JudgeTable from "../components/JudgeTable.astro";
+import CourthouseArt from "../components/CourthouseArt.astro";
+import Icon from "../components/Icon.astro";
 import { publishedJudges } from "../lib/data";
 import { num } from "../lib/format";
 const judges = publishedJudges();
 const total = judges.reduce((s, j) => s + j.cases, 0);
 ---
 <Base title="Cook County Judge Tracker" description={`How often each Cook County felony judge sentences defendants to prison, compared with other judges handling the same charges. Based on ${num(total)} felony sentences, 2011–2024.`}>
-  <h1>Cook County felony judges, by the numbers</h1>
-  <p class="muted lede">How often does each judge send people to prison, compared with other judges hearing the same kinds of cases? These figures cover {num(total)} felony sentences handed down by {judges.length} Circuit Court of Cook County judges from 2011 to 2024.</p>
+  <section class="hero card">
+    <div class="hero-text">
+      <p class="eyebrow">Circuit Court of Cook County · Felony division</p>
+      <h1>Cook County felony judges, by the numbers</h1>
+      <p class="lede">How often does each judge send people to prison, compared with other judges hearing the same kinds of cases? These figures cover {num(total)} felony sentences handed down by {judges.length} judges from 2011 to 2024.</p>
+      <div class="hero-stats">
+        <div><strong>{judges.length}</strong><span>judges</span></div>
+        <div><strong>{num(total)}</strong><span>felony sentences</span></div>
+        <div><strong>6</strong><span>courthouses</span></div>
+      </div>
+    </div>
+    <div class="hero-art"><CourthouseArt /></div>
+  </section>
 
   <section class="card">
-    <h3>Prison sentences compared with peers</h3>
+    <h3 class="section-title"><Icon name="scales" size={18} />Prison sentences compared with peers</h3>
     <PeerStrip judges={judges} />
   </section>
 
-  <h2>All judges</h2>
+  <h2 class="section-title"><Icon name="gavel" size={22} />All judges</h2>
   <JudgeTable judges={judges} />
   <p class="callout">“vs. peers” compares a judge's prison rate with what other judges at the same courthouse imposed for the same charges, felony class and year. A filled dot means the judge sent people to prison more often than peers, a hollow dot less often, and a gray dot that the difference is within the margin of error. <a href="/methodology/">Read the methodology</a>.</p>
 </Base>
 <style>
-  .lede { font-size: 1.0625rem; max-width: 720px; margin-bottom: 24px; }
+  .hero { display: grid; grid-template-columns: 1fr 260px; gap: 32px; align-items: center; padding: 36px 40px; margin-bottom: 20px;
+    background: linear-gradient(180deg, var(--surface-1), var(--surface-2)); }
+  .eyebrow { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-secondary); margin-bottom: 10px; }
+  .lede { font-size: 1.0625rem; color: var(--text-secondary); max-width: 620px; margin: 12px 0 20px; }
+  .hero-stats { display: flex; gap: 32px; flex-wrap: wrap; }
+  .hero-stats div { display: flex; flex-direction: column; }
+  .hero-stats strong { font-size: 1.5rem; font-weight: 600; }
+  .hero-stats span { font-size: 0.8125rem; color: var(--text-secondary); }
+  @media (max-width: 760px) { .hero { grid-template-columns: 1fr; padding: 24px; } .hero-art { display: none; } }
 </style>

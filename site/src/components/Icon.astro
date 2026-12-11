@@ -1,0 +1,31 @@
+---
+// Simple line icons on a 24px grid, drawn in currentColor.
+interface Props { name: "scales" | "gavel" | "columns" | "clock" | "bars" | "search"; size?: number; class?: string }
+const { name, size = 20, class: cls } = Astro.props;
+---
+<svg class={cls} width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  {name === "scales" && <>
+    <path d="M12 3v18M8 21h8M5 7h14" />
+    <circle cx="12" cy="4.5" r="1.2" />
+    <path d="M5 7l-3 6M5 7l3 6M2 13h6a3 3 0 0 1-6 0zM19 7l-3 6M19 7l3 6M16 13h6a3 3 0 0 1-6 0z" />
+  </>}
+  {name === "gavel" && <>
+    <path d="M13 2l9 9-3 3-9-9z" />
+    <path d="M14.5 9.5L4 20M3 22h9" />
+  </>}
+  {name === "columns" && <>
+    <path d="M3 9l9-5 9 5zM4 11h16M6 11v7M10 11v7M14 11v7M18 11v7M4 19h16M3 21h18" />
+  </>}
+  {name === "clock" && <>
+    <circle cx="12" cy="12" r="9" />
+    <path d="M12 7v5l3 2" />
+  </>}
+  {name === "bars" && <>
+    <rect x="4" y="3" width="16" height="18" rx="1.5" />
+    <path d="M8.5 3v18M12 3v18M15.5 3v18" />
+  </>}
+  {name === "search" && <>
+    <circle cx="11" cy="11" r="7" />
+    <path d="M20 20l-4-4" />
+  </>}
+</svg>

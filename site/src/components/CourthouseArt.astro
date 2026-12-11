@@ -1,0 +1,26 @@
+---
+// Decorative courthouse line drawing for the home page hero.
+---
+<svg class="courthouse-art" viewBox="0 0 240 172" fill="none" aria-hidden="true">
+  <g stroke="var(--art-line)" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M20 60L120 16l100 44z" fill="var(--art-fill)" />
+    <path d="M44 56l76-33 76 33" />
+    <circle cx="120" cy="44" r="7" fill="var(--surface-1)" />
+    <path d="M115 41.5h10M120 39.5v7.5M117.5 47h5M115 41.5l-1.6 3.2h3.2zM125 41.5l-1.6 3.2h3.2z" stroke-width="1" />
+    <rect x="24" y="60" width="192" height="12" fill="var(--surface-1)" />
+    {[44, 74, 104, 136, 166, 196].map((x) => (
+      <g>
+        <rect x={x - 9} y="72" width="18" height="5" fill="var(--art-fill)" />
+        <rect x={x - 6} y="77" width="12" height="56" fill="var(--surface-1)" />
+        <path d={`M${x - 2} 81v48M${x + 2} 81v48`} stroke-width="0.8" />
+        <rect x={x - 9} y="133" width="18" height="5" fill="var(--art-fill)" />
+      </g>
+    ))}
+    <rect x="16" y="140" width="208" height="8" fill="var(--surface-1)" />
+    <rect x="8" y="148" width="224" height="8" fill="var(--art-fill)" />
+    <rect x="0" y="156" width="240" height="8" fill="var(--surface-1)" />
+  </g>
+</svg>
+<style>
+  .courthouse-art { width: 100%; max-width: 260px; height: auto; display: block; }
+</style>

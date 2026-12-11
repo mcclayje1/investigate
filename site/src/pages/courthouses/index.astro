@@ -1,6 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import { allCourthouses, publishedJudges } from "../../lib/data";
+import Icon from "../../components/Icon.astro";
 import { num, pct } from "../../lib/format";
 const judges = publishedJudges();
 const rows = allCourthouses().map((c) => {
@@ -16,9 +17,14 @@ const rows = allCourthouses().map((c) => {
     <table>
       <thead><tr><th>Courthouse</th><th>Address</th><th class="n">Judges</th><th class="n">Felony sentences</th><th class="n">To prison</th></tr></thead>
       <tbody>{rows.map((r) => (
-        <tr><td><a href={`/courthouses/${r.c.slug}/`}>{r.c.name}</a></td><td class="muted">{r.c.address}</td>
+        <tr><td><span class="ch-name"><Icon name="columns" size={18} /><a href={`/courthouses/${r.c.slug}/`}>{r.c.name}</a></span></td><td class="muted">{r.c.address}</td>
           <td class="n">{r.n}</td><td class="n">{num(r.cases)}</td><td class="n">{pct(r.prison)}</td></tr>
       ))}</tbody>
     </table>
   </div>
 </Base>
+
+<style>
+  .ch-name { display: inline-flex; align-items: center; gap: 10px; }
+  .ch-name :global(svg) { color: #8a8a86; flex: none; }
+</style>
