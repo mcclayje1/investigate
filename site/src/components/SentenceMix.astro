@@ -1,0 +1,47 @@
+---
+// Tall segmented bars: how this judge's sentences split by type, vs. peers with the same caseload.
+import type { MixRow } from "../lib/data";
+import { pct } from "../lib/format";
+interface Props { rows: MixRow[] }
+const ORDER = ["Prison", "Probation", "County jail", "Boot camp", "Other"];
+const INK: Record<string, string> = { "Boot camp": "#0b0b0b" }; // yellow fill takes dark text
+const rows = ORDER.map((g, i) => {
+  const r = Astro.props.rows.find((x) => x.sgroup === g);
+  return { g, slot: i + 1, share: r?.share ?? 0, expected: r?.expected ?? 0 };
+});
+const bars = [
+  { label: "This judge", key: "share" as const },
+  { label: "Peers, same caseload", key: "expected" as const },
+];
+---
+<div class="mix viz-cat">
+  {bars.map((b) => (
+    <div class="bar-row">
+      <div class="bar-label small">{b.label}</div>
+      <div class="bar" role="img" aria-label={`${b.label}: ${rows.map((r) => `${r.g} ${pct(r[b.key])}`).join(", ")}`}>
+        {rows.filter((r) => r[b.key] > 0.0005).map((r) => (
+          <div class="seg" style={`flex-basis:${r[b.key] * 100}%; background: var(--cat-${r.slot}); color: ${INK[r.g] ?? "#fff"}`}
+               title={`${r.g}: ${pct(r[b.key], 1)}`} tabindex="0">
+            {r[b.key] >= 0.07 && <span>{pct(r[b.key])}</span>}
+          </div>
+        ))}
+      </div>
+    </div>
+  ))}
+  <table class="mix-table">
+    <thead><tr><th>Sentence</th><th class="n">This judge</th><th class="n">Peers</th></tr></thead>
+    <tbody>{rows.map((r) => (
+      <tr><td><i class="key" style={`background: var(--cat-${r.slot})`}></i>{r.g}</td><td class="n">{pct(r.share, 1)}</td><td class="n">{pct(r.expected, 1)}</td></tr>
+    ))}</tbody>
+  </table>
+</div>
+<style>
+  .bar-row { display: grid; grid-template-columns: 150px 1fr; gap: 12px; align-items: center; margin-bottom: 10px; }
+  .bar-label { color: var(--text-secondary); }
+  .bar { display: flex; gap: 2px; height: 28px; }
+  .seg { border-radius: 4px; display: flex; align-items: center; padding-left: 8px; font-size: 0.8125rem; font-weight: 600; overflow: visible; white-space: nowrap; min-width: 3px; }
+  .seg:hover, .seg:focus-visible { filter: brightness(1.08); outline: none; }
+  .mix-table { margin-top: 16px; max-width: 460px; }
+  .key { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 8px; vertical-align: -1px; }
+  @media (max-width: 600px) { .bar-row { grid-template-columns: 1fr; gap: 4px; } }
+</style>

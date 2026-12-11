@@ -6,16 +6,16 @@
  "main_courthouse": "Maywood Courthouse",
  "prison_rate": 0.3379501385041551,
  "prison_rate_cmp": 0.3384146341463415,
- "expected_prison_rate": 0.3434680174515878,
- "prison_se": 0.021573427226589163,
+ "expected_prison_rate": 0.34346801745158767,
+ "prison_se": 0.02157342722658916,
  "cmp_cases": 328,
  "median_prison_months": 36.0,
- "length_ratio": 0.9759078588705932,
+ "length_ratio": 0.9759078588705933,
  "length_cases": 100,
  "trial_share": 0.030470914127423823,
  "specialty_court_share": 0.013850415512465374,
- "prison_diff_pp": -0.5053383305246295,
- "prison_diff_ci95_pp": 4.228391736411476,
+ "prison_diff_pp": -0.5053383305246184,
+ "prison_diff_ci95_pp": 4.228391736411475,
  "n_black": 154.0,
  "n_white": 49.0,
  "n_hispanic": 113.0,
@@ -68,7 +68,7 @@
    "year": 2021,
    "cases": 169,
    "prison_rate": 0.34911242603550297,
-   "expected": 0.3549446910439435
+   "expected": 0.35494469104394355
   },
   {
    "year": 2022,
@@ -88,7 +88,7 @@
    "offense": "Aggravated DUI",
    "cases": 56,
    "prison_rate": 0.125,
-   "expected": 0.21751589301852797,
+   "expected": 0.21751589301852808,
    "median_prison_months": 12.0
   },
   {
@@ -102,7 +102,7 @@
    "offense": "Narcotics",
    "cases": 42,
    "prison_rate": 0.38095238095238093,
-   "expected": 0.37490901001425053,
+   "expected": 0.37490901001425037,
    "median_prison_months": 72.0
   },
   {
@@ -116,8 +116,15 @@
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 26,
    "prison_rate": 0.15384615384615385,
-   "expected": 0.36698627908513687,
+   "expected": 0.3669862790851367,
    "median_prison_months": 24.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 12,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.6388888888888888,
+   "median_prison_months": 48.0
   },
   {
    "offense": "Sex Crimes",
@@ -127,17 +134,10 @@
    "median_prison_months": 78.0
   },
   {
-   "offense": "Residential Burglary",
-   "cases": 12,
-   "prison_rate": 0.6666666666666666,
-   "expected": 0.638888888888889,
-   "median_prison_months": 48.0
-  },
-  {
    "offense": "Retail Theft",
    "cases": 12,
    "prison_rate": 0.5,
-   "expected": 0.18295910916392846,
+   "expected": 0.18295910916392844,
    "median_prison_months": 15.0
   },
   {
@@ -188,6 +188,105 @@
    "prison_rate": 0.0,
    "expected": 0.1435294117647059,
    "median_prison_months": null
+  }
+ ],
+ "sentence_mix": [
+  {
+   "sgroup": "Probation",
+   "share": 0.5346260387811634,
+   "expected": 0.5387137075053565
+  },
+  {
+   "sgroup": "Prison",
+   "share": 0.3379501385041551,
+   "expected": 0.34346801745158795
+  },
+  {
+   "sgroup": "County jail",
+   "share": 0.10803324099722991,
+   "expected": 0.0980615583932192
+  },
+  {
+   "sgroup": "Other",
+   "share": 0.019390581717451522,
+   "expected": 0.01975671664983641
+  },
+  {
+   "sgroup": "Boot camp",
+   "share": 0.0,
+   "expected": 0.0
+  }
+ ],
+ "by_class": [
+  {
+   "cls": "X",
+   "n": 25.0,
+   "prison_rate": 0.68,
+   "p25": 72.0,
+   "med": 84.0,
+   "p75": 96.0,
+   "prison_n": 17.0,
+   "peer_med": 96.0,
+   "statutory_years": [
+    6,
+    30
+   ]
+  },
+  {
+   "cls": "1",
+   "n": 24.0,
+   "prison_rate": 0.5833333333333334,
+   "p25": 48.0,
+   "med": 60.0,
+   "p75": 72.0,
+   "prison_n": 14.0,
+   "peer_med": 72.0,
+   "statutory_years": [
+    4,
+    15
+   ]
+  },
+  {
+   "cls": "2",
+   "n": 78.0,
+   "prison_rate": 0.2692307692307692,
+   "p25": 36.0,
+   "med": 36.0,
+   "p75": 48.0,
+   "prison_n": 21.0,
+   "peer_med": 48.0,
+   "statutory_years": [
+    3,
+    7
+   ]
+  },
+  {
+   "cls": "3",
+   "n": 80.0,
+   "prison_rate": 0.475,
+   "p25": 24.0,
+   "med": 24.0,
+   "p75": 24.0,
+   "prison_n": 38.0,
+   "peer_med": 24.0,
+   "statutory_years": [
+    2,
+    5
+   ]
+  },
+  {
+   "cls": "4",
+   "n": 154.0,
+   "prison_rate": 0.2077922077922078,
+   "p25": 12.0,
+   "med": 12.0,
+   "p75": 24.0,
+   "prison_n": 32.0,
+   "peer_med": 12.0,
+   "statutory_years": [
+    1,
+    3
+   ]
   }
  ]
 }

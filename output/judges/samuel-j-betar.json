@@ -10,7 +10,7 @@
  "prison_se": 0.02078503617485132,
  "cmp_cases": 326,
  "median_prison_months": 24.0,
- "length_ratio": 0.9829385793814731,
+ "length_ratio": 0.982938579381473,
  "length_cases": 101,
  "trial_share": 0.0463768115942029,
  "specialty_court_share": 0.028985507246376812,
@@ -20,7 +20,7 @@
  "n_white": 115.0,
  "n_hispanic": 111.0,
  "black_white_gap_pp": 10.32873855061528,
- "hispanic_white_gap_pp": -0.3630070941688199,
+ "hispanic_white_gap_pp": -0.3630070941688185,
  "bench_decisions": 11.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
@@ -32,7 +32,7 @@
    "year": 2018,
    "cases": 10,
    "prison_rate": 0.5,
-   "expected": 0.2348765432098765
+   "expected": 0.23487654320987655
   },
   {
    "year": 2019,
@@ -50,7 +50,7 @@
    "year": 2021,
    "cases": 84,
    "prison_rate": 0.40476190476190477,
-   "expected": 0.3136005477777629
+   "expected": 0.31360054777776286
   },
   {
    "year": 2022,
@@ -97,7 +97,7 @@
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 25,
    "prison_rate": 0.56,
-   "expected": 0.5826349206349206,
+   "expected": 0.5826349206349207,
    "median_prison_months": 24.0
   },
   {
@@ -146,22 +146,15 @@
    "offense": "Domestic Battery",
    "cases": 10,
    "prison_rate": 0.4,
-   "expected": 0.30952380952380953,
+   "expected": 0.3095238095238095,
    "median_prison_months": 36.0
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 9,
    "prison_rate": 0.3333333333333333,
-   "expected": 0.44475308641975303,
+   "expected": 0.44475308641975314,
    "median_prison_months": 36.0
-  },
-  {
-   "offense": "Other Offense",
-   "cases": 8,
-   "prison_rate": 0.125,
-   "expected": 0.3816326530612245,
-   "median_prison_months": 18.0
   },
   {
    "offense": "Identity Theft",
@@ -171,11 +164,117 @@
    "median_prison_months": 36.0
   },
   {
+   "offense": "Other Offense",
+   "cases": 8,
+   "prison_rate": 0.125,
+   "expected": 0.38163265306122446,
+   "median_prison_months": 18.0
+  },
+  {
    "offense": "Aggravated Fleeing and Eluding",
    "cases": 7,
    "prison_rate": 0.5714285714285714,
    "expected": 0.12244897959183673,
    "median_prison_months": 12.0
+  }
+ ],
+ "sentence_mix": [
+  {
+   "sgroup": "Probation",
+   "share": 0.6173913043478261,
+   "expected": 0.7103723533873061
+  },
+  {
+   "sgroup": "Prison",
+   "share": 0.34782608695652173,
+   "expected": 0.28091278176550377
+  },
+  {
+   "sgroup": "Other",
+   "share": 0.02318840579710145,
+   "expected": 0.00466910129222378
+  },
+  {
+   "sgroup": "County jail",
+   "share": 0.011594202898550725,
+   "expected": 0.004045763554966009
+  },
+  {
+   "sgroup": "Boot camp",
+   "share": 0.0,
+   "expected": 0.0
+  }
+ ],
+ "by_class": [
+  {
+   "cls": "X",
+   "n": 5.0,
+   "prison_rate": 0.8,
+   "p25": 72.0,
+   "med": 84.0,
+   "p75": 117.0,
+   "prison_n": 4.0,
+   "peer_med": 108.0,
+   "statutory_years": [
+    6,
+    30
+   ]
+  },
+  {
+   "cls": "1",
+   "n": 12.0,
+   "prison_rate": 0.4166666666666667,
+   "p25": 48.0,
+   "med": 60.0,
+   "p75": 72.0,
+   "prison_n": 5.0,
+   "peer_med": 60.0,
+   "statutory_years": [
+    4,
+    15
+   ]
+  },
+  {
+   "cls": "2",
+   "n": 95.0,
+   "prison_rate": 0.4,
+   "p25": 36.0,
+   "med": 36.0,
+   "p75": 36.0,
+   "prison_n": 38.0,
+   "peer_med": 36.0,
+   "statutory_years": [
+    3,
+    7
+   ]
+  },
+  {
+   "cls": "3",
+   "n": 81.0,
+   "prison_rate": 0.24691358024691357,
+   "p25": 24.0,
+   "med": 24.0,
+   "p75": 36.0,
+   "prison_n": 20.0,
+   "peer_med": 24.0,
+   "statutory_years": [
+    2,
+    5
+   ]
+  },
+  {
+   "cls": "4",
+   "n": 152.0,
+   "prison_rate": 0.34868421052631576,
+   "p25": 12.0,
+   "med": 12.0,
+   "p75": 14.0,
+   "prison_n": 53.0,
+   "peer_med": 12.0,
+   "statutory_years": [
+    1,
+    3
+   ]
   }
  ]
 }

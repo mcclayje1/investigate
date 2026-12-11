@@ -6,21 +6,21 @@
  "main_courthouse": "Rolling Meadows Courthouse",
  "prison_rate": 0.42063492063492064,
  "prison_rate_cmp": 0.4025423728813559,
- "expected_prison_rate": 0.4622970730507652,
- "prison_se": 0.02758212840408685,
+ "expected_prison_rate": 0.4622970730507656,
+ "prison_se": 0.027582128404086845,
  "cmp_cases": 236,
  "median_prison_months": 36.0,
- "length_ratio": 1.0918907901104795,
+ "length_ratio": 1.0918907901104793,
  "length_cases": 94,
  "trial_share": 0.023809523809523808,
  "specialty_court_share": 0.0,
- "prison_diff_pp": -5.975470016940926,
- "prison_diff_ci95_pp": 5.406097167201023,
+ "prison_diff_pp": -5.97547001694097,
+ "prison_diff_ci95_pp": 5.406097167201022,
  "n_black": 44.0,
  "n_white": 110.0,
  "n_hispanic": 74.0,
  "black_white_gap_pp": null,
- "hispanic_white_gap_pp": -8.08970216838012,
+ "hispanic_white_gap_pp": -8.089702168380121,
  "bench_decisions": 6.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
@@ -32,7 +32,7 @@
    "year": 2011,
    "cases": 252,
    "prison_rate": 0.42063492063492064,
-   "expected": 0.4622970730507652
+   "expected": 0.4622970730507656
   }
  ],
  "by_offense": [
@@ -40,14 +40,14 @@
    "offense": "Narcotics",
    "cases": 43,
    "prison_rate": 0.4186046511627907,
-   "expected": 0.31811878323506215,
+   "expected": 0.31811878323506226,
    "median_prison_months": 36.0
   },
   {
    "offense": "Burglary",
    "cases": 41,
    "prison_rate": 0.14634146341463414,
-   "expected": 0.3103448275862067,
+   "expected": 0.31034482758620685,
    "median_prison_months": 42.0
   },
   {
@@ -68,7 +68,7 @@
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 17,
    "prison_rate": 0.47058823529411764,
-   "expected": 0.6315789473684211,
+   "expected": 0.631578947368421,
    "median_prison_months": 12.0
   },
   {
@@ -107,6 +107,13 @@
    "median_prison_months": 24.0
   },
   {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 5,
+   "prison_rate": 0.8,
+   "expected": 1.0,
+   "median_prison_months": 24.0
+  },
+  {
    "offense": "Aggravated Fleeing and Eluding",
    "cases": 5,
    "prison_rate": 0.6,
@@ -114,9 +121,9 @@
    "median_prison_months": 36.0
   },
   {
-   "offense": "UUW - Unlawful Use of Weapon",
-   "cases": 5,
-   "prison_rate": 0.8,
+   "offense": "Credit Card Cases",
+   "cases": 4,
+   "prison_rate": 0.25,
    "expected": 1.0,
    "median_prison_months": 24.0
   },
@@ -128,18 +135,110 @@
    "median_prison_months": 12.0
   },
   {
-   "offense": "Credit Card Cases",
-   "cases": 4,
-   "prison_rate": 0.25,
-   "expected": 1.0,
-   "median_prison_months": 24.0
-  },
-  {
    "offense": "Other Offense",
    "cases": 3,
    "prison_rate": 0.0,
    "expected": 0.25,
    "median_prison_months": null
+  }
+ ],
+ "sentence_mix": [
+  {
+   "sgroup": "Probation",
+   "share": 0.5674603174603174,
+   "expected": 0.4276963239618425
+  },
+  {
+   "sgroup": "Prison",
+   "share": 0.42063492063492064,
+   "expected": 0.462297073050766
+  },
+  {
+   "sgroup": "Boot camp",
+   "share": 0.011904761904761904,
+   "expected": 0.09501996906765359
+  },
+  {
+   "sgroup": "Other",
+   "share": 0.0,
+   "expected": 0.004257465286877052
+  },
+  {
+   "sgroup": "County jail",
+   "share": 0.0,
+   "expected": 0.01072916863286104
+  }
+ ],
+ "by_class": [
+  {
+   "cls": "X",
+   "n": 7.0,
+   "prison_rate": 1.0,
+   "p25": 96.0,
+   "med": 102.0,
+   "p75": 117.0,
+   "prison_n": 7.0,
+   "peer_med": 108.0,
+   "statutory_years": [
+    6,
+    30
+   ]
+  },
+  {
+   "cls": "1",
+   "n": 19.0,
+   "prison_rate": 0.6842105263157895,
+   "p25": 48.0,
+   "med": 48.0,
+   "p75": 48.0,
+   "prison_n": 13.0,
+   "peer_med": 60.0,
+   "statutory_years": [
+    4,
+    15
+   ]
+  },
+  {
+   "cls": "2",
+   "n": 81.0,
+   "prison_rate": 0.2962962962962963,
+   "p25": 36.0,
+   "med": 36.0,
+   "p75": 60.0,
+   "prison_n": 24.0,
+   "peer_med": 36.0,
+   "statutory_years": [
+    3,
+    7
+   ]
+  },
+  {
+   "cls": "3",
+   "n": 45.0,
+   "prison_rate": 0.4666666666666667,
+   "p25": 24.0,
+   "med": 30.0,
+   "p75": 48.0,
+   "prison_n": 21.0,
+   "peer_med": 24.0,
+   "statutory_years": [
+    2,
+    5
+   ]
+  },
+  {
+   "cls": "4",
+   "n": 100.0,
+   "prison_rate": 0.41,
+   "p25": 12.0,
+   "med": 12.0,
+   "p75": 24.0,
+   "prison_n": 41.0,
+   "peer_med": 12.0,
+   "statutory_years": [
+    1,
+    3
+   ]
   }
  ]
 }

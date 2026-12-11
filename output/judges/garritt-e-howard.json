@@ -6,21 +6,21 @@
  "main_courthouse": "Skokie Courthouse",
  "prison_rate": 0.49025069637883006,
  "prison_rate_cmp": 0.48946360153256707,
- "expected_prison_rate": 0.5340471691419926,
- "prison_se": 0.013704345495601856,
+ "expected_prison_rate": 0.534047169141992,
+ "prison_se": 0.013704345495601868,
  "cmp_cases": 1044,
  "median_prison_months": 48.0,
  "length_ratio": 1.064227251066106,
  "length_cases": 501,
  "trial_share": 0.029712163416898793,
  "specialty_court_share": 0.02042711234911792,
- "prison_diff_pp": -4.45835676094255,
- "prison_diff_ci95_pp": 2.6860517171379636,
+ "prison_diff_pp": -4.458356760942495,
+ "prison_diff_ci95_pp": 2.686051717137966,
  "n_black": 390.0,
  "n_white": 400.0,
  "n_hispanic": 210.0,
  "black_white_gap_pp": 14.964926697122033,
- "hispanic_white_gap_pp": -4.789070298546329,
+ "hispanic_white_gap_pp": -4.789070298546333,
  "bench_decisions": 85.0,
  "bench_acquittal_rate": 0.6588235294117647,
  "expected_bench_acquittal_rate": 0.572107319405087,
@@ -32,7 +32,7 @@
    "year": 2011,
    "cases": 276,
    "prison_rate": 0.5072463768115942,
-   "expected": 0.5424983879254792
+   "expected": 0.5424983879254788
   },
   {
    "year": 2012,
@@ -44,13 +44,13 @@
    "year": 2013,
    "cases": 373,
    "prison_rate": 0.48257372654155495,
-   "expected": 0.5256512251563145
+   "expected": 0.5256512251563144
   },
   {
    "year": 2014,
    "cases": 162,
    "prison_rate": 0.5061728395061729,
-   "expected": 0.49678628422413346
+   "expected": 0.4967862842241339
   }
  ],
  "by_offense": [
@@ -58,14 +58,14 @@
    "offense": "Narcotics",
    "cases": 158,
    "prison_rate": 0.3924050632911392,
-   "expected": 0.476593146847013,
+   "expected": 0.4765931468470132,
    "median_prison_months": 33.0
   },
   {
    "offense": "Burglary",
    "cases": 133,
    "prison_rate": 0.5864661654135338,
-   "expected": 0.61697244751336,
+   "expected": 0.6169724475133606,
    "median_prison_months": 60.0
   },
   {
@@ -79,7 +79,7 @@
    "offense": "Aggravated DUI",
    "cases": 123,
    "prison_rate": 0.21951219512195122,
-   "expected": 0.2632527644399897,
+   "expected": 0.26325276443998996,
    "median_prison_months": 36.0
   },
   {
@@ -100,21 +100,28 @@
    "offense": "Theft",
    "cases": 62,
    "prison_rate": 0.5806451612903226,
-   "expected": 0.48547879003083844,
+   "expected": 0.4854787900308383,
    "median_prison_months": 48.0
   },
   {
    "offense": "Identity Theft",
    "cases": 49,
    "prison_rate": 0.30612244897959184,
-   "expected": 0.2752525252525253,
+   "expected": 0.27525252525252536,
    "median_prison_months": 48.0
   },
   {
    "offense": "Forgery",
    "cases": 30,
    "prison_rate": 0.4666666666666667,
-   "expected": 0.4325834193326454,
+   "expected": 0.4325834193326452,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 25,
+   "prison_rate": 0.6,
+   "expected": 0.6900723246247543,
    "median_prison_months": 36.0
   },
   {
@@ -123,13 +130,6 @@
    "prison_rate": 0.6,
    "expected": 0.5458665808665809,
    "median_prison_months": 15.0
-  },
-  {
-   "offense": "UUW - Unlawful Use of Weapon",
-   "cases": 25,
-   "prison_rate": 0.6,
-   "expected": 0.6900723246247543,
-   "median_prison_months": 36.0
   },
   {
    "offense": "Other Offense",
@@ -142,14 +142,14 @@
    "offense": "Aggravated Battery",
    "cases": 20,
    "prison_rate": 0.3,
-   "expected": 0.5044563279857397,
+   "expected": 0.5044563279857398,
    "median_prison_months": 30.0
   },
   {
    "offense": "Robbery",
    "cases": 19,
    "prison_rate": 0.47368421052631576,
-   "expected": 0.6791051440819241,
+   "expected": 0.6791051440819242,
    "median_prison_months": 48.0
   },
   {
@@ -158,6 +158,105 @@
    "prison_rate": 0.9444444444444444,
    "expected": 1.0,
    "median_prison_months": 120.0
+  }
+ ],
+ "sentence_mix": [
+  {
+   "sgroup": "Prison",
+   "share": 0.49025069637883006,
+   "expected": 0.5340471691419927
+  },
+  {
+   "sgroup": "Probation",
+   "share": 0.479108635097493,
+   "expected": 0.4472796028721831
+  },
+  {
+   "sgroup": "County jail",
+   "share": 0.012999071494893221,
+   "expected": 0.002164496139762417
+  },
+  {
+   "sgroup": "Boot camp",
+   "share": 0.009285051067780872,
+   "expected": 0.012694909845201852
+  },
+  {
+   "sgroup": "Other",
+   "share": 0.008356545961002786,
+   "expected": 0.003813822000859805
+  }
+ ],
+ "by_class": [
+  {
+   "cls": "X",
+   "n": 40.0,
+   "prison_rate": 0.95,
+   "p25": 72.0,
+   "med": 120.0,
+   "p75": 180.0,
+   "prison_n": 38.0,
+   "peer_med": 108.0,
+   "statutory_years": [
+    6,
+    30
+   ]
+  },
+  {
+   "cls": "1",
+   "n": 128.0,
+   "prison_rate": 0.7109375,
+   "p25": 48.0,
+   "med": 60.0,
+   "p75": 72.0,
+   "prison_n": 91.0,
+   "peer_med": 72.0,
+   "statutory_years": [
+    4,
+    15
+   ]
+  },
+  {
+   "cls": "2",
+   "n": 281.0,
+   "prison_rate": 0.505338078291815,
+   "p25": 36.0,
+   "med": 48.0,
+   "p75": 72.0,
+   "prison_n": 142.0,
+   "peer_med": 42.0,
+   "statutory_years": [
+    3,
+    7
+   ]
+  },
+  {
+   "cls": "3",
+   "n": 252.0,
+   "prison_rate": 0.3888888888888889,
+   "p25": 24.0,
+   "med": 36.0,
+   "p75": 48.0,
+   "prison_n": 98.0,
+   "peer_med": 24.0,
+   "statutory_years": [
+    2,
+    5
+   ]
+  },
+  {
+   "cls": "4",
+   "n": 376.0,
+   "prison_rate": 0.4228723404255319,
+   "p25": 12.0,
+   "med": 18.0,
+   "p75": 24.0,
+   "prison_n": 158.0,
+   "peer_med": 12.0,
+   "statutory_years": [
+    1,
+    3
+   ]
   }
  ]
 }

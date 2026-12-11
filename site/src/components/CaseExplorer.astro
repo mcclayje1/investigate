@@ -1,0 +1,133 @@
+---
+// Filterable, paginated list of a judge's individual felony sentences. Rows load from /data/cases/<slug>.json.
+interface Props { slug: string; judge: string; total: number }
+const { slug, judge, total } = Astro.props;
+---
+<div class="explorer" data-src={`/data/cases/${slug}.json`} data-judge={judge}>
+  <div class="filters">
+    <input type="search" class="f-q" placeholder="Search charges" aria-label="Search charges" />
+    <select class="f-offense" aria-label="Offense"><option value="">All offenses</option></select>
+    <select class="f-class" aria-label="Felony class"><option value="">All classes</option></select>
+    <select class="f-sentence" aria-label="Sentence"><option value="">All sentences</option></select>
+    <select class="f-year" aria-label="Year"><option value="">All years</option></select>
+  </div>
+  <div class="summary small muted" aria-live="polite">Loading {total.toLocaleString("en-US")} sentences…</div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr>
+        <th>Date</th><th>Charge</th><th>Class</th><th>Outcome</th><th>Sentence</th><th class="n">Term</th><th>Courthouse</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <div class="pager small">
+    <button class="prev" type="button">← Newer</button>
+    <span class="page muted"></span>
+    <button class="next" type="button">Older →</button>
+    <button class="csv" type="button">Download CSV</button>
+  </div>
+</div>
+
+<style>
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+  .filters input, .filters select { font: inherit; font-size: 0.875rem; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-1); color: var(--text-primary); }
+  .filters input { flex: 1 1 220px; }
+  .filters select { max-width: 220px; }
+  .summary { margin-bottom: 8px; }
+  .pager { display: flex; align-items: center; gap: 12px; margin-top: 10px; }
+  .pager button { font: inherit; padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-1); color: var(--text-primary); cursor: pointer; }
+  .pager button:disabled { opacity: 0.4; cursor: default; }
+  .pager .csv { margin-left: auto; }
+  :global(.explorer td.charge) { max-width: 380px; }
+  :global(.explorer td.nowrap) { white-space: nowrap; }
+  :global(.explorer td .cat) { display: block; font-size: 0.75rem; color: var(--text-secondary); }
+</style>
+
+<script>
+  const PAGE = 25;
+  for (const root of document.querySelectorAll<HTMLElement>(".explorer")) {
+    const $ = <T extends Element>(s: string) => root.querySelector<T>(s)!;
+    const tbody = $<HTMLTableSectionElement>("tbody");
+    const summary = $<HTMLElement>(".summary");
+    const q = $<HTMLInputElement>(".f-q");
+    const selects = {
+      offense: $<HTMLSelectElement>(".f-offense"),
+      class: $<HTMLSelectElement>(".f-class"),
+      sentence: $<HTMLSelectElement>(".f-sentence"),
+      year: $<HTMLSelectElement>(".f-year"),
+    };
+    let rows: string[][] = [], cols: string[] = [], filtered: string[][] = [], page = 0;
+    const ix = (c: string) => cols.indexOf(c);
+
+    const fill = (sel: HTMLSelectElement, values: string[]) => {
+      for (const v of values) {
+        const o = document.createElement("option");
+        o.value = v; o.textContent = sel === selects.class ? `Class ${v}` : v;
+        sel.append(o);
+      }
+    };
+    const uniq = (i: number, sort = (a: string, b: string) => a.localeCompare(b)) =>
+      [...new Set(rows.map((r) => r[i]).filter(Boolean))].sort(sort);
+
+    const render = () => {
+      const start = page * PAGE;
+      const pageRows = filtered.slice(start, start + PAGE);
+      tbody.replaceChildren(...pageRows.map((r) => {
+        const tr = document.createElement("tr");
+        const cell = (text: string, cls = "") => { const td = document.createElement("td"); td.textContent = text; if (cls) td.className = cls; return td; };
+        const charge = cell(r[ix("charge")], "charge");
+        if (r[ix("offense")].toLowerCase() !== r[ix("charge")].toLowerCase()) {
+          const cat = document.createElement("span"); cat.className = "cat"; cat.textContent = r[ix("offense")];
+          charge.append(cat);
+        }
+        tr.append(cell(r[ix("date")], "nowrap"), charge, cell(r[ix("class")]), cell(r[ix("how")], "nowrap"),
+                  cell(r[ix("sentence")]), cell(r[ix("term")], "n nowrap"), cell(r[ix("courthouse")], "muted nowrap small"));
+        return tr;
+      }));
+      const prisonN = filtered.filter((r) => r[ix("sentence")] === "Prison").length;
+      summary.textContent = filtered.length
+        ? `${filtered.length.toLocaleString("en-US")} of ${rows.length.toLocaleString("en-US")} sentences · ${Math.round((prisonN / filtered.length) * 100)}% to prison`
+        : "No sentences match these filters.";
+      const pages = Math.max(1, Math.ceil(filtered.length / PAGE));
+      $<HTMLElement>(".page").textContent = `Page ${page + 1} of ${pages}`;
+      $<HTMLButtonElement>(".prev").disabled = page === 0;
+      $<HTMLButtonElement>(".next").disabled = page >= pages - 1;
+    };
+
+    const apply = () => {
+      const term = q.value.trim().toLowerCase();
+      const v = Object.fromEntries(Object.entries(selects).map(([k, s]) => [k, s.value]));
+      filtered = rows.filter((r) =>
+        (!term || r[ix("charge")].toLowerCase().includes(term) || r[ix("offense")].toLowerCase().includes(term)) &&
+        (!v.offense || r[ix("offense")] === v.offense) &&
+        (!v.class || r[ix("class")] === v.class) &&
+        (!v.sentence || r[ix("sentence")] === v.sentence) &&
+        (!v.year || r[ix("date")].startsWith(v.year)));
+      page = 0;
+      render();
+    };
+
+    fetch(root.dataset.src!).then((r) => r.json()).then((data) => {
+      cols = data.columns; rows = data.rows.map((r: (string | null)[]) => r.map((x) => x ?? ""));
+      fill(selects.offense, uniq(ix("offense")));
+      fill(selects.class, uniq(ix("class"), (a, b) => "X1234".indexOf(a) - "X1234".indexOf(b)));
+      fill(selects.sentence, uniq(ix("sentence")));
+      fill(selects.year, [...new Set(rows.map((r) => r[ix("date")].slice(0, 4)))].sort().reverse());
+      apply();
+    }).catch(() => { summary.textContent = "Couldn't load the sentence list."; });
+
+    q.addEventListener("input", apply);
+    Object.values(selects).forEach((s) => s.addEventListener("change", apply));
+    $<HTMLButtonElement>(".prev").addEventListener("click", () => { page--; render(); });
+    $<HTMLButtonElement>(".next").addEventListener("click", () => { page++; render(); });
+    $<HTMLButtonElement>(".csv").addEventListener("click", () => {
+      const esc = (s: string) => (/[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s);
+      const csv = [cols, ...filtered].map((r) => r.map(esc).join(",")).join("\n");
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
+      a.download = `${root.dataset.judge!.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-sentences.csv`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+  }
+</script>

@@ -6,16 +6,16 @@
  "main_courthouse": "Maywood Courthouse",
  "prison_rate": 0.29777777777777775,
  "prison_rate_cmp": 0.2972972972972973,
- "expected_prison_rate": 0.31503106151601534,
- "prison_se": 0.029257588926903458,
+ "expected_prison_rate": 0.31503106151601556,
+ "prison_se": 0.02925758892690345,
  "cmp_cases": 222,
  "median_prison_months": 18.0,
- "length_ratio": 1.061880972438086,
+ "length_ratio": 1.0618809724380864,
  "length_cases": 66,
  "trial_share": 0.008888888888888889,
  "specialty_court_share": 0.0,
- "prison_diff_pp": -1.7733764218718029,
- "prison_diff_ci95_pp": 5.734487429673077,
+ "prison_diff_pp": -1.773376421871825,
+ "prison_diff_ci95_pp": 5.734487429673076,
  "n_black": 71.0,
  "n_white": 76.0,
  "n_hispanic": 50.0,
@@ -32,7 +32,7 @@
    "year": 2011,
    "cases": 224,
    "prison_rate": 0.29910714285714285,
-   "expected": 0.3158295992746061
+   "expected": 0.31582959927460624
   },
   {
    "year": 2012,
@@ -46,28 +46,21 @@
    "offense": "Narcotics",
    "cases": 60,
    "prison_rate": 0.08333333333333333,
-   "expected": 0.2156089002474542,
+   "expected": 0.21560890024745433,
    "median_prison_months": 12.0
   },
   {
    "offense": "Retail Theft",
    "cases": 58,
    "prison_rate": 0.5862068965517241,
-   "expected": 0.46450110401950967,
+   "expected": 0.4645011040195098,
    "median_prison_months": 18.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 20,
    "prison_rate": 0.45,
-   "expected": 0.37711640211640224,
-   "median_prison_months": 12.0
-  },
-  {
-   "offense": "Aggravated DUI",
-   "cases": 16,
-   "prison_rate": 0.0625,
-   "expected": 0.11016949152542371,
+   "expected": 0.3771164021164022,
    "median_prison_months": 12.0
   },
   {
@@ -78,10 +71,24 @@
    "median_prison_months": 60.0
   },
   {
+   "offense": "Aggravated DUI",
+   "cases": 16,
+   "prison_rate": 0.0625,
+   "expected": 0.11016949152542374,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Criminal Damage to Property",
+   "cases": 9,
+   "prison_rate": 0.1111111111111111,
+   "expected": 0.22839506172839505,
+   "median_prison_months": 18.0
+  },
+  {
    "offense": "Other Offense",
    "cases": 9,
    "prison_rate": 0.2222222222222222,
-   "expected": 0.287037037037037,
+   "expected": 0.28703703703703703,
    "median_prison_months": 18.0
   },
   {
@@ -90,13 +97,6 @@
    "prison_rate": 0.2222222222222222,
    "expected": 0.375,
    "median_prison_months": 36.0
-  },
-  {
-   "offense": "Criminal Damage to Property",
-   "cases": 9,
-   "prison_rate": 0.1111111111111111,
-   "expected": 0.22839506172839508,
-   "median_prison_months": 18.0
   },
   {
    "offense": "Failure to Register as a Sex Offender",
@@ -113,13 +113,6 @@
    "median_prison_months": 78.0
   },
   {
-   "offense": "Possession of Stolen Motor Vehicle",
-   "cases": 3,
-   "prison_rate": 0.6666666666666666,
-   "expected": 0.38461538461538464,
-   "median_prison_months": 66.0
-  },
-  {
    "offense": "Aggravated Fleeing and Eluding",
    "cases": 3,
    "prison_rate": 0.0,
@@ -127,11 +120,18 @@
    "median_prison_months": null
   },
   {
-   "offense": "UUW - Unlawful Use of Weapon",
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 3,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.38461538461538464,
+   "median_prison_months": 66.0
+  },
+  {
+   "offense": "Prostitution",
    "cases": 2,
-   "prison_rate": 1.0,
-   "expected": 0.46577380952380953,
-   "median_prison_months": 30.0
+   "prison_rate": 0.0,
+   "expected": 0.0,
+   "median_prison_months": null
   },
   {
    "offense": "Forgery",
@@ -141,11 +141,96 @@
    "median_prison_months": null
   },
   {
-   "offense": "Prostitution",
+   "offense": "UUW - Unlawful Use of Weapon",
    "cases": 2,
-   "prison_rate": 0.0,
-   "expected": 0.0,
-   "median_prison_months": null
+   "prison_rate": 1.0,
+   "expected": 0.46577380952380953,
+   "median_prison_months": 30.0
+  }
+ ],
+ "sentence_mix": [
+  {
+   "sgroup": "Probation",
+   "share": 0.6266666666666667,
+   "expected": 0.5750096874963971
+  },
+  {
+   "sgroup": "Prison",
+   "share": 0.29777777777777775,
+   "expected": 0.31503106151601545
+  },
+  {
+   "sgroup": "County jail",
+   "share": 0.06666666666666667,
+   "expected": 0.030500624258183624
+  },
+  {
+   "sgroup": "Other",
+   "share": 0.008888888888888889,
+   "expected": 0.05664291173472685
+  },
+  {
+   "sgroup": "Boot camp",
+   "share": 0.0,
+   "expected": 0.022815714994676748
+  }
+ ],
+ "by_class": [
+  {
+   "cls": "1",
+   "n": 1.0,
+   "prison_rate": 1.0,
+   "p25": 48.0,
+   "med": 48.0,
+   "p75": 48.0,
+   "prison_n": 1.0,
+   "peer_med": 72.0,
+   "statutory_years": [
+    4,
+    15
+   ]
+  },
+  {
+   "cls": "2",
+   "n": 23.0,
+   "prison_rate": 0.34782608695652173,
+   "p25": 42.0,
+   "med": 48.0,
+   "p75": 66.0,
+   "prison_n": 8.0,
+   "peer_med": 48.0,
+   "statutory_years": [
+    3,
+    7
+   ]
+  },
+  {
+   "cls": "3",
+   "n": 40.0,
+   "prison_rate": 0.2,
+   "p25": 24.0,
+   "med": 24.0,
+   "p75": 36.0,
+   "prison_n": 8.0,
+   "peer_med": 24.0,
+   "statutory_years": [
+    2,
+    5
+   ]
+  },
+  {
+   "cls": "4",
+   "n": 161.0,
+   "prison_rate": 0.3105590062111801,
+   "p25": 12.0,
+   "med": 18.0,
+   "p75": 18.0,
+   "prison_n": 50.0,
+   "peer_med": 12.0,
+   "statutory_years": [
+    1,
+    3
+   ]
   }
  ]
 }

@@ -6,33 +6,33 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.47197898423817863,
  "prison_rate_cmp": 0.47197898423817863,
- "expected_prison_rate": 0.5653783711701867,
- "prison_se": 0.014048033347248261,
+ "expected_prison_rate": 0.565378371170189,
+ "prison_se": 0.014048033347248252,
  "cmp_cases": 1142,
  "median_prison_months": 24.0,
- "length_ratio": 1.0349795197196476,
+ "length_ratio": 1.0349795197196505,
  "length_cases": 536,
  "trial_share": 0.050788091068301226,
  "specialty_court_share": 0.006134969325153374,
- "prison_diff_pp": -9.33993869320081,
- "prison_diff_ci95_pp": 2.7534145360606592,
+ "prison_diff_pp": -9.339938693201033,
+ "prison_diff_ci95_pp": 2.7534145360606574,
  "n_black": 962.0,
  "n_white": 68.0,
  "n_hispanic": 109.0,
- "black_white_gap_pp": 20.87435695537463,
- "hispanic_white_gap_pp": 17.259160491317065,
+ "black_white_gap_pp": 20.874356955374616,
+ "hispanic_white_gap_pp": 17.259160491317054,
  "bench_decisions": 93.0,
  "bench_acquittal_rate": 0.4838709677419355,
- "expected_bench_acquittal_rate": 0.6399778505756822,
+ "expected_bench_acquittal_rate": 0.6399778505756827,
  "slug": "mauricio-araujo",
  "published": true,
- "black_white_gap_vs_typical_pp": 7.811856209062277,
+ "black_white_gap_vs_typical_pp": 7.811856209062263,
  "by_year": [
   {
    "year": 2013,
    "cases": 32,
    "prison_rate": 0.78125,
-   "expected": 0.6542641342167841
+   "expected": 0.6542641342167843
   },
   {
    "year": 2014,
@@ -50,19 +50,19 @@
    "year": 2016,
    "cases": 231,
    "prison_rate": 0.5454545454545454,
-   "expected": 0.5714748486597544
+   "expected": 0.5714748486597536
   },
   {
    "year": 2017,
    "cases": 269,
    "prison_rate": 0.5650557620817844,
-   "expected": 0.5913855875602367
+   "expected": 0.5913855875602368
   },
   {
    "year": 2018,
    "cases": 115,
    "prison_rate": 0.41739130434782606,
-   "expected": 0.5249650366703267
+   "expected": 0.5249650366703266
   }
  ],
  "by_offense": [
@@ -70,21 +70,21 @@
    "offense": "Narcotics",
    "cases": 954,
    "prison_rate": 0.42348008385744235,
-   "expected": 0.5332748600285065,
+   "expected": 0.5332748600285075,
    "median_prison_months": 24.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 90,
    "prison_rate": 0.7777777777777778,
-   "expected": 0.8189092952775183,
+   "expected": 0.8189092952775185,
    "median_prison_months": 30.0
   },
   {
    "offense": "Escape - Failure to Return",
    "cases": 48,
    "prison_rate": 0.7083333333333334,
-   "expected": 0.7057232606201115,
+   "expected": 0.7057232606201116,
    "median_prison_months": 24.0
   },
   {
@@ -95,11 +95,11 @@
    "median_prison_months": 18.0
   },
   {
-   "offense": "Armed Robbery",
+   "offense": "Theft",
    "cases": 6,
-   "prison_rate": 1.0,
-   "expected": 0.9585144927536232,
-   "median_prison_months": 216.0
+   "prison_rate": 0.5,
+   "expected": 0.38470016024859527,
+   "median_prison_months": 60.0
   },
   {
    "offense": "Retail Theft",
@@ -109,11 +109,11 @@
    "median_prison_months": 24.0
   },
   {
-   "offense": "Theft",
+   "offense": "Armed Robbery",
    "cases": 6,
-   "prison_rate": 0.5,
-   "expected": 0.38470016024859527,
-   "median_prison_months": 60.0
+   "prison_rate": 1.0,
+   "expected": 0.9585144927536232,
+   "median_prison_months": 216.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
@@ -137,13 +137,6 @@
    "median_prison_months": 60.0
   },
   {
-   "offense": "Other Offense",
-   "cases": 2,
-   "prison_rate": 0.0,
-   "expected": 0.36624999999999996,
-   "median_prison_months": null
-  },
-  {
    "offense": "Burglary",
    "cases": 2,
    "prison_rate": 1.0,
@@ -158,11 +151,11 @@
    "median_prison_months": null
   },
   {
-   "offense": "Home Invasion",
-   "cases": 1,
-   "prison_rate": 1.0,
-   "expected": 0.9666666666666667,
-   "median_prison_months": 336.0
+   "offense": "Other Offense",
+   "cases": 2,
+   "prison_rate": 0.0,
+   "expected": 0.36624999999999996,
+   "median_prison_months": null
   },
   {
    "offense": "Attempt Armed Robbery",
@@ -170,6 +163,112 @@
    "prison_rate": 1.0,
    "expected": 0.782608695652174,
    "median_prison_months": 168.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 1,
+   "prison_rate": 1.0,
+   "expected": 0.7142857142857143,
+   "median_prison_months": 48.0
+  }
+ ],
+ "sentence_mix": [
+  {
+   "sgroup": "Prison",
+   "share": 0.47197898423817863,
+   "expected": 0.5653783711701872
+  },
+  {
+   "sgroup": "Probation",
+   "share": 0.46322241681260945,
+   "expected": 0.4168789288324852
+  },
+  {
+   "sgroup": "County jail",
+   "share": 0.06304728546409807,
+   "expected": 0.012259418130588435
+  },
+  {
+   "sgroup": "Boot camp",
+   "share": 0.0017513134851138354,
+   "expected": 0.003817985192164921
+  },
+  {
+   "sgroup": "Other",
+   "share": 0.0,
+   "expected": 0.0016652966745722367
+  }
+ ],
+ "by_class": [
+  {
+   "cls": "X",
+   "n": 37.0,
+   "prison_rate": 0.8648648648648649,
+   "p25": 72.0,
+   "med": 72.0,
+   "p75": 132.0,
+   "prison_n": 32.0,
+   "peer_med": 108.0,
+   "statutory_years": [
+    6,
+    30
+   ]
+  },
+  {
+   "cls": "1",
+   "n": 170.0,
+   "prison_rate": 0.4411764705882353,
+   "p25": 48.0,
+   "med": 60.0,
+   "p75": 72.0,
+   "prison_n": 75.0,
+   "peer_med": 72.0,
+   "statutory_years": [
+    4,
+    15
+   ]
+  },
+  {
+   "cls": "2",
+   "n": 142.0,
+   "prison_rate": 0.4859154929577465,
+   "p25": 36.0,
+   "med": 36.0,
+   "p75": 72.0,
+   "prison_n": 69.0,
+   "peer_med": 42.0,
+   "statutory_years": [
+    3,
+    7
+   ]
+  },
+  {
+   "cls": "3",
+   "n": 127.0,
+   "prison_rate": 0.48031496062992124,
+   "p25": 24.0,
+   "med": 24.0,
+   "p75": 24.0,
+   "prison_n": 61.0,
+   "peer_med": 24.0,
+   "statutory_years": [
+    2,
+    5
+   ]
+  },
+  {
+   "cls": "4",
+   "n": 666.0,
+   "prison_rate": 0.45345345345345345,
+   "p25": 12.0,
+   "med": 18.0,
+   "p75": 24.0,
+   "prison_n": 301.0,
+   "peer_med": 12.0,
+   "statutory_years": [
+    1,
+    3
+   ]
   }
  ]
 }

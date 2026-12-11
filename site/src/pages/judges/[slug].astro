@@ -3,6 +3,9 @@ import Base from "../../layouts/Base.astro";
 import PeerStrip from "../../components/PeerStrip.astro";
 import YearChart from "../../components/YearChart.astro";
 import Icon from "../../components/Icon.astro";
+import SentenceMix from "../../components/SentenceMix.astro";
+import ClassTerms from "../../components/ClassTerms.astro";
+import CaseExplorer from "../../components/CaseExplorer.astro";
 import { publishedJudges, judgeDetail, courthouse, prisonVerdict, DATA_END_YEAR } from "../../lib/data";
 import { pct, pp, num, months, ratioPct } from "../../lib/format";
 
@@ -71,6 +74,13 @@ const jsonLd = {
   <h2>Compared with every Cook County felony judge</h2>
   <div class="card"><PeerStrip judges={peers} highlight={j.slug} /></div>
 
+  <h2>What the sentences were</h2>
+  <div class="card"><SentenceMix rows={j.sentence_mix} /></div>
+  <p class="muted small">Peers' figures are for cases like this judge's: the same offenses and felony classes, at the same courthouse, in the same years.</p>
+
+  <h2>Prison terms by felony class</h2>
+  <ClassTerms rows={j.by_class} />
+
   <h2>Year by year</h2>
   <div class="card"><YearChart rows={j.by_year} judge={j.judge} /></div>
   <details class="small">
@@ -102,6 +112,10 @@ const jsonLd = {
     </table>
   </div>
   <p class="muted small">Offenses with at least 20 sentences. Small groups can swing widely by chance.</p>
+
+  <h2 id="sentences">Every sentence</h2>
+  <p class="muted small">Each felony sentence Judge {j.judge} imposed from {j.first_year} to {j.last_year}, using the most serious charge in each case. Defendants' names and personal details are not shown.</p>
+  <CaseExplorer slug={j.slug} judge={j.judge} total={j.cases} />
 
   <h2>Other details</h2>
   <ul class="facts">

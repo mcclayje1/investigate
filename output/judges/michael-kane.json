@@ -6,16 +6,16 @@
  "main_courthouse": "Bridgeview Courthouse",
  "prison_rate": 0.6389228886168911,
  "prison_rate_cmp": 0.6357868020304569,
- "expected_prison_rate": 0.6121761355110636,
- "prison_se": 0.014658042019749754,
+ "expected_prison_rate": 0.6121761355110639,
+ "prison_se": 0.01465804201974975,
  "cmp_cases": 788,
  "median_prison_months": 36.0,
- "length_ratio": 1.0374144054357461,
+ "length_ratio": 1.0374144054357464,
  "length_cases": 485,
  "trial_share": 0.0208078335373317,
  "specialty_court_share": 0.006119951040391677,
- "prison_diff_pp": 2.3610666519393253,
- "prison_diff_ci95_pp": 2.8729762358709516,
+ "prison_diff_pp": 2.361066651939303,
+ "prison_diff_ci95_pp": 2.8729762358709507,
  "n_black": 689.0,
  "n_white": 41.0,
  "n_hispanic": 57.0,
@@ -44,7 +44,7 @@
    "year": 2015,
    "cases": 15,
    "prison_rate": 0.5333333333333333,
-   "expected": 0.5337288686622617
+   "expected": 0.5337288686622618
   },
   {
    "year": 2016,
@@ -56,19 +56,19 @@
    "year": 2017,
    "cases": 24,
    "prison_rate": 0.6666666666666666,
-   "expected": 0.6014043327344377
+   "expected": 0.6014043327344378
   },
   {
    "year": 2018,
    "cases": 76,
    "prison_rate": 0.6710526315789473,
-   "expected": 0.6592158046819887
+   "expected": 0.6592158046819885
   },
   {
    "year": 2019,
    "cases": 206,
    "prison_rate": 0.6116504854368932,
-   "expected": 0.6574152652144908
+   "expected": 0.6574152652144911
   },
   {
    "year": 2020,
@@ -80,25 +80,25 @@
    "year": 2021,
    "cases": 150,
    "prison_rate": 0.6866666666666666,
-   "expected": 0.6126728215612004
+   "expected": 0.6126728215612003
   },
   {
    "year": 2022,
    "cases": 114,
    "prison_rate": 0.7280701754385965,
-   "expected": 0.6603259808134899
+   "expected": 0.6603259808134898
   },
   {
    "year": 2023,
    "cases": 110,
    "prison_rate": 0.4909090909090909,
-   "expected": 0.5117477873815787
+   "expected": 0.5117477873815786
   },
   {
    "year": 2024,
    "cases": 20,
    "prison_rate": 0.55,
-   "expected": 0.42456862699177444
+   "expected": 0.42456862699177433
   }
  ],
  "by_offense": [
@@ -106,14 +106,14 @@
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 310,
    "prison_rate": 0.7419354838709677,
-   "expected": 0.7081556346532316,
+   "expected": 0.7081556346532322,
    "median_prison_months": 24.0
   },
   {
    "offense": "Narcotics",
    "cases": 93,
    "prison_rate": 0.4838709677419355,
-   "expected": 0.3426108047443792,
+   "expected": 0.34261080474437927,
    "median_prison_months": 36.0
   },
   {
@@ -127,28 +127,28 @@
    "offense": "Aggravated DUI",
    "cases": 44,
    "prison_rate": 0.5,
-   "expected": 0.48133888631004784,
+   "expected": 0.48133888631004773,
    "median_prison_months": 15.0
   },
   {
    "offense": "Aggravated Battery Police Officer",
    "cases": 40,
    "prison_rate": 0.5,
-   "expected": 0.43360016067130314,
+   "expected": 0.433600160671303,
    "median_prison_months": 36.0
   },
   {
    "offense": "Burglary",
    "cases": 37,
    "prison_rate": 0.6486486486486487,
-   "expected": 0.611594974146787,
+   "expected": 0.6115949741467871,
    "median_prison_months": 54.0
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 25,
    "prison_rate": 0.52,
-   "expected": 0.5346488486442453,
+   "expected": 0.5346488486442454,
    "median_prison_months": 48.0
   },
   {
@@ -166,18 +166,18 @@
    "median_prison_months": 15.0
   },
   {
-   "offense": "Residential Burglary",
-   "cases": 14,
-   "prison_rate": 0.5,
-   "expected": 0.6959391183529114,
-   "median_prison_months": 48.0
-  },
-  {
    "offense": "Aggravated Fleeing and Eluding",
    "cases": 14,
    "prison_rate": 0.7142857142857143,
    "expected": 0.7107142857142856,
    "median_prison_months": 12.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 14,
+   "prison_rate": 0.5,
+   "expected": 0.6959391183529114,
+   "median_prison_months": 48.0
   },
   {
    "offense": "Other Offense",
@@ -201,11 +201,110 @@
    "median_prison_months": 24.0
   },
   {
-   "offense": "Credit Card Cases",
+   "offense": "Reckless Discharge of Firearm",
    "cases": 8,
    "prison_rate": 0.25,
-   "expected": 0.37198275862068964,
-   "median_prison_months": 36.0
+   "expected": 0.5,
+   "median_prison_months": 18.0
+  }
+ ],
+ "sentence_mix": [
+  {
+   "sgroup": "Prison",
+   "share": 0.6389228886168911,
+   "expected": 0.6121761355110636
+  },
+  {
+   "sgroup": "Probation",
+   "share": 0.3402692778457772,
+   "expected": 0.370676375672443
+  },
+  {
+   "sgroup": "County jail",
+   "share": 0.01591187270501836,
+   "expected": 0.011128419566155144
+  },
+  {
+   "sgroup": "Other",
+   "share": 0.004895960832313341,
+   "expected": 0.005932323934584814
+  },
+  {
+   "sgroup": "Boot camp",
+   "share": 0.0,
+   "expected": 8.674531575294934e-05
+  }
+ ],
+ "by_class": [
+  {
+   "cls": "X",
+   "n": 51.0,
+   "prison_rate": 1.0,
+   "p25": 72.0,
+   "med": 90.0,
+   "p75": 120.0,
+   "prison_n": 51.0,
+   "peer_med": 120.0,
+   "statutory_years": [
+    6,
+    30
+   ]
+  },
+  {
+   "cls": "1",
+   "n": 51.0,
+   "prison_rate": 0.7450980392156863,
+   "p25": 48.0,
+   "med": 54.0,
+   "p75": 72.0,
+   "prison_n": 38.0,
+   "peer_med": 60.0,
+   "statutory_years": [
+    4,
+    15
+   ]
+  },
+  {
+   "cls": "2",
+   "n": 217.0,
+   "prison_rate": 0.7142857142857143,
+   "p25": 36.0,
+   "med": 48.0,
+   "p75": 72.0,
+   "prison_n": 154.0,
+   "peer_med": 36.0,
+   "statutory_years": [
+    3,
+    7
+   ]
+  },
+  {
+   "cls": "3",
+   "n": 105.0,
+   "prison_rate": 0.5714285714285714,
+   "p25": 24.0,
+   "med": 24.0,
+   "p75": 36.0,
+   "prison_n": 60.0,
+   "peer_med": 24.0,
+   "statutory_years": [
+    2,
+    5
+   ]
+  },
+  {
+   "cls": "4",
+   "n": 393.0,
+   "prison_rate": 0.55470737913486,
+   "p25": 12.0,
+   "med": 12.0,
+   "p75": 16.0,
+   "prison_n": 218.0,
+   "peer_med": 12.0,
+   "statutory_years": [
+    1,
+    3
+   ]
   }
  ]
 }

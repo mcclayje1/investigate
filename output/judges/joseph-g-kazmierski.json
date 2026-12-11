@@ -6,21 +6,21 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.5786259541984733,
  "prison_rate_cmp": 0.5768049155145929,
- "expected_prison_rate": 0.5747486041525743,
- "prison_se": 0.012717700776570173,
+ "expected_prison_rate": 0.5747486041525742,
+ "prison_se": 0.012717700776570171,
  "cmp_cases": 1302,
  "median_prison_months": 36.0,
- "length_ratio": 0.8868408346636543,
+ "length_ratio": 0.8868408346636553,
  "length_cases": 746,
  "trial_share": 0.029770992366412213,
  "specialty_court_share": 0.006111535523300229,
- "prison_diff_pp": 0.2056311362018559,
- "prison_diff_ci95_pp": 2.492669352207754,
+ "prison_diff_pp": 0.20563113620186702,
+ "prison_diff_ci95_pp": 2.4926693522077534,
  "n_black": 979.0,
  "n_white": 96.0,
  "n_hispanic": 222.0,
  "black_white_gap_pp": 17.20996694439207,
- "hispanic_white_gap_pp": 0.879972817388823,
+ "hispanic_white_gap_pp": 0.8799728173888286,
  "bench_decisions": 187.0,
  "bench_acquittal_rate": 0.679144385026738,
  "expected_bench_acquittal_rate": 0.6270668522854099,
@@ -32,31 +32,31 @@
    "year": 2011,
    "cases": 264,
    "prison_rate": 0.5265151515151515,
-   "expected": 0.5398787369648884
+   "expected": 0.5398787369648882
   },
   {
    "year": 2012,
    "cases": 282,
    "prison_rate": 0.6063829787234043,
-   "expected": 0.55179329389863
+   "expected": 0.5517932938986294
   },
   {
    "year": 2013,
    "cases": 313,
    "prison_rate": 0.5654952076677316,
-   "expected": 0.6169626751267969
+   "expected": 0.6169626751267975
   },
   {
    "year": 2014,
    "cases": 252,
    "prison_rate": 0.5992063492063492,
-   "expected": 0.5898586168659337
+   "expected": 0.5898586168659338
   },
   {
    "year": 2015,
    "cases": 199,
    "prison_rate": 0.6030150753768844,
-   "expected": 0.5679778078741143
+   "expected": 0.5679778078741141
   }
  ],
  "by_offense": [
@@ -64,21 +64,21 @@
    "offense": "Narcotics",
    "cases": 402,
    "prison_rate": 0.5497512437810945,
-   "expected": 0.5297445299031963,
+   "expected": 0.5297445299031969,
    "median_prison_months": 18.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 126,
    "prison_rate": 0.7777777777777778,
-   "expected": 0.7877097451633841,
+   "expected": 0.787709745163384,
    "median_prison_months": 36.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 124,
    "prison_rate": 0.3064516129032258,
-   "expected": 0.32676498738769755,
+   "expected": 0.3267649873876973,
    "median_prison_months": 12.0
   },
   {
@@ -99,22 +99,22 @@
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 54,
    "prison_rate": 0.6296296296296297,
-   "expected": 0.6011792008284021,
+   "expected": 0.601179200828402,
    "median_prison_months": 12.0
-  },
-  {
-   "offense": "Residential Burglary",
-   "cases": 42,
-   "prison_rate": 0.5476190476190477,
-   "expected": 0.6302401888644179,
-   "median_prison_months": 60.0
   },
   {
    "offense": "Robbery",
    "cases": 42,
    "prison_rate": 0.5714285714285714,
-   "expected": 0.5369682739893012,
+   "expected": 0.5369682739893011,
    "median_prison_months": 42.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 42,
+   "prison_rate": 0.5476190476190477,
+   "expected": 0.6302401888644178,
+   "median_prison_months": 60.0
   },
   {
    "offense": "Theft",
@@ -127,14 +127,14 @@
    "offense": "Failure to Register as a Sex Offender",
    "cases": 37,
    "prison_rate": 0.6486486486486487,
-   "expected": 0.7478929206866607,
+   "expected": 0.7478929206866606,
    "median_prison_months": 36.0
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 34,
    "prison_rate": 0.47058823529411764,
-   "expected": 0.46974261043724397,
+   "expected": 0.4697426104372438,
    "median_prison_months": 36.0
   },
   {
@@ -148,15 +148,8 @@
    "offense": "Armed Robbery",
    "cases": 29,
    "prison_rate": 1.0,
-   "expected": 0.9144378123621267,
+   "expected": 0.914437812362127,
    "median_prison_months": 108.0
-  },
-  {
-   "offense": "Aggravated Battery Police Officer",
-   "cases": 27,
-   "prison_rate": 0.48148148148148145,
-   "expected": 0.6097599021226434,
-   "median_prison_months": 36.0
   },
   {
    "offense": "Escape - Failure to Return",
@@ -164,6 +157,112 @@
    "prison_rate": 0.6666666666666666,
    "expected": 0.66500033325071,
    "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 27,
+   "prison_rate": 0.48148148148148145,
+   "expected": 0.6097599021226435,
+   "median_prison_months": 36.0
+  }
+ ],
+ "sentence_mix": [
+  {
+   "sgroup": "Prison",
+   "share": 0.5786259541984733,
+   "expected": 0.5747486041525733
+  },
+  {
+   "sgroup": "Probation",
+   "share": 0.40381679389312974,
+   "expected": 0.39245650835564017
+  },
+  {
+   "sgroup": "County jail",
+   "share": 0.012213740458015267,
+   "expected": 0.011827400925511206
+  },
+  {
+   "sgroup": "Boot camp",
+   "share": 0.004580152671755725,
+   "expected": 0.017505543599206783
+  },
+  {
+   "sgroup": "Other",
+   "share": 0.0007633587786259542,
+   "expected": 0.003461942967067785
+  }
+ ],
+ "by_class": [
+  {
+   "cls": "X",
+   "n": 49.0,
+   "prison_rate": 0.9795918367346939,
+   "p25": 72.0,
+   "med": 90.0,
+   "p75": 180.0,
+   "prison_n": 46.0,
+   "peer_med": 108.0,
+   "statutory_years": [
+    6,
+    30
+   ]
+  },
+  {
+   "cls": "1",
+   "n": 138.0,
+   "prison_rate": 0.5942028985507246,
+   "p25": 48.0,
+   "med": 60.0,
+   "p75": 72.0,
+   "prison_n": 82.0,
+   "peer_med": 72.0,
+   "statutory_years": [
+    4,
+    15
+   ]
+  },
+  {
+   "cls": "2",
+   "n": 320.0,
+   "prison_rate": 0.59375,
+   "p25": 36.0,
+   "med": 36.0,
+   "p75": 48.0,
+   "prison_n": 190.0,
+   "peer_med": 42.0,
+   "statutory_years": [
+    3,
+    7
+   ]
+  },
+  {
+   "cls": "3",
+   "n": 190.0,
+   "prison_rate": 0.5526315789473685,
+   "p25": 24.0,
+   "med": 24.0,
+   "p75": 36.0,
+   "prison_n": 105.0,
+   "peer_med": 24.0,
+   "statutory_years": [
+    2,
+    5
+   ]
+  },
+  {
+   "cls": "4",
+   "n": 613.0,
+   "prison_rate": 0.5432300163132137,
+   "p25": 12.0,
+   "med": 12.0,
+   "p75": 18.0,
+   "prison_n": 333.0,
+   "peer_med": 12.0,
+   "statutory_years": [
+    1,
+    3
+   ]
   }
  ]
 }

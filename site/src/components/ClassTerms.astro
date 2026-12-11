@@ -1,0 +1,64 @@
+---
+// Prison terms by felony class: the judge's middle-half range and median against the statutory range and peers' median.
+import type { ClassRow } from "../lib/data";
+import { pct, num, months } from "../lib/format";
+interface Props { rows: ClassRow[] }
+const rows = Astro.props.rows.filter((r) => r.n >= 10);
+const W = 240, H = 30, PAD = 6;
+function geom(r: ClassRow) {
+  const max = Math.max(r.statutory_years[1] * 12, r.p75 ?? 0) * 1.08;
+  const x = (m: number) => PAD + (m / max) * (W - 2 * PAD);
+  return { x, lo: r.statutory_years[0] * 12, hi: r.statutory_years[1] * 12 };
+}
+const yrs = (m: number) => `${+(m / 12).toFixed(1)}`;
+---
+<div class="table-wrap">
+  <table>
+    <thead><tr>
+      <th>Felony class</th><th class="n">Sentences</th><th class="n">To prison</th>
+      <th class="n">Median prison term</th><th class="n">Middle half</th><th class="n">Peers' median</th><th>Within the statutory range</th>
+    </tr></thead>
+    <tbody>
+      {rows.map((r) => {
+        const g = geom(r);
+        return (
+          <tr>
+            <td>Class {r.cls}<div class="muted small">{r.statutory_years[0]}–{r.statutory_years[1]} years by law</div></td>
+            <td class="n">{num(r.n)}</td>
+            <td class="n">{pct(r.prison_rate)}</td>
+            <td class="n">{months(r.med)}</td>
+            <td class="n muted">{r.p25 != null ? `${yrs(r.p25)}–${yrs(r.p75!)} yrs` : "—"}</td>
+            <td class="n">{months(r.peer_med)}</td>
+            <td>
+              {r.med != null && (
+                <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} role="img"
+                     aria-label={`Class ${r.cls}: statutory range ${r.statutory_years[0]} to ${r.statutory_years[1]} years; median ${months(r.med)}; peers ${months(r.peer_med)}`}>
+                  <rect x={g.x(g.lo)} y="11" width={g.x(g.hi) - g.x(g.lo)} height="8" rx="4" fill="var(--grid)" />
+                  {r.p25 != null && <rect x={g.x(r.p25)} y="11" width={Math.max(4, g.x(r.p75!) - g.x(r.p25))} height="8" rx="4" fill="var(--series-1)" opacity="0.35" />}
+                  {r.peer_med != null && <line x1={g.x(r.peer_med)} x2={g.x(r.peer_med)} y1="5" y2="25" stroke="var(--series-2)" stroke-width="2" stroke-linecap="round" />}
+                  <circle cx={g.x(r.med)} cy="15" r="5" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="2" />
+                </svg>
+              )}
+            </td>
+          </tr>
+        );
+      })}
+    </tbody>
+  </table>
+</div>
+<p class="legend-line small muted">
+  <span><i class="k range"></i>Statutory range</span>
+  <span><i class="k band"></i>Middle half of this judge's prison terms</span>
+  <span><i class="k dot"></i>Judge's median</span>
+  <span><i class="k peer"></i>Peers' median</span>
+</p>
+<p class="muted small">Peers' median is for other judges' prison terms in the same felony class at the same courthouse. Ranges are the standard Illinois prison terms for each class. Repeat offenders and some offenses can receive longer extended terms, and Class 1–4 felonies can also get probation.</p>
+<style>
+  td svg { display: block; }
+  .legend-line { display: flex; flex-wrap: wrap; gap: 16px; margin: 10px 0 4px; }
+  .k { display: inline-block; vertical-align: middle; margin-right: 6px; }
+  .k.range { width: 18px; height: 8px; border-radius: 4px; background: var(--grid); }
+  .k.band { width: 18px; height: 8px; border-radius: 4px; background: var(--series-1); opacity: 0.35; }
+  .k.dot { width: 10px; height: 10px; border-radius: 50%; background: var(--series-1); }
+  .k.peer { width: 2px; height: 14px; background: var(--series-2); }
+</style>

@@ -6,27 +6,27 @@
  "main_courthouse": "Bridgeview Courthouse",
  "prison_rate": 0.4700854700854701,
  "prison_rate_cmp": 0.47368421052631576,
- "expected_prison_rate": 0.5004428913949339,
+ "expected_prison_rate": 0.500442891394934,
  "prison_se": 0.017771655722377915,
  "cmp_cases": 551,
  "median_prison_months": 36.0,
- "length_ratio": 0.9684213601851006,
+ "length_ratio": 0.9684213601851007,
  "length_cases": 246,
  "trial_share": 0.011965811965811967,
  "specialty_court_share": 0.015384615384615385,
- "prison_diff_pp": -2.675868086861816,
+ "prison_diff_pp": -2.6758680868618265,
  "prison_diff_ci95_pp": 3.4832445215860717,
  "n_black": 279.0,
  "n_white": 170.0,
  "n_hispanic": 92.0,
- "black_white_gap_pp": 2.3691113235993733,
- "hispanic_white_gap_pp": -12.353323238557978,
+ "black_white_gap_pp": 2.369111323599375,
+ "hispanic_white_gap_pp": -12.353323238557977,
  "bench_decisions": 5.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
  "slug": "terry-gallagher",
  "published": true,
- "black_white_gap_vs_typical_pp": -10.693389422712979,
+ "black_white_gap_vs_typical_pp": -10.693389422712977,
  "by_year": [
   {
    "year": 2021,
@@ -50,7 +50,7 @@
    "year": 2024,
    "cases": 127,
    "prison_rate": 0.5590551181102362,
-   "expected": 0.4798908083688382
+   "expected": 0.4798908083688383
   }
  ],
  "by_offense": [
@@ -72,21 +72,21 @@
    "offense": "Retail Theft",
    "cases": 56,
    "prison_rate": 0.6071428571428571,
-   "expected": 0.5171491864368208,
+   "expected": 0.5171491864368207,
    "median_prison_months": 12.0
   },
   {
    "offense": "Narcotics",
    "cases": 38,
    "prison_rate": 0.34210526315789475,
-   "expected": 0.43940400235329236,
+   "expected": 0.4394040023532926,
    "median_prison_months": 24.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 37,
    "prison_rate": 0.43243243243243246,
-   "expected": 0.4260290436365704,
+   "expected": 0.42602904363657046,
    "median_prison_months": 36.0
   },
   {
@@ -107,7 +107,7 @@
    "offense": "Identity Theft",
    "cases": 31,
    "prison_rate": 0.41935483870967744,
-   "expected": 0.1840363937138131,
+   "expected": 0.18403639371381308,
    "median_prison_months": 36.0
   },
   {
@@ -121,7 +121,7 @@
    "offense": "Aggravated Battery Police Officer",
    "cases": 22,
    "prison_rate": 0.36363636363636365,
-   "expected": 0.4576477425447678,
+   "expected": 0.4576477425447677,
    "median_prison_months": 36.0
   },
   {
@@ -149,7 +149,7 @@
    "offense": "Aggravated Battery",
    "cases": 17,
    "prison_rate": 0.29411764705882354,
-   "expected": 0.4161096256684492,
+   "expected": 0.41610962566844917,
    "median_prison_months": 24.0
   },
   {
@@ -158,6 +158,105 @@
    "prison_rate": 0.13333333333333333,
    "expected": 0.316017316017316,
    "median_prison_months": 36.0
+  }
+ ],
+ "sentence_mix": [
+  {
+   "sgroup": "Probation",
+   "share": 0.5162393162393163,
+   "expected": 0.476897422579803
+  },
+  {
+   "sgroup": "Prison",
+   "share": 0.4700854700854701,
+   "expected": 0.5004428913949341
+  },
+  {
+   "sgroup": "County jail",
+   "share": 0.010256410256410256,
+   "expected": 0.010542224281172116
+  },
+  {
+   "sgroup": "Other",
+   "share": 0.003418803418803419,
+   "expected": 0.012117461744090506
+  },
+  {
+   "sgroup": "Boot camp",
+   "share": 0.0,
+   "expected": 0.0
+  }
+ ],
+ "by_class": [
+  {
+   "cls": "X",
+   "n": 31.0,
+   "prison_rate": 1.0,
+   "p25": 72.0,
+   "med": 96.0,
+   "p75": 120.0,
+   "prison_n": 31.0,
+   "peer_med": 120.0,
+   "statutory_years": [
+    6,
+    30
+   ]
+  },
+  {
+   "cls": "1",
+   "n": 39.0,
+   "prison_rate": 0.5641025641025641,
+   "p25": 48.0,
+   "med": 48.0,
+   "p75": 69.0,
+   "prison_n": 22.0,
+   "peer_med": 60.0,
+   "statutory_years": [
+    4,
+    15
+   ]
+  },
+  {
+   "cls": "2",
+   "n": 172.0,
+   "prison_rate": 0.46511627906976744,
+   "p25": 36.0,
+   "med": 36.0,
+   "p75": 48.0,
+   "prison_n": 80.0,
+   "peer_med": 36.0,
+   "statutory_years": [
+    3,
+    7
+   ]
+  },
+  {
+   "cls": "3",
+   "n": 146.0,
+   "prison_rate": 0.3698630136986301,
+   "p25": 24.0,
+   "med": 24.0,
+   "p75": 36.0,
+   "prison_n": 53.0,
+   "peer_med": 24.0,
+   "statutory_years": [
+    2,
+    5
+   ]
+  },
+  {
+   "cls": "4",
+   "n": 197.0,
+   "prison_rate": 0.4467005076142132,
+   "p25": 12.0,
+   "med": 12.0,
+   "p75": 12.0,
+   "prison_n": 87.0,
+   "peer_med": 12.0,
+   "statutory_years": [
+    1,
+    3
+   ]
   }
  ]
 }

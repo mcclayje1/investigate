@@ -19,14 +19,14 @@
  "n_black": 287.0,
  "n_white": 151.0,
  "n_hispanic": 100.0,
- "black_white_gap_pp": 20.9300721808682,
- "hispanic_white_gap_pp": 11.021680272766703,
+ "black_white_gap_pp": 20.930072180868205,
+ "hispanic_white_gap_pp": 11.021680272766707,
  "bench_decisions": 13.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
  "slug": "margaret-ogarek",
  "published": true,
- "black_white_gap_vs_typical_pp": 7.867571434555849,
+ "black_white_gap_vs_typical_pp": 7.8675714345558525,
  "by_year": [
   {
    "year": 2019,
@@ -38,13 +38,13 @@
    "year": 2021,
    "cases": 86,
    "prison_rate": 0.46511627906976744,
-   "expected": 0.6139470324124813
+   "expected": 0.6139470324124815
   },
   {
    "year": 2022,
    "cases": 156,
    "prison_rate": 0.5064102564102564,
-   "expected": 0.5701109678578277
+   "expected": 0.5701109678578276
   },
   {
    "year": 2023,
@@ -64,7 +64,7 @@
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 75,
    "prison_rate": 0.6666666666666666,
-   "expected": 0.6378789130874134,
+   "expected": 0.6378789130874132,
    "median_prison_months": 36.0
   },
   {
@@ -85,7 +85,7 @@
    "offense": "Retail Theft",
    "cases": 39,
    "prison_rate": 0.5128205128205128,
-   "expected": 0.6063338371030679,
+   "expected": 0.6063338371030681,
    "median_prison_months": 12.0
   },
   {
@@ -99,21 +99,21 @@
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 34,
    "prison_rate": 0.4411764705882353,
-   "expected": 0.5678453947368421,
+   "expected": 0.567845394736842,
    "median_prison_months": 36.0
   },
   {
    "offense": "Theft",
    "cases": 31,
    "prison_rate": 0.16129032258064516,
-   "expected": 0.20698924731182797,
+   "expected": 0.206989247311828,
    "median_prison_months": 36.0
   },
   {
    "offense": "Narcotics",
    "cases": 30,
    "prison_rate": 0.16666666666666666,
-   "expected": 0.39414234511008694,
+   "expected": 0.39414234511008706,
    "median_prison_months": 36.0
   },
   {
@@ -127,14 +127,14 @@
    "offense": "Aggravated Battery",
    "cases": 20,
    "prison_rate": 0.4,
-   "expected": 0.36714513556618816,
+   "expected": 0.3671451355661882,
    "median_prison_months": 36.0
   },
   {
    "offense": "Identity Theft",
    "cases": 20,
    "prison_rate": 0.1,
-   "expected": 0.2398251748251748,
+   "expected": 0.23982517482517482,
    "median_prison_months": 27.0
   },
   {
@@ -164,6 +164,105 @@
    "prison_rate": 0.38461538461538464,
    "expected": 0.3272727272727272,
    "median_prison_months": 12.0
+  }
+ ],
+ "sentence_mix": [
+  {
+   "sgroup": "Probation",
+   "share": 0.5188356164383562,
+   "expected": 0.4479361356406035
+  },
+  {
+   "sgroup": "Prison",
+   "share": 0.4589041095890411,
+   "expected": 0.5322748469070459
+  },
+  {
+   "sgroup": "County jail",
+   "share": 0.0136986301369863,
+   "expected": 0.014047390658092556
+  },
+  {
+   "sgroup": "Other",
+   "share": 0.008561643835616438,
+   "expected": 0.005741626794258373
+  },
+  {
+   "sgroup": "Boot camp",
+   "share": 0.0,
+   "expected": 0.0
+  }
+ ],
+ "by_class": [
+  {
+   "cls": "X",
+   "n": 31.0,
+   "prison_rate": 0.967741935483871,
+   "p25": 72.0,
+   "med": 120.0,
+   "p75": 144.0,
+   "prison_n": 30.0,
+   "peer_med": 120.0,
+   "statutory_years": [
+    6,
+    30
+   ]
+  },
+  {
+   "cls": "1",
+   "n": 45.0,
+   "prison_rate": 0.5333333333333333,
+   "p25": 48.0,
+   "med": 48.0,
+   "p75": 63.0,
+   "prison_n": 24.0,
+   "peer_med": 60.0,
+   "statutory_years": [
+    4,
+    15
+   ]
+  },
+  {
+   "cls": "2",
+   "n": 171.0,
+   "prison_rate": 0.4853801169590643,
+   "p25": 36.0,
+   "med": 36.0,
+   "p75": 48.0,
+   "prison_n": 81.0,
+   "peer_med": 36.0,
+   "statutory_years": [
+    3,
+    7
+   ]
+  },
+  {
+   "cls": "3",
+   "n": 137.0,
+   "prison_rate": 0.32116788321167883,
+   "p25": 24.0,
+   "med": 24.0,
+   "p75": 36.0,
+   "prison_n": 44.0,
+   "peer_med": 24.0,
+   "statutory_years": [
+    2,
+    5
+   ]
+  },
+  {
+   "cls": "4",
+   "n": 200.0,
+   "prison_rate": 0.435,
+   "p25": 12.0,
+   "med": 12.0,
+   "p75": 12.0,
+   "prison_n": 87.0,
+   "peer_med": 12.0,
+   "statutory_years": [
+    1,
+    3
+   ]
   }
  ]
 }

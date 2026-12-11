@@ -6,69 +6,69 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.5753636645001547,
  "prison_rate_cmp": 0.5752019888129273,
- "expected_prison_rate": 0.5761601943744297,
- "prison_se": 0.008026567799112169,
+ "expected_prison_rate": 0.5761601943744292,
+ "prison_se": 0.008026567799112167,
  "cmp_cases": 3218,
  "median_prison_months": 36.0,
- "length_ratio": 0.972012005431421,
+ "length_ratio": 0.9720120054314227,
  "length_cases": 1842,
  "trial_share": 0.039306716186939025,
  "specialty_court_share": 0.00836172189532363,
- "prison_diff_pp": -0.09582055615023899,
- "prison_diff_ci95_pp": 1.573207288625985,
+ "prison_diff_pp": -0.09582055615019458,
+ "prison_diff_ci95_pp": 1.5732072886259847,
  "n_black": 2548.0,
  "n_white": 189.0,
  "n_hispanic": 461.0,
- "black_white_gap_pp": 26.52279107402013,
- "hispanic_white_gap_pp": 11.24638546578094,
+ "black_white_gap_pp": 26.522791074020134,
+ "hispanic_white_gap_pp": 11.24638546578093,
  "bench_decisions": 258.0,
  "bench_acquittal_rate": 0.5542635658914729,
  "expected_bench_acquittal_rate": 0.6229271439452264,
  "slug": "lawrence-edward-flood",
  "published": true,
- "black_white_gap_vs_typical_pp": 13.460290327707778,
+ "black_white_gap_vs_typical_pp": 13.460290327707781,
  "by_year": [
   {
    "year": 2011,
    "cases": 441,
    "prison_rate": 0.5827664399092971,
-   "expected": 0.5313254172217325
+   "expected": 0.5313254172217323
   },
   {
    "year": 2012,
    "cases": 370,
    "prison_rate": 0.5405405405405406,
-   "expected": 0.5613404255327573
+   "expected": 0.5613404255327566
   },
   {
    "year": 2013,
    "cases": 362,
    "prison_rate": 0.5939226519337016,
-   "expected": 0.6016071361566157
+   "expected": 0.6016071361566164
   },
   {
    "year": 2014,
    "cases": 398,
    "prison_rate": 0.5175879396984925,
-   "expected": 0.5874664992513141
+   "expected": 0.587466499251314
   },
   {
    "year": 2015,
    "cases": 376,
    "prison_rate": 0.6143617021276596,
-   "expected": 0.5581137808016154
+   "expected": 0.5581137808016157
   },
   {
    "year": 2016,
    "cases": 240,
    "prison_rate": 0.6041666666666666,
-   "expected": 0.6056635864128365
+   "expected": 0.6056635864128371
   },
   {
    "year": 2017,
    "cases": 199,
    "prison_rate": 0.6432160804020101,
-   "expected": 0.6339608154054901
+   "expected": 0.6339608154054899
   },
   {
    "year": 2018,
@@ -86,7 +86,7 @@
    "year": 2020,
    "cases": 71,
    "prison_rate": 0.4084507042253521,
-   "expected": 0.4949791381954717
+   "expected": 0.4949791381954718
   },
   {
    "year": 2021,
@@ -104,7 +104,7 @@
    "year": 2023,
    "cases": 89,
    "prison_rate": 0.5842696629213483,
-   "expected": 0.5711238823421563
+   "expected": 0.5711238823421564
   },
   {
    "year": 2024,
@@ -118,49 +118,49 @@
    "offense": "Narcotics",
    "cases": 1337,
    "prison_rate": 0.5168287210172027,
-   "expected": 0.5086479009014341,
+   "expected": 0.5086479009014322,
    "median_prison_months": 24.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 366,
    "prison_rate": 0.76775956284153,
-   "expected": 0.7678529015525277,
+   "expected": 0.7678529015525274,
    "median_prison_months": 36.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 189,
    "prison_rate": 0.2804232804232804,
-   "expected": 0.31853078669752094,
+   "expected": 0.3185307866975211,
    "median_prison_months": 18.0
   },
   {
    "offense": "Burglary",
    "cases": 135,
    "prison_rate": 0.7407407407407407,
-   "expected": 0.6501003964560732,
+   "expected": 0.6501003964560736,
    "median_prison_months": 51.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 129,
    "prison_rate": 0.5426356589147286,
-   "expected": 0.6035456633204043,
+   "expected": 0.6035456633204039,
    "median_prison_months": 12.0
   },
   {
    "offense": "Retail Theft",
    "cases": 102,
    "prison_rate": 0.6176470588235294,
-   "expected": 0.6051602321462068,
+   "expected": 0.6051602321462073,
    "median_prison_months": 12.0
   },
   {
    "offense": "Aggravated Battery Police Officer",
    "cases": 95,
    "prison_rate": 0.6421052631578947,
-   "expected": 0.5653826464398455,
+   "expected": 0.5653826464398454,
    "median_prison_months": 36.0
   },
   {
@@ -174,7 +174,7 @@
    "offense": "Theft",
    "cases": 76,
    "prison_rate": 0.4473684210526316,
-   "expected": 0.4805523711799797,
+   "expected": 0.48055237117997973,
    "median_prison_months": 24.0
   },
   {
@@ -188,14 +188,14 @@
    "offense": "Failure to Register as a Sex Offender",
    "cases": 74,
    "prison_rate": 0.6351351351351351,
-   "expected": 0.7043049072786218,
+   "expected": 0.7043049072786216,
    "median_prison_months": 36.0
   },
   {
    "offense": "Armed Robbery",
    "cases": 72,
    "prison_rate": 0.9722222222222222,
-   "expected": 0.9519966537171582,
+   "expected": 0.9519966537171585,
    "median_prison_months": 132.0
   },
   {
@@ -209,7 +209,7 @@
    "offense": "Robbery",
    "cases": 60,
    "prison_rate": 0.55,
-   "expected": 0.5867927116276711,
+   "expected": 0.5867927116276713,
    "median_prison_months": 36.0
   },
   {
@@ -218,6 +218,105 @@
    "prison_rate": 0.82,
    "expected": 0.8088383920878927,
    "median_prison_months": 72.0
+  }
+ ],
+ "sentence_mix": [
+  {
+   "sgroup": "Prison",
+   "share": 0.5753636645001547,
+   "expected": 0.5761601943744281
+  },
+  {
+   "sgroup": "Probation",
+   "share": 0.40637573506654284,
+   "expected": 0.39682758395113465
+  },
+  {
+   "sgroup": "County jail",
+   "share": 0.008047044258743422,
+   "expected": 0.014016715024801526
+  },
+  {
+   "sgroup": "Boot camp",
+   "share": 0.007118539151965335,
+   "expected": 0.009474895024203903
+  },
+  {
+   "sgroup": "Other",
+   "share": 0.0030950170225936243,
+   "expected": 0.0035206116254308606
+  }
+ ],
+ "by_class": [
+  {
+   "cls": "X",
+   "n": 188.0,
+   "prison_rate": 0.9308510638297872,
+   "p25": 72.0,
+   "med": 108.0,
+   "p75": 180.0,
+   "prison_n": 175.0,
+   "peer_med": 108.0,
+   "statutory_years": [
+    6,
+    30
+   ]
+  },
+  {
+   "cls": "1",
+   "n": 408.0,
+   "prison_rate": 0.5465686274509803,
+   "p25": 48.0,
+   "med": 60.0,
+   "p75": 84.0,
+   "prison_n": 223.0,
+   "peer_med": 72.0,
+   "statutory_years": [
+    4,
+    15
+   ]
+  },
+  {
+   "cls": "2",
+   "n": 696.0,
+   "prison_rate": 0.6422413793103449,
+   "p25": 36.0,
+   "med": 36.0,
+   "p75": 60.0,
+   "prison_n": 447.0,
+   "peer_med": 42.0,
+   "statutory_years": [
+    3,
+    7
+   ]
+  },
+  {
+   "cls": "3",
+   "n": 438.0,
+   "prison_rate": 0.5,
+   "p25": 24.0,
+   "med": 24.0,
+   "p75": 36.0,
+   "prison_n": 219.0,
+   "peer_med": 24.0,
+   "statutory_years": [
+    2,
+    5
+   ]
+  },
+  {
+   "cls": "4",
+   "n": 1501.0,
+   "prison_rate": 0.5296469020652899,
+   "p25": 12.0,
+   "med": 12.0,
+   "p75": 24.0,
+   "prison_n": 795.0,
+   "peer_med": 12.0,
+   "statutory_years": [
+    1,
+    3
+   ]
   }
  ]
 }

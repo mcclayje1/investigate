@@ -34,7 +34,16 @@ export interface Judge {
 
 export interface YearRow { year: number; cases: number; prison_rate: number; expected: number | null }
 export interface OffenseRow { offense: string; cases: number; prison_rate: number; expected: number | null; median_prison_months: number | null }
-export interface JudgeDetail extends Judge { by_year: YearRow[]; by_offense: OffenseRow[] }
+export interface MixRow { sgroup: string; share: number; expected: number | null }
+export interface ClassRow { cls: string; n: number; prison_rate: number; p25: number | null; med: number | null; p75: number | null; prison_n: number; peer_med: number | null; statutory_years: [number, number] }
+export interface JudgeDetail extends Judge { by_year: YearRow[]; by_offense: OffenseRow[]; sentence_mix: MixRow[]; by_class: ClassRow[] }
+
+export interface CaseFile { columns: string[]; rows: (string | null)[][] }
+export function judgeCases(slug: string): CaseFile {
+  const f = path.join(OUTPUT, "cases", `${slug}.json`);
+  if (!fs.existsSync(f)) return { columns: [], rows: [] };
+  return JSON.parse(fs.readFileSync(f, "utf8"));
+}
 
 let cache: Judge[] | null = null;
 

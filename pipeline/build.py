@@ -16,6 +16,7 @@ Outputs (output/): judges.csv, judges.json, judges/<slug>.json
 """
 import json
 import math
+import re
 import pathlib
 
 import duckdb
@@ -58,6 +59,8 @@ def build_sentencing(c):
       (s.COMMITMENT_TYPE in ('Drug Court Probation','Mental Health Probation',
         'Veteran''s Court Probation','2nd Chance Probation'))::int specialty,
       s.CHARGE_DISPOSITION disp,
+      s.DISPOSITION_CHARGED_OFFENSE_TITLE title,
+      s.COMMITMENT_TYPE ctype, s.COMMITMENT_TERM term, s.COMMITMENT_UNIT unit,
       case when s.RACE='Black' then 'Black' when s.RACE='White' then 'White'
            when s.RACE in {HISPANIC} then 'Hispanic' else 'Other/Unknown' end race,
       (s.SENTENCE_TYPE='Prison')::int prison,
@@ -145,6 +148,106 @@ def build_bench(c):
     from b group by judge""").fetchdf()
 
 
+STYPE_GROUP = """case when stype='Prison' then 'Prison' when stype in ('Probation','2nd Chance Probation') then 'Probation'
+    when stype='Jail' then 'County jail' when stype='Cook County Boot Camp' then 'Boot camp' else 'Other' end"""
+
+
+def build_drilldown_tables(c):
+    """Sentence-type mix vs peers (leave-one-judge-out, same cells as the prison comparison)
+    and prison-term distribution by felony class vs all judges in the same courthouse district."""
+    c.execute(f"create table sent_g as select *, {STYPE_GROUP} sgroup from sent")
+    c.execute("""
+    create table stype_mix as
+    with cell as (select cat, cls, yr, court, count(*) n from sent_g group by all),
+         jcell as (select judge, cat, cls, yr, court, count(*) n from sent_g group by all),
+         cellt as (select cat, cls, yr, court, sgroup, count(*) n from sent_g group by all),
+         jcellt as (select judge, cat, cls, yr, court, sgroup, count(*) n from sent_g group by all),
+         groups as (select distinct sgroup from sent_g),
+         cases as (select s.judge, s.cat, s.cls, s.yr, s.court, s.sgroup actual, g.sgroup
+                   from sent_g s cross join groups g)
+    select x.judge, x.sgroup, avg((x.actual = x.sgroup)::int) as share_actual,
+      avg((coalesce(ct.n,0) - coalesce(jt.n,0)) / nullif(cell.n - jcell.n, 0)) expected
+    from cases x
+    join cell using (cat, cls, yr, court)
+    join jcell using (judge, cat, cls, yr, court)
+    left join cellt ct on ct.cat=x.cat and ct.cls=x.cls and ct.yr=x.yr and ct.court=x.court and ct.sgroup=x.sgroup
+    left join jcellt jt on jt.judge=x.judge and jt.cat=x.cat and jt.cls=x.cls and jt.yr=x.yr and jt.court=x.court and jt.sgroup=x.sgroup
+    group by all
+    """)
+
+
+# Illinois statutory prison ranges for a first sentence, in years (730 ILCS 5/5-4.5); extended terms are longer.
+CLASS_RANGES = {"X": [6, 30], "1": [4, 15], "2": [3, 7], "3": [2, 5], "4": [1, 3]}
+
+
+def class_terms(c, judge):
+    rows = c.sql("""
+    with mine as (select cls, court, count(*) n, avg(prison) prison_rate,
+                    quantile_cont(pmonths, 0.25) p25, median(pmonths) med, quantile_cont(pmonths, 0.75) p75,
+                    count(pmonths) prison_n
+                  from sent where judge = $j group by cls, court),
+         peers as (select cls, court, median(pmonths) peer_med, avg(prison) peer_prison
+                   from sent where judge <> $j group by cls, court)
+    select m.cls, sum(m.n) n, sum(m.prison_rate * m.n) / sum(m.n) prison_rate,
+      -- report the judge's dominant courthouse district per class
+      arg_max(m.p25, m.n) p25, arg_max(m.med, m.n) med, arg_max(m.p75, m.n) p75, sum(m.prison_n) prison_n,
+      arg_max(p.peer_med, m.n) peer_med
+    from mine m left join peers p using (cls, court)
+    group by m.cls""", params={"j": judge}).fetchdf()
+    order = ["X", "1", "2", "3", "4"]
+    rows["o"] = rows.cls.map(order.index)
+    rows = rows.sort_values("o").drop(columns="o")
+    out = rows.to_dict("records")
+    for r in out:
+        r["statutory_years"] = CLASS_RANGES[r["cls"]]
+    return out
+
+
+def _term_text(term, unit):
+    t = None
+    try:
+        t = float(term)
+    except (TypeError, ValueError):
+        pass
+    if unit == "Natural Life":
+        return "Natural life"
+    if t is None or unit in (None, "None", "Term"):
+        return ""
+    n = int(t) if t == int(t) else t
+    u = {"Year(s)": "year", "Months": "month", "Days": "day", "Weeks": "week", "Hours": "hour"}.get(unit)
+    if not u:
+        return ""
+    return f"{n} {u}{'' if n == 1 else 's'}"
+
+
+def _clean_title(t):
+    if not t:
+        return ""
+    t = re.sub(r"\s+", " ", t.strip().strip("[]").replace("?S", "'S").replace("/ ", "/"))
+    return t[:1] + t[1:].lower()
+
+
+def case_rows(c, judge):
+    """Individual sentences, without defendant demographics or case identifiers."""
+    df = c.sql("""select dt, cat, title, cls, disp, stype, ctype, term, unit, facility
+                  from sent where judge = $j order by dt desc""", params={"j": judge}).fetchdf()
+    cols = ["date", "offense", "charge", "class", "how", "sentence", "term", "courthouse"]
+    def how(d):
+        d = d or ""
+        if d.startswith("Plea"): return "Plea"
+        if d.startswith("Verdict"): return "Jury trial"
+        if d.startswith("Finding"): return "Bench trial"
+        return "Other"
+    def sentence(r):
+        st = r.stype or ""
+        if st in ("Probation",) and r.ctype and r.ctype not in ("Probation", "None"):
+            return r.ctype
+        return st
+    rows = [[str(r.dt)[:10], r.cat, _clean_title(r.title), r.cls, how(r.disp), sentence(r), _term_text(r.term, r.unit), r.facility or ""]
+            for r in df.itertuples()]
+    return {"columns": cols, "rows": rows}
+
+
 def per_judge_detail(c, judge):
     by_year = c.sql("""select yr as "year", count(*) cases, avg(prison) prison_rate, avg(exp_prison) expected
                        from sent_adj where judge=$j group by yr order by yr""", params={"j": judge}).fetchdf()
@@ -152,7 +255,10 @@ def per_judge_detail(c, judge):
                              median(pmonths) median_prison_months
                       from sent_adj where judge=$j group by cat order by cases desc limit 15""",
                    params={"j": judge}).fetchdf()
-    return {"by_year": by_year.to_dict("records"), "by_offense": by_cat.to_dict("records")}
+    mix = c.sql("select sgroup, share_actual as share, expected from stype_mix where judge=$j order by share_actual desc",
+                params={"j": judge}).fetchdf()
+    return {"by_year": by_year.to_dict("records"), "by_offense": by_cat.to_dict("records"),
+            "sentence_mix": mix.to_dict("records"), "by_class": class_terms(c, judge)}
 
 
 def clean(v):
@@ -171,8 +277,10 @@ def clean(v):
 def main():
     OUT.mkdir(exist_ok=True)
     (OUT / "judges").mkdir(exist_ok=True)
+    (OUT / "cases").mkdir(exist_ok=True)
     c = connect()
     build_sentencing(c)
+    build_drilldown_tables(c)
     df = judge_summary(c).merge(build_bench(c), on="judge", how="left")
     df["slug"] = df.judge.map(slugify)
     df["published"] = df.cases >= MIN_CASES
@@ -191,6 +299,8 @@ def main():
         if r["published"]:
             detail = clean({**r, **per_judge_detail(c, r["judge"])})
             (OUT / "judges" / f"{r['slug']}.json").write_text(json.dumps(detail, indent=1, default=str, allow_nan=False))
+            (OUT / "cases" / f"{r['slug']}.json").write_text(
+                json.dumps(clean(case_rows(c, r["judge"])), separators=(",", ":"), default=str, allow_nan=False))
     print(f"{len(df)} judges, {int(df.published.sum())} published (>= {MIN_CASES} cases), "
           f"{int(df.cases.sum())} sentenced cases")
 
