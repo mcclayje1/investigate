@@ -1,6 +1,6 @@
 ---
 import type { Judge } from "../lib/data";
-import { courthouse, prisonVerdict, DATA_END_YEAR, allCourthouses } from "../lib/data";
+import { courthouse, prisonVerdict, DATA_END_YEAR, allCourthouses, ratingsFor, ratingLabel } from "../lib/data";
 import { pct, pp, num } from "../lib/format";
 interface Props { judges: Judge[]; controls?: boolean }
 const { judges, controls = true } = Astro.props;
@@ -24,27 +24,30 @@ const rows = [...judges].sort((a, b) => a.judge.split(" ").at(-1)!.localeCompare
         <tr>
           <th><button data-k="name">Judge</button></th>
           <th><button data-k="ch">Main courthouse</button></th>
-          <th class="n"><button data-k="cases">Felony sentences</button></th>
+          <th class="n"><button data-k="cases">Sentences</button></th>
           <th class="n"><button data-k="last">Years</button></th>
           <th class="n"><button data-k="prison">To prison</button></th>
           <th class="n"><button data-k="diff">vs. peers</button></th>
-          <th class="n"><button data-k="acq">Bench-trial acquittals</button></th>
+          <th class="n"><button data-k="acq" title="Share of bench-trial verdicts that were not guilty">Bench acquittals</button></th>
+          <th>Bar rating</th>
         </tr>
       </thead>
       <tbody>
         {rows.map((j) => {
           const c = courthouse(j.main_courthouse);
           const v = prisonVerdict(j);
+          const br = ratingsFor(j.slug)[0];
           return (
             <tr data-name={j.judge.toLowerCase()} data-ch={c?.slug ?? ""} data-cases={j.cases} data-last={j.last_year}
                 data-prison={j.prison_rate} data-diff={j.prison_diff_pp ?? ""} data-acq={j.bench_acquittal_rate ?? ""}>
               <td><a href={`/judges/${j.slug}/`}>{j.judge}</a></td>
-              <td class="muted">{c?.short ?? "—"}</td>
+              <td class="muted nowrap">{c?.short ?? "—"}</td>
               <td class="n">{num(j.cases)}</td>
-              <td class="n muted">{j.first_year}–{j.last_year}</td>
+              <td class="n muted nowrap">{j.first_year}–{j.last_year}</td>
               <td class="n">{pct(j.prison_rate)}</td>
               <td class="n"><span class={`pill ${v.tone}`} title={v.label}>{pp(j.prison_diff_pp)}</span></td>
               <td class="n">{pct(j.bench_acquittal_rate)}</td>
+              <td class="small nowrap">{br ? <span title={`${ratingLabel(br)} (${br.organization_name}, ${br.election})`}><span class={`bm ${br.verdict}`}>{br.verdict === "positive" ? "✓" : br.verdict === "negative" ? "✕" : "–"}</span>{br.organization} {br.election.slice(0, 4)}</span> : <span class="muted">—</span>}</td>
             </tr>
           );
         })}
@@ -62,6 +65,10 @@ const rows = [...judges].sort((a, b) => a.judge.split(" ").at(-1)!.localeCompare
   th button[aria-sort="ascending"]::after { content: " ↑"; }
   th button[aria-sort="descending"]::after { content: " ↓"; }
   tbody tr:hover { background: var(--accent-wash); }
+  .nowrap { white-space: nowrap; }
+  .bm { display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 50%; font-size: 10px; font-weight: 700; color: #fff; background: #8a8a86; margin-right: 6px; vertical-align: -3px; }
+  .bm.positive { background: #0aac23; }
+  .bm.negative { background: #dc3c3d; }
 </style>
 
 <script>

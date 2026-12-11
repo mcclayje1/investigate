@@ -1,0 +1,29 @@
+---
+import type { Rating } from "../lib/data";
+import { ratingLabel } from "../lib/data";
+interface Props { ratings: Rating[]; judge: string }
+const { ratings, judge } = Astro.props;
+---
+{ratings.length > 0 ? (
+  <div class="ratings">
+    {ratings.map((r) => (
+      <div class="rating card">
+        <span class={`mark ${r.verdict}`} aria-hidden="true">{r.verdict === "positive" ? "✓" : r.verdict === "negative" ? "✕" : "–"}</span>
+        <div>
+          <div class="what">{ratingLabel(r)}</div>
+          <div class="who small muted">{r.organization_name} · {r.election} election · <a href={r.source_url} rel="nofollow noopener" target="_blank">Source</a></div>
+        </div>
+      </div>
+    ))}
+  </div>
+) : (
+  <p class="muted small">We haven't found a bar association rating for Judge {judge} in the elections we cover (2022, 2024 and 2026).</p>
+)}
+<style>
+  .ratings { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+  .rating { display: flex; gap: 14px; align-items: center; padding: 16px 18px; }
+  .mark { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 0.9rem; color: #fff; background: #8a8a86; }
+  .mark.positive { background: #0aac23; }
+  .mark.negative { background: #dc3c3d; }
+  .what { font-weight: 600; }
+</style>

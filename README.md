@@ -9,6 +9,7 @@ Cook County State's Attorney's Office (CCSAO) case-level open data.
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python pipeline/fetch.py   # ~600 MB into data/raw/ (gitignored)
 .venv/bin/python pipeline/build.py   # writes output/ in a few seconds
+.venv/bin/python pipeline/ratings.py # bar association ratings -> output/ratings.{csv,json} (add --fetch to re-download)
 ```
 
 ## Website (local)
@@ -33,10 +34,22 @@ Re-run `pipeline/build.py` and rebuild the site to refresh the numbers.
 
 The CCSAO stopped updating these datasets on 2024-12-30. Rows dated after 2024 are data-entry errors.
 
+## Bar association ratings
+
+`pipeline/ratings.py` parses three published evaluations and matches them to judges by name:
+ISBA 2022 general (PDF), CBA 2024 general "Judge Smart" guide (PDF) and the ISBA 2026 general Cook
+County page. Only the rating and a source link are kept. Matching requires the same first name (or
+a known nickname) and last name, and middle initials must agree when both records have one.
+Ambiguous names are skipped and reported. The CBA guides for 2020, 2022 and 2026 weren't
+available at their expected addresses, and voteforjudges.org (the Alliance of Bar Associations)
+refuses automated downloads, so neither is included yet.
+
 ## Outputs
 
 - `output/judges.csv` / `output/judges.json`: one row per judge (all 305; `published` = at least 200 sentenced cases).
-- `output/judges/<slug>.json`: detail for the 119 published judges: summary plus breakdowns by year and by offense.
+- `output/judges/<slug>.json`: detail for the 119 published judges: summary, breakdowns by year, offense, sentence type and felony class.
+- `output/cases/<slug>.json`: each published judge's individual sentences (no defendant demographics or case ids). Generated, not committed.
+- `output/ratings.csv` / `output/ratings.json`: bar association ratings matched to judges.
 
 ## Methodology
 

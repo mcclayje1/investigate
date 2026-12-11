@@ -91,3 +91,28 @@ export function prisonVerdict(j: Judge): { label: string; tone: "more" | "less" 
     ? { label: "Prison more often than peers", tone: "more" }
     : { label: "Prison less often than peers", tone: "less" };
 }
+
+export interface Rating {
+  slug: string; judge: string; name_as_rated: string; organization: string; organization_name: string;
+  election: string; kind: "retention" | "candidate"; rating: string; verdict: "positive" | "negative" | "none"; source_url: string;
+}
+let ratingsCache: Rating[] | null = null;
+export function ratingsFor(slug: string): Rating[] {
+  if (!ratingsCache) {
+    const f = path.join(OUTPUT, "ratings.json");
+    ratingsCache = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : [];
+  }
+  // Newest election first.
+  return ratingsCache!.filter((r) => r.slug === slug).sort((a, b) => b.election.localeCompare(a.election));
+}
+
+/** Plain-language label for a bar association rating. */
+export function ratingLabel(r: Rating): string {
+  if (r.kind === "retention") {
+    if (r.rating === "Yes") return "Recommended for retention";
+    if (r.rating === "No") return "Not recommended for retention";
+    if (r.rating === "No Rating") return "No rating";
+    return `${r.rating} for retention`;
+  }
+  return `${r.rating} as a candidate`;
+}
