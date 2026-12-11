@@ -1,0 +1,193 @@
+{
+ "judge": "Maura Slattery Boyle",
+ "cases": 1866,
+ "first_year": 2011,
+ "last_year": 2019,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.6886387995712755,
+ "prison_rate_cmp": 0.6913113869400972,
+ "expected_prison_rate": 0.5694028538514873,
+ "prison_se": 0.01070614912318039,
+ "cmp_cases": 1853,
+ "median_prison_months": 36.0,
+ "length_ratio": 1.0799394316908686,
+ "length_cases": 1279,
+ "trial_share": 0.07556270096463022,
+ "specialty_court_share": 0.0026838432635534087,
+ "prison_diff_pp": 12.190853308860994,
+ "prison_diff_ci95_pp": 2.0984052281433563,
+ "n_black": 1411.0,
+ "n_white": 130.0,
+ "n_hispanic": 305.0,
+ "black_white_gap_pp": 22.35759526628979,
+ "hispanic_white_gap_pp": 1.7600394287791463,
+ "bench_decisions": 408.0,
+ "bench_acquittal_rate": 0.6862745098039216,
+ "expected_bench_acquittal_rate": 0.6205511868045402,
+ "slug": "maura-slattery-boyle",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 9.295094519977454,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 289,
+   "prison_rate": 0.6228373702422145,
+   "expected": 0.5006586051305941
+  },
+  {
+   "year": 2012,
+   "cases": 342,
+   "prison_rate": 0.6929824561403509,
+   "expected": 0.5481697268352939
+  },
+  {
+   "year": 2013,
+   "cases": 273,
+   "prison_rate": 0.7582417582417582,
+   "expected": 0.6050334658527585
+  },
+  {
+   "year": 2014,
+   "cases": 258,
+   "prison_rate": 0.7131782945736435,
+   "expected": 0.5963521073830259
+  },
+  {
+   "year": 2015,
+   "cases": 235,
+   "prison_rate": 0.6297872340425532,
+   "expected": 0.5837182250508897
+  },
+  {
+   "year": 2016,
+   "cases": 193,
+   "prison_rate": 0.6839378238341969,
+   "expected": 0.5970122587322974
+  },
+  {
+   "year": 2017,
+   "cases": 76,
+   "prison_rate": 0.7105263157894737,
+   "expected": 0.56240144567182
+  },
+  {
+   "year": 2018,
+   "cases": 196,
+   "prison_rate": 0.7142857142857143,
+   "expected": 0.5783128293621888
+  },
+  {
+   "year": 2019,
+   "cases": 4,
+   "prison_rate": 0.75,
+   "expected": 0.8411175090637663
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 909,
+   "prison_rate": 0.6600660066006601,
+   "expected": 0.5158400426021976,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 162,
+   "prison_rate": 0.8395061728395061,
+   "expected": 0.8251479352881025,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 119,
+   "prison_rate": 0.4957983193277311,
+   "expected": 0.3074730764552274,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 82,
+   "prison_rate": 0.7560975609756098,
+   "expected": 0.6226275993903977,
+   "median_prison_months": 15.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 65,
+   "prison_rate": 0.7692307692307693,
+   "expected": 0.5746072849944527,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 59,
+   "prison_rate": 0.8135593220338984,
+   "expected": 0.6403705560483866,
+   "median_prison_months": 63.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 46,
+   "prison_rate": 0.5869565217391305,
+   "expected": 0.39412503960326456,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 43,
+   "prison_rate": 0.7209302325581395,
+   "expected": 0.7068822218925709,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 42,
+   "prison_rate": 0.9285714285714286,
+   "expected": 0.6781942396369613,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Failure to Register as a Sex Offender",
+   "cases": 41,
+   "prison_rate": 0.8780487804878049,
+   "expected": 0.7217358100808254,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 28,
+   "prison_rate": 0.75,
+   "expected": 0.6175323759540223,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 27,
+   "prison_rate": 0.8888888888888888,
+   "expected": 0.9184018242630555,
+   "median_prison_months": 180.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 24,
+   "prison_rate": 0.7916666666666666,
+   "expected": 0.6991651872088132,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 24,
+   "prison_rate": 0.5833333333333334,
+   "expected": 0.5790496450210786,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 20,
+   "prison_rate": 0.75,
+   "expected": 0.4586544144200187,
+   "median_prison_months": 48.0
+  }
+ ]
+}

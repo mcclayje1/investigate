@@ -1,0 +1,223 @@
+{
+ "judge": "James Michael Obbish",
+ "cases": 3104,
+ "first_year": 2011,
+ "last_year": 2024,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.6291881443298969,
+ "prison_rate_cmp": 0.6304700162074555,
+ "expected_prison_rate": 0.6044973192323538,
+ "prison_se": 0.007900729550274148,
+ "cmp_cases": 3085,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.990074355232334,
+ "length_cases": 1937,
+ "trial_share": 0.1014819587628866,
+ "specialty_court_share": 0.007089912987431518,
+ "prison_diff_pp": 2.597269697510163,
+ "prison_diff_ci95_pp": 1.548542991853733,
+ "n_black": 2331.0,
+ "n_white": 204.0,
+ "n_hispanic": 535.0,
+ "black_white_gap_pp": 13.208183896643662,
+ "hispanic_white_gap_pp": 1.8795572847272042,
+ "bench_decisions": 722.0,
+ "bench_acquittal_rate": 0.5720221606648199,
+ "expected_bench_acquittal_rate": 0.5787949910765313,
+ "slug": "james-michael-obbish",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 0.14568315033132784,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 192,
+   "prison_rate": 0.5364583333333334,
+   "expected": 0.5415041028238847
+  },
+  {
+   "year": 2012,
+   "cases": 303,
+   "prison_rate": 0.5313531353135313,
+   "expected": 0.5969586291662845
+  },
+  {
+   "year": 2013,
+   "cases": 329,
+   "prison_rate": 0.6474164133738601,
+   "expected": 0.6174175996920002
+  },
+  {
+   "year": 2014,
+   "cases": 355,
+   "prison_rate": 0.6676056338028169,
+   "expected": 0.6017594376580345
+  },
+  {
+   "year": 2015,
+   "cases": 326,
+   "prison_rate": 0.5920245398773006,
+   "expected": 0.5833548485212328
+  },
+  {
+   "year": 2016,
+   "cases": 320,
+   "prison_rate": 0.6625,
+   "expected": 0.6418832861285837
+  },
+  {
+   "year": 2017,
+   "cases": 267,
+   "prison_rate": 0.651685393258427,
+   "expected": 0.6581714263379584
+  },
+  {
+   "year": 2018,
+   "cases": 278,
+   "prison_rate": 0.7266187050359713,
+   "expected": 0.6509539926960297
+  },
+  {
+   "year": 2019,
+   "cases": 232,
+   "prison_rate": 0.6336206896551724,
+   "expected": 0.5861138071065262
+  },
+  {
+   "year": 2020,
+   "cases": 88,
+   "prison_rate": 0.6363636363636364,
+   "expected": 0.5452077937993214
+  },
+  {
+   "year": 2021,
+   "cases": 144,
+   "prison_rate": 0.5625,
+   "expected": 0.5914204552640986
+  },
+  {
+   "year": 2022,
+   "cases": 130,
+   "prison_rate": 0.6461538461538462,
+   "expected": 0.5744988166171301
+  },
+  {
+   "year": 2023,
+   "cases": 76,
+   "prison_rate": 0.6447368421052632,
+   "expected": 0.5512027354698591
+  },
+  {
+   "year": 2024,
+   "cases": 64,
+   "prison_rate": 0.640625,
+   "expected": 0.5733465724815576
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 709,
+   "prison_rate": 0.5543018335684062,
+   "expected": 0.512989652373663,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 379,
+   "prison_rate": 0.7255936675461742,
+   "expected": 0.7441365686017949,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 212,
+   "prison_rate": 0.29245283018867924,
+   "expected": 0.3327645101206515,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 198,
+   "prison_rate": 0.7373737373737373,
+   "expected": 0.6376864990909491,
+   "median_prison_months": 51.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 142,
+   "prison_rate": 0.9647887323943662,
+   "expected": 0.9488918167253858,
+   "median_prison_months": 120.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 138,
+   "prison_rate": 0.6739130434782609,
+   "expected": 0.6996918631266155,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 122,
+   "prison_rate": 0.5409836065573771,
+   "expected": 0.6197586705794867,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 110,
+   "prison_rate": 0.6818181818181818,
+   "expected": 0.6218106400651935,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 110,
+   "prison_rate": 0.6636363636363637,
+   "expected": 0.5036785419031057,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 104,
+   "prison_rate": 0.625,
+   "expected": 0.5902977000087337,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 102,
+   "prison_rate": 0.5098039215686274,
+   "expected": 0.38946528053102725,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Failure to Register as a Sex Offender",
+   "cases": 79,
+   "prison_rate": 0.7215189873417721,
+   "expected": 0.7137844207679349,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 78,
+   "prison_rate": 0.6923076923076923,
+   "expected": 0.6180115803141241,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 74,
+   "prison_rate": 0.7297297297297297,
+   "expected": 0.6866188427484382,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 63,
+   "prison_rate": 0.8571428571428571,
+   "expected": 0.8518096440801683,
+   "median_prison_months": 84.0
+  }
+ ]
+}

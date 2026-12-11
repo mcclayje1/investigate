@@ -1,1 +1,64 @@
-# investigate
+# investigate: Cook County judge analytics
+
+Per-judge felony statistics for the Circuit Court of Cook County, built from the
+Cook County State's Attorney's Office (CCSAO) case-level open data.
+
+## Run it
+
+```sh
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python pipeline/fetch.py   # ~600 MB into data/raw/ (gitignored)
+.venv/bin/python pipeline/build.py   # writes output/ in a few seconds
+```
+
+## Sources
+
+| Dataset | Portal id | Judge field | Coverage used |
+|---|---|---|---|
+| Sentencing | `tg8v-tm6u` | `SENTENCE_JUDGE` | 2011–2024 |
+| Dispositions | `apwk-dzx8` | `JUDGE` | 2011–2024 |
+
+The CCSAO stopped updating these datasets on 2024-12-30. Rows dated after 2024 are data-entry errors.
+
+## Outputs
+
+- `output/judges.csv` / `output/judges.json`: one row per judge (all 305; `published` = at least 200 sentenced cases).
+- `output/judges/<slug>.json`: detail for the 119 published judges: summary plus breakdowns by year and by offense.
+
+## Methodology
+
+**Unit.** One row per defendant per case: the primary charge, the current sentence and the original
+sentencing (not probation-violation resentencing). Felony classes X, 1, 2, 3 and 4 only.
+
+**Judge names** are normalized in `pipeline/judge_names.py`: whitespace and case are cleaned up,
+"Last, First" is flipped, and known variants are merged through an alias table.
+
+**Peer comparison.** Each case is compared with cases that *other* judges sentenced in the same
+offense category, felony class, year and courthouse district. A judge's *expected* rate is the
+average of those peer rates over the judge's own cases. So a judge isn't scored as harsh for
+drawing a heavier docket, or for sitting at 26th Street rather than a suburban courthouse.
+
+| Field | Meaning |
+|---|---|
+| `prison_rate` | Share of sentences to Illinois Dept. of Corrections |
+| `expected_prison_rate` | Peer rate for the same mix of charges |
+| `prison_diff_pp` | Actual minus expected, in percentage points (+ = harsher than peers) |
+| `prison_diff_ci95_pp` | 95% margin of error for `prison_diff_pp` |
+| `length_ratio` | Prison term relative to peers for the same cell (geometric mean; 1.10 = 10% longer) |
+| `trial_share` | Share of sentences that followed a trial rather than a plea |
+| `specialty_court_share` | Share of drug, mental-health, veterans or 2nd Chance probation sentences |
+| `bench_acquittal_rate` | In bench trials (the judge decides guilt), share of not-guilty findings (shown for 30+ decisions) |
+| `black_white_gap_pp` | (Black actual − expected) − (white actual − expected) prison rate (shown for 50+ cases per group) |
+| `black_white_gap_vs_typical_pp` | The gap above, minus the median judge's gap |
+
+## Known limitations (state these on the site)
+
+- **Most outcomes are negotiated.** About 90% of sentences follow guilty pleas, and prosecutors
+  shape those deals. A judge's numbers partly reflect the deals made in that courtroom.
+- **No criminal history.** Prior record drives Illinois sentencing: it decides probation
+  eligibility and extended terms, and the data doesn't include it. This is the main reason
+  nearly every judge shows a Black-white gap (median about 13 points). Race-gap metrics should
+  only be shown relative to the typical judge, with this caveat beside them.
+- **Assignments vary.** Specialty calls, such as drug or mental-health court, and judges'
+  rotations between courtrooms affect which cases a judge sees.
+- **Data ends in 2024**, and current judge assignments must come from the court's directory.

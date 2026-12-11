@@ -1,0 +1,187 @@
+{
+ "judge": "Mary C Roberts",
+ "cases": 1118,
+ "first_year": 2011,
+ "last_year": 2021,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.5223613595706619,
+ "prison_rate_cmp": 0.5228290062667861,
+ "expected_prison_rate": 0.5577654662716157,
+ "prison_se": 0.014370628526432842,
+ "cmp_cases": 1117,
+ "median_prison_months": 24.0,
+ "length_ratio": 0.9565437139732734,
+ "length_cases": 584,
+ "trial_share": 0.08407871198568873,
+ "specialty_court_share": 0.044722719141323794,
+ "prison_diff_pp": -3.493646000482964,
+ "prison_diff_ci95_pp": 2.816643191180837,
+ "n_black": 915.0,
+ "n_white": 84.0,
+ "n_hispanic": 115.0,
+ "black_white_gap_pp": 25.458903530107786,
+ "hispanic_white_gap_pp": 6.0840681407623025,
+ "bench_decisions": 172.0,
+ "bench_acquittal_rate": 0.563953488372093,
+ "expected_bench_acquittal_rate": 0.5908007683977193,
+ "slug": "mary-c-roberts",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 12.396402783795452,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 118,
+   "prison_rate": 0.5508474576271186,
+   "expected": 0.502504015846748
+  },
+  {
+   "year": 2012,
+   "cases": 116,
+   "prison_rate": 0.5431034482758621,
+   "expected": 0.5486972900187047
+  },
+  {
+   "year": 2013,
+   "cases": 209,
+   "prison_rate": 0.5358851674641149,
+   "expected": 0.5815239564691697
+  },
+  {
+   "year": 2014,
+   "cases": 273,
+   "prison_rate": 0.4908424908424908,
+   "expected": 0.5721360123946432
+  },
+  {
+   "year": 2015,
+   "cases": 398,
+   "prison_rate": 0.5276381909547738,
+   "expected": 0.5542111941816781
+  },
+  {
+   "year": 2016,
+   "cases": 2,
+   "prison_rate": 0.0,
+   "expected": 0.5889906634491091
+  },
+  {
+   "year": 2017,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.5939914163090129
+  },
+  {
+   "year": 2021,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": NaN
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 689,
+   "prison_rate": 0.49056603773584906,
+   "expected": 0.5404883241290298,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 103,
+   "prison_rate": 0.4174757281553398,
+   "expected": 0.6044194919450192,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 61,
+   "prison_rate": 0.8688524590163934,
+   "expected": 0.7569187997720095,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 38,
+   "prison_rate": 0.7368421052631579,
+   "expected": 0.6587544071519226,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 37,
+   "prison_rate": 0.4594594594594595,
+   "expected": 0.2950933023629956,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 34,
+   "prison_rate": 0.47058823529411764,
+   "expected": 0.5552554662625255,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 29,
+   "prison_rate": 0.6206896551724138,
+   "expected": 0.6209044763462008,
+   "median_prison_months": 51.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 17,
+   "prison_rate": 0.5294117647058824,
+   "expected": 0.5844195941640637,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Failure to Register as a Sex Offender",
+   "cases": 15,
+   "prison_rate": 0.8,
+   "expected": 0.6232801977757628,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 14,
+   "prison_rate": 0.7142857142857143,
+   "expected": 0.488391312642475,
+   "median_prison_months": 42.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 14,
+   "prison_rate": 0.6428571428571429,
+   "expected": 0.6149475559532142,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 12,
+   "prison_rate": 0.5833333333333334,
+   "expected": 0.40769332741555814,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 6,
+   "prison_rate": 0.5,
+   "expected": 0.5840626059340933,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Criminal Damage to Property",
+   "cases": 6,
+   "prison_rate": 0.16666666666666666,
+   "expected": 0.37193789534215066,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 5,
+   "prison_rate": 0.4,
+   "expected": 0.40682755153343386,
+   "median_prison_months": 18.0
+  }
+ ]
+}

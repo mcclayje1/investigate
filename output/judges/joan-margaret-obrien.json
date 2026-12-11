@@ -1,0 +1,205 @@
+{
+ "judge": "Joan Margaret O'Brien",
+ "cases": 1545,
+ "first_year": 2011,
+ "last_year": 2021,
+ "main_courthouse": "Bridgeview Courthouse",
+ "prison_rate": 0.6103559870550161,
+ "prison_rate_cmp": 0.6042780748663101,
+ "expected_prison_rate": 0.5732500612597665,
+ "prison_se": 0.01107841989796736,
+ "cmp_cases": 1496,
+ "median_prison_months": 24.0,
+ "length_ratio": 1.0378749118914623,
+ "length_cases": 884,
+ "trial_share": 0.02912621359223301,
+ "specialty_court_share": 0.01423948220064725,
+ "prison_diff_pp": 3.1028013606543614,
+ "prison_diff_ci95_pp": 2.1713703000016022,
+ "n_black": 1060.0,
+ "n_white": 261.0,
+ "n_hispanic": 167.0,
+ "black_white_gap_pp": 16.795172767713055,
+ "hispanic_white_gap_pp": 5.346641738402427,
+ "bench_decisions": 113.0,
+ "bench_acquittal_rate": 0.6902654867256637,
+ "expected_bench_acquittal_rate": 0.6791089894405674,
+ "slug": "joan-margaret-obrien",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 3.7326720214007203,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 2,
+   "prison_rate": 1.0,
+   "expected": 0.5064510427712973
+  },
+  {
+   "year": 2012,
+   "cases": 14,
+   "prison_rate": 0.35714285714285715,
+   "expected": 0.5743481230391091
+  },
+  {
+   "year": 2013,
+   "cases": 48,
+   "prison_rate": 0.3958333333333333,
+   "expected": 0.5164240519298158
+  },
+  {
+   "year": 2014,
+   "cases": 181,
+   "prison_rate": 0.6519337016574586,
+   "expected": 0.5916333276166525
+  },
+  {
+   "year": 2015,
+   "cases": 317,
+   "prison_rate": 0.5993690851735016,
+   "expected": 0.5760061121286809
+  },
+  {
+   "year": 2016,
+   "cases": 220,
+   "prison_rate": 0.6,
+   "expected": 0.5728769797718133
+  },
+  {
+   "year": 2017,
+   "cases": 219,
+   "prison_rate": 0.5388127853881278,
+   "expected": 0.5679945600683507
+  },
+  {
+   "year": 2018,
+   "cases": 194,
+   "prison_rate": 0.520618556701031,
+   "expected": 0.5004346384690338
+  },
+  {
+   "year": 2019,
+   "cases": 165,
+   "prison_rate": 0.6848484848484848,
+   "expected": 0.5861812793416127
+  },
+  {
+   "year": 2020,
+   "cases": 97,
+   "prison_rate": 0.7835051546391752,
+   "expected": 0.6561594082865014
+  },
+  {
+   "year": 2021,
+   "cases": 88,
+   "prison_rate": 0.7840909090909091,
+   "expected": 0.6159131405417116
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 253,
+   "prison_rate": 0.841897233201581,
+   "expected": 0.8037650339877283,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 252,
+   "prison_rate": 0.4642857142857143,
+   "expected": 0.3974936043059736,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 166,
+   "prison_rate": 0.6506024096385542,
+   "expected": 0.6372421266199058,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 115,
+   "prison_rate": 0.5304347826086957,
+   "expected": 0.4991865303166751,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 110,
+   "prison_rate": 0.4727272727272727,
+   "expected": 0.5582977551275277,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 91,
+   "prison_rate": 0.5934065934065934,
+   "expected": 0.6119143703072211,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 56,
+   "prison_rate": 0.7142857142857143,
+   "expected": 0.7308133545837718,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 50,
+   "prison_rate": 0.94,
+   "expected": 0.8987049028677151,
+   "median_prison_months": 120.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 49,
+   "prison_rate": 0.30612244897959184,
+   "expected": 0.2491061709618211,
+   "median_prison_months": 42.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 43,
+   "prison_rate": 0.5813953488372093,
+   "expected": 0.5123385218582588,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 39,
+   "prison_rate": 0.6410256410256411,
+   "expected": 0.6467649550155754,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Forgery",
+   "cases": 30,
+   "prison_rate": 0.4,
+   "expected": 0.34641741589709224,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 27,
+   "prison_rate": 0.4444444444444444,
+   "expected": 0.44475537394354053,
+   "median_prison_months": 27.0
+  },
+  {
+   "offense": "Credit Card Cases",
+   "cases": 25,
+   "prison_rate": 0.44,
+   "expected": 0.2622091982091982,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 25,
+   "prison_rate": 0.52,
+   "expected": 0.451151330938565,
+   "median_prison_months": 36.0
+  }
+ ]
+}

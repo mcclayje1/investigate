@@ -1,0 +1,217 @@
+{
+ "judge": "Dennis J Porter",
+ "cases": 2056,
+ "first_year": 2011,
+ "last_year": 2024,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.5690661478599222,
+ "prison_rate_cmp": 0.5675808031341821,
+ "expected_prison_rate": 0.5831026167822769,
+ "prison_se": 0.010040372359132677,
+ "cmp_cases": 2042,
+ "median_prison_months": 36.0,
+ "length_ratio": 1.0375784305330196,
+ "length_cases": 1153,
+ "trial_share": 0.07782101167315175,
+ "specialty_court_share": 0.0019455252918287938,
+ "prison_diff_pp": -1.5521813648094795,
+ "prison_diff_ci95_pp": 1.9679129823900046,
+ "n_black": 1577.0,
+ "n_white": 126.0,
+ "n_hispanic": 325.0,
+ "black_white_gap_pp": 14.885211459603164,
+ "hispanic_white_gap_pp": 3.146366467649628,
+ "bench_decisions": 411.0,
+ "bench_acquittal_rate": 0.5717761557177615,
+ "expected_bench_acquittal_rate": 0.6019604873099427,
+ "slug": "dennis-j-porter",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 1.8227107132908298,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 236,
+   "prison_rate": 0.5550847457627118,
+   "expected": 0.5617747775363895
+  },
+  {
+   "year": 2012,
+   "cases": 303,
+   "prison_rate": 0.49174917491749176,
+   "expected": 0.5672611332119322
+  },
+  {
+   "year": 2013,
+   "cases": 274,
+   "prison_rate": 0.6277372262773723,
+   "expected": 0.5907755528891382
+  },
+  {
+   "year": 2014,
+   "cases": 267,
+   "prison_rate": 0.6292134831460674,
+   "expected": 0.6005751207279472
+  },
+  {
+   "year": 2015,
+   "cases": 212,
+   "prison_rate": 0.5660377358490566,
+   "expected": 0.5780546079939581
+  },
+  {
+   "year": 2016,
+   "cases": 188,
+   "prison_rate": 0.5531914893617021,
+   "expected": 0.6037975199819045
+  },
+  {
+   "year": 2017,
+   "cases": 199,
+   "prison_rate": 0.6030150753768844,
+   "expected": 0.6001123863608029
+  },
+  {
+   "year": 2018,
+   "cases": 150,
+   "prison_rate": 0.44,
+   "expected": 0.5584148535332123
+  },
+  {
+   "year": 2019,
+   "cases": 147,
+   "prison_rate": 0.6258503401360545,
+   "expected": 0.5761439833377608
+  },
+  {
+   "year": 2020,
+   "cases": 65,
+   "prison_rate": 0.5692307692307692,
+   "expected": 0.573042346342356
+  },
+  {
+   "year": 2021,
+   "cases": 12,
+   "prison_rate": 0.75,
+   "expected": 0.8016290151147492
+  },
+  {
+   "year": 2022,
+   "cases": 2,
+   "prison_rate": 0.5,
+   "expected": 0.5155677655677655
+  },
+  {
+   "year": 2024,
+   "cases": 1,
+   "prison_rate": 1.0,
+   "expected": 0.36
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 681,
+   "prison_rate": 0.5095447870778267,
+   "expected": 0.5212014884174654,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 217,
+   "prison_rate": 0.7557603686635944,
+   "expected": 0.7774998481904409,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 144,
+   "prison_rate": 0.2916666666666667,
+   "expected": 0.3215664681140921,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 104,
+   "prison_rate": 0.5384615384615384,
+   "expected": 0.5817719493523534,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 98,
+   "prison_rate": 0.6326530612244898,
+   "expected": 0.5785571297717109,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 93,
+   "prison_rate": 0.5806451612903226,
+   "expected": 0.6194818290274535,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 63,
+   "prison_rate": 0.9523809523809523,
+   "expected": 0.9513508462284661,
+   "median_prison_months": 120.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 59,
+   "prison_rate": 0.4576271186440678,
+   "expected": 0.4227807824505162,
+   "median_prison_months": 42.0
+  },
+  {
+   "offense": "Failure to Register as a Sex Offender",
+   "cases": 55,
+   "prison_rate": 0.5818181818181818,
+   "expected": 0.7308897380744485,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 54,
+   "prison_rate": 0.46296296296296297,
+   "expected": 0.4857651095584569,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 53,
+   "prison_rate": 0.6037735849056604,
+   "expected": 0.6927767216736822,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 51,
+   "prison_rate": 0.7254901960784313,
+   "expected": 0.655948835684615,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 50,
+   "prison_rate": 0.34,
+   "expected": 0.6093944700148206,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 47,
+   "prison_rate": 0.5319148936170213,
+   "expected": 0.6152459516297168,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 42,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.6817011577253419,
+   "median_prison_months": 72.0
+  }
+ ]
+}

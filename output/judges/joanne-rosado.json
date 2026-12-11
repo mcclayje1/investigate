@@ -1,0 +1,163 @@
+{
+ "judge": "Joanne Rosado",
+ "cases": 305,
+ "first_year": 2021,
+ "last_year": 2024,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.5967213114754099,
+ "prison_rate_cmp": 0.5973597359735974,
+ "expected_prison_rate": 0.6121496159899076,
+ "prison_se": 0.023703856827402878,
+ "cmp_cases": 303,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9429841102907051,
+ "length_cases": 181,
+ "trial_share": 0.02622950819672131,
+ "specialty_court_share": 0.0,
+ "prison_diff_pp": -1.4789880016310208,
+ "prison_diff_ci95_pp": 4.645955938170964,
+ "n_black": 253.0,
+ "n_white": 13.0,
+ "n_hispanic": 36.0,
+ "black_white_gap_pp": null,
+ "hispanic_white_gap_pp": null,
+ "bench_decisions": 15.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "joanne-rosado",
+ "published": true,
+ "black_white_gap_vs_typical_pp": null,
+ "by_year": [
+  {
+   "year": 2021,
+   "cases": 45,
+   "prison_rate": 0.5555555555555556,
+   "expected": 0.575897133561018
+  },
+  {
+   "year": 2022,
+   "cases": 125,
+   "prison_rate": 0.624,
+   "expected": 0.6479053050056905
+  },
+  {
+   "year": 2023,
+   "cases": 63,
+   "prison_rate": 0.49206349206349204,
+   "expected": 0.6327223803055905
+  },
+  {
+   "year": 2024,
+   "cases": 72,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.5555127393756091
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 97,
+   "prison_rate": 0.7010309278350515,
+   "expected": 0.71280650967982,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 47,
+   "prison_rate": 0.425531914893617,
+   "expected": 0.3811083480751849,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 24,
+   "prison_rate": 0.5416666666666666,
+   "expected": 0.5826050746765864,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 15,
+   "prison_rate": 0.13333333333333333,
+   "expected": 0.35479824799957427,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 15,
+   "prison_rate": 0.26666666666666666,
+   "expected": 0.41100353184752164,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 11,
+   "prison_rate": 0.7272727272727273,
+   "expected": 0.5930021643866197,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 10,
+   "prison_rate": 0.8,
+   "expected": 0.6838562091503269,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 9,
+   "prison_rate": 1.0,
+   "expected": 0.9823391812865496,
+   "median_prison_months": 180.0
+  },
+  {
+   "offense": "Homicide",
+   "cases": 9,
+   "prison_rate": 1.0,
+   "expected": 0.9642857142857143,
+   "median_prison_months": 120.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 8,
+   "prison_rate": 0.5,
+   "expected": 0.6072037502391404,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 6,
+   "prison_rate": 1.0,
+   "expected": 0.8448513366066557,
+   "median_prison_months": 90.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 5,
+   "prison_rate": 0.4,
+   "expected": 0.5117773943054358,
+   "median_prison_months": 42.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 5,
+   "prison_rate": 0.4,
+   "expected": 0.3245532245532245,
+   "median_prison_months": 54.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 4,
+   "prison_rate": 0.25,
+   "expected": 0.5903111739745404,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 4,
+   "prison_rate": 0.25,
+   "expected": 0.5704032809295967,
+   "median_prison_months": 24.0
+  }
+ ]
+}

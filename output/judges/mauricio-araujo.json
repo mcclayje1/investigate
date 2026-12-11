@@ -1,0 +1,175 @@
+{
+ "judge": "Mauricio Araujo",
+ "cases": 1142,
+ "first_year": 2013,
+ "last_year": 2018,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.47197898423817863,
+ "prison_rate_cmp": 0.47197898423817863,
+ "expected_prison_rate": 0.5653783711701882,
+ "prison_se": 0.014048033347248265,
+ "cmp_cases": 1142,
+ "median_prison_months": 24.0,
+ "length_ratio": 1.0349795197196467,
+ "length_cases": 536,
+ "trial_share": 0.050788091068301226,
+ "specialty_court_share": 0.006134969325153374,
+ "prison_diff_pp": -9.339938693200956,
+ "prison_diff_ci95_pp": 2.75341453606066,
+ "n_black": 962.0,
+ "n_white": 68.0,
+ "n_hispanic": 109.0,
+ "black_white_gap_pp": 20.87435695537461,
+ "hispanic_white_gap_pp": 17.25916049131706,
+ "bench_decisions": 93.0,
+ "bench_acquittal_rate": 0.4838709677419355,
+ "expected_bench_acquittal_rate": 0.6399778505756823,
+ "slug": "mauricio-araujo",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 7.811856209062274,
+ "by_year": [
+  {
+   "year": 2013,
+   "cases": 32,
+   "prison_rate": 0.78125,
+   "expected": 0.6542641342167843
+  },
+  {
+   "year": 2014,
+   "cases": 275,
+   "prison_rate": 0.3054545454545455,
+   "expected": 0.5652529418523778
+  },
+  {
+   "year": 2015,
+   "cases": 220,
+   "prison_rate": 0.4727272727272727,
+   "expected": 0.5355304375491783
+  },
+  {
+   "year": 2016,
+   "cases": 231,
+   "prison_rate": 0.5454545454545454,
+   "expected": 0.5714748486597537
+  },
+  {
+   "year": 2017,
+   "cases": 269,
+   "prison_rate": 0.5650557620817844,
+   "expected": 0.5913855875602368
+  },
+  {
+   "year": 2018,
+   "cases": 115,
+   "prison_rate": 0.41739130434782606,
+   "expected": 0.5249650366703268
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 954,
+   "prison_rate": 0.42348008385744235,
+   "expected": 0.5332748600285099,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 90,
+   "prison_rate": 0.7777777777777778,
+   "expected": 0.8189092952775185,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 48,
+   "prison_rate": 0.7083333333333334,
+   "expected": 0.7057232606201115,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 8,
+   "prison_rate": 0.5,
+   "expected": 0.30043823675431186,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 6,
+   "prison_rate": 0.5,
+   "expected": 0.38470016024859527,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 6,
+   "prison_rate": 1.0,
+   "expected": 0.9585144927536232,
+   "median_prison_months": 216.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 6,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.5319638622427938,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 5,
+   "prison_rate": 0.6,
+   "expected": 0.7128571428571429,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Failure to Register as a Sex Offender",
+   "cases": 5,
+   "prison_rate": 0.4,
+   "expected": 0.7096200841458191,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 3,
+   "prison_rate": 1.0,
+   "expected": 0.6773607910751597,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 2,
+   "prison_rate": 0.0,
+   "expected": 0.6950252343186734,
+   "median_prison_months": NaN
+  },
+  {
+   "offense": "Burglary",
+   "cases": 2,
+   "prison_rate": 1.0,
+   "expected": 0.6971877663100086,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 2,
+   "prison_rate": 0.0,
+   "expected": 0.36624999999999996,
+   "median_prison_months": NaN
+  },
+  {
+   "offense": "Attempt Armed Robbery",
+   "cases": 1,
+   "prison_rate": 1.0,
+   "expected": 0.782608695652174,
+   "median_prison_months": 168.0
+  },
+  {
+   "offense": "Home Invasion",
+   "cases": 1,
+   "prison_rate": 1.0,
+   "expected": 0.9666666666666667,
+   "median_prison_months": 336.0
+  }
+ ]
+}

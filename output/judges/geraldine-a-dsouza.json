@@ -1,0 +1,193 @@
+{
+ "judge": "Geraldine A D'Souza",
+ "cases": 824,
+ "first_year": 2016,
+ "last_year": 2024,
+ "main_courthouse": "Markham Courthouse",
+ "prison_rate": 0.4405339805825243,
+ "prison_rate_cmp": 0.43546284224250326,
+ "expected_prison_rate": 0.4345310817156038,
+ "prison_se": 0.01402677223666821,
+ "cmp_cases": 767,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9895968106810475,
+ "length_cases": 312,
+ "trial_share": 0.024271844660194174,
+ "specialty_court_share": 0.0194884287454324,
+ "prison_diff_pp": 0.09317605268994722,
+ "prison_diff_ci95_pp": 2.749247358386969,
+ "n_black": 639.0,
+ "n_white": 58.0,
+ "n_hispanic": 65.0,
+ "black_white_gap_pp": -6.590148423931316,
+ "hispanic_white_gap_pp": -9.733106286164338,
+ "bench_decisions": 11.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "geraldine-a-dsouza",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -19.65264917024365,
+ "by_year": [
+  {
+   "year": 2016,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.2647058823529412
+  },
+  {
+   "year": 2017,
+   "cases": 19,
+   "prison_rate": 0.42105263157894735,
+   "expected": 0.52357938687573
+  },
+  {
+   "year": 2018,
+   "cases": 153,
+   "prison_rate": 0.3660130718954248,
+   "expected": 0.3778000538640002
+  },
+  {
+   "year": 2019,
+   "cases": 137,
+   "prison_rate": 0.45985401459854014,
+   "expected": 0.4413325080480506
+  },
+  {
+   "year": 2020,
+   "cases": 41,
+   "prison_rate": 0.5365853658536586,
+   "expected": 0.44939291101055806
+  },
+  {
+   "year": 2021,
+   "cases": 87,
+   "prison_rate": 0.40229885057471265,
+   "expected": 0.4047568771759056
+  },
+  {
+   "year": 2022,
+   "cases": 106,
+   "prison_rate": 0.49056603773584906,
+   "expected": 0.5254697488715224
+  },
+  {
+   "year": 2023,
+   "cases": 162,
+   "prison_rate": 0.47530864197530864,
+   "expected": 0.47278853091353096
+  },
+  {
+   "year": 2024,
+   "cases": 118,
+   "prison_rate": 0.423728813559322,
+   "expected": 0.37037562202149854
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 193,
+   "prison_rate": 0.43523316062176165,
+   "expected": 0.4521012401098904,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 64,
+   "prison_rate": 0.234375,
+   "expected": 0.157692799341959,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 48,
+   "prison_rate": 0.2916666666666667,
+   "expected": 0.35893053639630895,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 45,
+   "prison_rate": 0.4222222222222222,
+   "expected": 0.38722742494672324,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 43,
+   "prison_rate": 0.7906976744186046,
+   "expected": 0.8921029520455632,
+   "median_prison_months": 168.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 40,
+   "prison_rate": 0.475,
+   "expected": 0.42176276655443323,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 37,
+   "prison_rate": 0.5405405405405406,
+   "expected": 0.4940224452038476,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 35,
+   "prison_rate": 0.45714285714285713,
+   "expected": 0.389482259087076,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 28,
+   "prison_rate": 0.8214285714285714,
+   "expected": 0.6437389770723103,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 24,
+   "prison_rate": 0.4166666666666667,
+   "expected": 0.3439662461721285,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 22,
+   "prison_rate": 0.13636363636363635,
+   "expected": 0.2145238095238095,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 22,
+   "prison_rate": 0.6363636363636364,
+   "expected": 0.5270892687559354,
+   "median_prison_months": 45.0
+  },
+  {
+   "offense": "Forgery",
+   "cases": 18,
+   "prison_rate": 0.16666666666666666,
+   "expected": 0.13670033670033668,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 16,
+   "prison_rate": 0.25,
+   "expected": 0.31378833584715937,
+   "median_prison_months": 15.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 16,
+   "prison_rate": 0.625,
+   "expected": 0.4106467904855002,
+   "median_prison_months": 12.0
+  }
+ ]
+}

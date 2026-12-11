@@ -1,0 +1,193 @@
+{
+ "judge": "Tommy Brewer",
+ "cases": 237,
+ "first_year": 2013,
+ "last_year": 2022,
+ "main_courthouse": "Markham Courthouse",
+ "prison_rate": 0.4472573839662447,
+ "prison_rate_cmp": 0.45021645021645024,
+ "expected_prison_rate": 0.4725996905453864,
+ "prison_se": 0.02821525420062381,
+ "cmp_cases": 231,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9598670696728517,
+ "length_cases": 102,
+ "trial_share": 0.13924050632911392,
+ "specialty_court_share": 0.00425531914893617,
+ "prison_diff_pp": -2.238324032893618,
+ "prison_diff_ci95_pp": 5.530189823322267,
+ "n_black": 170.0,
+ "n_white": 36.0,
+ "n_hispanic": 21.0,
+ "black_white_gap_pp": null,
+ "hispanic_white_gap_pp": null,
+ "bench_decisions": 1.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "tommy-brewer",
+ "published": true,
+ "black_white_gap_vs_typical_pp": null,
+ "by_year": [
+  {
+   "year": 2013,
+   "cases": 40,
+   "prison_rate": 0.375,
+   "expected": 0.4421080296027233
+  },
+  {
+   "year": 2014,
+   "cases": 62,
+   "prison_rate": 0.3387096774193548,
+   "expected": 0.46473966652789467
+  },
+  {
+   "year": 2015,
+   "cases": 47,
+   "prison_rate": 0.425531914893617,
+   "expected": 0.42767571827294903
+  },
+  {
+   "year": 2016,
+   "cases": 40,
+   "prison_rate": 0.65,
+   "expected": 0.5123896293498876
+  },
+  {
+   "year": 2017,
+   "cases": 20,
+   "prison_rate": 0.65,
+   "expected": 0.5747554683728129
+  },
+  {
+   "year": 2018,
+   "cases": 13,
+   "prison_rate": 0.3076923076923077,
+   "expected": 0.3036865169800914
+  },
+  {
+   "year": 2019,
+   "cases": 11,
+   "prison_rate": 0.5454545454545454,
+   "expected": 0.762936083524319
+  },
+  {
+   "year": 2020,
+   "cases": 2,
+   "prison_rate": 0.0,
+   "expected": 0.3333333333333333
+  },
+  {
+   "year": 2022,
+   "cases": 2,
+   "prison_rate": 0.5,
+   "expected": 0.33561341571050307
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 56,
+   "prison_rate": 0.2857142857142857,
+   "expected": 0.3260914743785314,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 20,
+   "prison_rate": 0.45,
+   "expected": 0.5496214561964666,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 18,
+   "prison_rate": 0.5,
+   "expected": 0.4488360964874063,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 17,
+   "prison_rate": 0.5294117647058824,
+   "expected": 0.6771479143804761,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 16,
+   "prison_rate": 0.9375,
+   "expected": 0.948288287067158,
+   "median_prison_months": 120.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 13,
+   "prison_rate": 0.15384615384615385,
+   "expected": 0.3285133136094674,
+   "median_prison_months": 42.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 9,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.422866344605475,
+   "median_prison_months": 42.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 8,
+   "prison_rate": 0.625,
+   "expected": 0.5978283908789785,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 7,
+   "prison_rate": 0.5714285714285714,
+   "expected": 0.3913370582199474,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 7,
+   "prison_rate": 0.2857142857142857,
+   "expected": 0.17244897959183672,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 7,
+   "prison_rate": 0.0,
+   "expected": 0.3450310559006211,
+   "median_prison_months": NaN
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 7,
+   "prison_rate": 0.5714285714285714,
+   "expected": 0.3218142128144839,
+   "median_prison_months": 20.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 6,
+   "prison_rate": 0.16666666666666666,
+   "expected": 0.3862781954887218,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 6,
+   "prison_rate": 0.16666666666666666,
+   "expected": 0.47815163519747567,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 5,
+   "prison_rate": 0.6,
+   "expected": 0.5214285714285715,
+   "median_prison_months": 48.0
+  }
+ ]
+}

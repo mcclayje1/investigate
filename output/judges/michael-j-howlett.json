@@ -1,0 +1,163 @@
+{
+ "judge": "Michael J Howlett",
+ "cases": 427,
+ "first_year": 2011,
+ "last_year": 2022,
+ "main_courthouse": "Skokie Courthouse",
+ "prison_rate": 0.5035128805620609,
+ "prison_rate_cmp": 0.5035460992907801,
+ "expected_prison_rate": 0.5630752393134983,
+ "prison_se": 0.021517171974723557,
+ "cmp_cases": 423,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9373356570915109,
+ "length_cases": 211,
+ "trial_share": 0.01639344262295082,
+ "specialty_court_share": 0.00702576112412178,
+ "prison_diff_pp": -5.952914002271825,
+ "prison_diff_ci95_pp": 4.217365707045817,
+ "n_black": 183.0,
+ "n_white": 76.0,
+ "n_hispanic": 157.0,
+ "black_white_gap_pp": 12.570428044211598,
+ "hispanic_white_gap_pp": -9.063606009140956,
+ "bench_decisions": 53.0,
+ "bench_acquittal_rate": 0.5094339622641509,
+ "expected_bench_acquittal_rate": 0.5275509027860129,
+ "slug": "michael-j-howlett",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -0.49207270210073695,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 84,
+   "prison_rate": 0.5238095238095238,
+   "expected": 0.5834194143374084
+  },
+  {
+   "year": 2012,
+   "cases": 311,
+   "prison_rate": 0.49517684887459806,
+   "expected": 0.5691737472196581
+  },
+  {
+   "year": 2013,
+   "cases": 31,
+   "prison_rate": 0.5483870967741935,
+   "expected": 0.4563426660377409
+  },
+  {
+   "year": 2022,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.3048780487804878
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 102,
+   "prison_rate": 0.43137254901960786,
+   "expected": 0.48264393124868094,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 55,
+   "prison_rate": 0.03636363636363636,
+   "expected": 0.24599610438500463,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 53,
+   "prison_rate": 0.6037735849056604,
+   "expected": 0.685399299892023,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 35,
+   "prison_rate": 0.7142857142857143,
+   "expected": 0.6397997460359411,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 27,
+   "prison_rate": 0.7407407407407407,
+   "expected": 0.8341053889378182,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 25,
+   "prison_rate": 0.8,
+   "expected": 0.735432698038094,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 24,
+   "prison_rate": 0.375,
+   "expected": 0.5525411493829017,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 20,
+   "prison_rate": 0.4,
+   "expected": 0.6711262815638923,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 13,
+   "prison_rate": 0.6923076923076923,
+   "expected": 0.5584045584045584,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 12,
+   "prison_rate": 0.5833333333333334,
+   "expected": 0.5746268656716417,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 10,
+   "prison_rate": 0.8,
+   "expected": 0.5960626453971419,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 9,
+   "prison_rate": 1.0,
+   "expected": 0.9814814814814815,
+   "median_prison_months": 84.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 8,
+   "prison_rate": 0.75,
+   "expected": 0.5499763531181461,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Robbery",
+   "cases": 6,
+   "prison_rate": 0.5,
+   "expected": 0.7141779788838614,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 3,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.6969696969696969,
+   "median_prison_months": 24.0
+  }
+ ]
+}

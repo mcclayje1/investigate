@@ -1,0 +1,175 @@
+{
+ "judge": "Eulalia V De La Rosa",
+ "cases": 337,
+ "first_year": 2018,
+ "last_year": 2024,
+ "main_courthouse": "Maywood Courthouse",
+ "prison_rate": 0.2789317507418398,
+ "prison_rate_cmp": 0.2733118971061093,
+ "expected_prison_rate": 0.19000518972518726,
+ "prison_se": 0.01932039270702673,
+ "cmp_cases": 311,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9673156805065498,
+ "length_cases": 72,
+ "trial_share": 0.011869436201780416,
+ "specialty_court_share": 0.0,
+ "prison_diff_pp": 8.330670738092206,
+ "prison_diff_ci95_pp": 3.7867969705772393,
+ "n_black": 160.0,
+ "n_white": 44.0,
+ "n_hispanic": 97.0,
+ "black_white_gap_pp": null,
+ "hispanic_white_gap_pp": null,
+ "bench_decisions": 2.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "eulalia-v-de-la-rosa",
+ "published": true,
+ "black_white_gap_vs_typical_pp": null,
+ "by_year": [
+  {
+   "year": 2018,
+   "cases": 10,
+   "prison_rate": 0.4,
+   "expected": 0.488860771423859
+  },
+  {
+   "year": 2019,
+   "cases": 6,
+   "prison_rate": 0.0,
+   "expected": 0.3509803921568627
+  },
+  {
+   "year": 2020,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": NaN
+  },
+  {
+   "year": 2022,
+   "cases": 10,
+   "prison_rate": 0.4,
+   "expected": 0.35882976672450356
+  },
+  {
+   "year": 2023,
+   "cases": 160,
+   "prison_rate": 0.36875,
+   "expected": 0.22364899268275457
+  },
+  {
+   "year": 2024,
+   "cases": 150,
+   "prison_rate": 0.18,
+   "expected": 0.11576466950416532
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 66,
+   "prison_rate": 0.18181818181818182,
+   "expected": 0.1741162555475902,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 33,
+   "prison_rate": 0.30303030303030304,
+   "expected": 0.15,
+   "median_prison_months": 21.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 27,
+   "prison_rate": 0.2962962962962963,
+   "expected": 0.11240771612288641,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 25,
+   "prison_rate": 0.44,
+   "expected": 0.21858450628416193,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 23,
+   "prison_rate": 0.2608695652173913,
+   "expected": 0.2612146307798482,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 17,
+   "prison_rate": 0.11764705882352941,
+   "expected": 0.20329330595874712,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 16,
+   "prison_rate": 0.125,
+   "expected": 0.12805228758169934,
+   "median_prison_months": 27.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 15,
+   "prison_rate": 0.13333333333333333,
+   "expected": 0.24803767660910517,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 12,
+   "prison_rate": 0.16666666666666666,
+   "expected": 0.09901960784313725,
+   "median_prison_months": 45.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 12,
+   "prison_rate": 0.25,
+   "expected": 0.26401420217209687,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 11,
+   "prison_rate": 0.18181818181818182,
+   "expected": 0.027777777777777776,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 7,
+   "prison_rate": 0.2857142857142857,
+   "expected": 0.25,
+   "median_prison_months": 78.0
+  },
+  {
+   "offense": "Domestic Battery",
+   "cases": 6,
+   "prison_rate": 0.0,
+   "expected": 0.1111111111111111,
+   "median_prison_months": NaN
+  },
+  {
+   "offense": "Arson",
+   "cases": 6,
+   "prison_rate": 0.5,
+   "expected": 1.0,
+   "median_prison_months": 144.0
+  },
+  {
+   "offense": "Criminal Damage to Property",
+   "cases": 6,
+   "prison_rate": 0.16666666666666666,
+   "expected": 0.023809523809523808,
+   "median_prison_months": 18.0
+  }
+ ]
+}

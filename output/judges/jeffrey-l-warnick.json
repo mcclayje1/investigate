@@ -1,0 +1,181 @@
+{
+ "judge": "Jeffrey L Warnick",
+ "cases": 477,
+ "first_year": 2012,
+ "last_year": 2022,
+ "main_courthouse": "Skokie Courthouse",
+ "prison_rate": 0.48846960167714887,
+ "prison_rate_cmp": 0.47404063205417607,
+ "expected_prison_rate": 0.4928786418978837,
+ "prison_se": 0.020143566754322405,
+ "cmp_cases": 443,
+ "median_prison_months": 36.0,
+ "length_ratio": 1.0150623377064378,
+ "length_cases": 204,
+ "trial_share": 0.027253668763102725,
+ "specialty_court_share": 0.025157232704402517,
+ "prison_diff_pp": -1.8838009843707648,
+ "prison_diff_ci95_pp": 3.9481390838471917,
+ "n_black": 174.0,
+ "n_white": 163.0,
+ "n_hispanic": 86.0,
+ "black_white_gap_pp": 10.138213940717206,
+ "hispanic_white_gap_pp": 3.6200056666669256,
+ "bench_decisions": 12.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "jeffrey-l-warnick",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -2.9242868055951288,
+ "by_year": [
+  {
+   "year": 2012,
+   "cases": 3,
+   "prison_rate": 0.0,
+   "expected": 0.5068884575952124
+  },
+  {
+   "year": 2013,
+   "cases": 7,
+   "prison_rate": 0.0,
+   "expected": 0.285257215988299
+  },
+  {
+   "year": 2014,
+   "cases": 6,
+   "prison_rate": 0.16666666666666666,
+   "expected": 0.3928583044559861
+  },
+  {
+   "year": 2015,
+   "cases": 249,
+   "prison_rate": 0.5341365461847389,
+   "expected": 0.5241957975774832
+  },
+  {
+   "year": 2016,
+   "cases": 203,
+   "prison_rate": 0.46798029556650245,
+   "expected": 0.46047788498785014
+  },
+  {
+   "year": 2017,
+   "cases": 7,
+   "prison_rate": 0.5714285714285714,
+   "expected": 0.6118736071197871
+  },
+  {
+   "year": 2022,
+   "cases": 2,
+   "prison_rate": 0.0,
+   "expected": 0.5263157894736842
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Aggravated DUI",
+   "cases": 71,
+   "prison_rate": 0.29577464788732394,
+   "expected": 0.22417186743294573,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 64,
+   "prison_rate": 0.390625,
+   "expected": 0.48263133767141864,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 62,
+   "prison_rate": 0.3225806451612903,
+   "expected": 0.4381090848001189,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 38,
+   "prison_rate": 0.7368421052631579,
+   "expected": 0.5544437989804124,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 27,
+   "prison_rate": 0.8148148148148148,
+   "expected": 0.7907218442932729,
+   "median_prison_months": 84.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 25,
+   "prison_rate": 0.48,
+   "expected": 0.46611280716680853,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 23,
+   "prison_rate": 0.4782608695652174,
+   "expected": 0.5808441558441558,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 22,
+   "prison_rate": 1.0,
+   "expected": 0.9144871748749864,
+   "median_prison_months": 108.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 21,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.3430008289067227,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 15,
+   "prison_rate": 0.4666666666666667,
+   "expected": 0.7769625189862192,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 15,
+   "prison_rate": 0.13333333333333333,
+   "expected": 0.3237373737373737,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Aggravated Robbery",
+   "cases": 9,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.8518518518518517,
+   "median_prison_months": 120.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 8,
+   "prison_rate": 0.625,
+   "expected": 0.45193713450292394,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Credit Card Cases",
+   "cases": 8,
+   "prison_rate": 0.375,
+   "expected": 0.14285714285714285,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Violation Order Of Protection",
+   "cases": 7,
+   "prison_rate": 0.5714285714285714,
+   "expected": 0.0,
+   "median_prison_months": 18.0
+  }
+ ]
+}

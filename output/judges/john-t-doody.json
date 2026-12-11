@@ -1,0 +1,87 @@
+{
+ "judge": "John T Doody",
+ "cases": 583,
+ "first_year": 2011,
+ "last_year": 2013,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.3996569468267582,
+ "prison_rate_cmp": 0.3993115318416523,
+ "expected_prison_rate": 0.5222134775705959,
+ "prison_se": 0.02043399876559191,
+ "cmp_cases": 581,
+ "median_prison_months": 36.0,
+ "length_ratio": 1.0581956335071971,
+ "length_cases": 231,
+ "trial_share": 0.08576329331046312,
+ "specialty_court_share": 0.010291595197255575,
+ "prison_diff_pp": -12.29019457289436,
+ "prison_diff_ci95_pp": 4.005063758056014,
+ "n_black": 477.0,
+ "n_white": 34.0,
+ "n_hispanic": 68.0,
+ "black_white_gap_pp": null,
+ "hispanic_white_gap_pp": null,
+ "bench_decisions": 72.0,
+ "bench_acquittal_rate": 0.3888888888888889,
+ "expected_bench_acquittal_rate": 0.5364212479011882,
+ "slug": "john-t-doody",
+ "published": true,
+ "black_white_gap_vs_typical_pp": null,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 317,
+   "prison_rate": 0.4195583596214511,
+   "expected": 0.517909367842822
+  },
+  {
+   "year": 2012,
+   "cases": 257,
+   "prison_rate": 0.38132295719844356,
+   "expected": 0.5259320627269795
+  },
+  {
+   "year": 2013,
+   "cases": 9,
+   "prison_rate": 0.2222222222222222,
+   "expected": 0.5684538741068449
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 536,
+   "prison_rate": 0.3917910447761194,
+   "expected": 0.5101609739480617,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 38,
+   "prison_rate": 0.4473684210526316,
+   "expected": 0.6642278438890669,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 7,
+   "prison_rate": 0.7142857142857143,
+   "expected": 0.6351865145834995,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 1,
+   "prison_rate": 1.0,
+   "expected": 0.7829457364341085,
+   "median_prison_months": 78.0
+  },
+  {
+   "offense": "Possession of Contraband in Penal Institution",
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": NaN,
+   "median_prison_months": NaN
+  }
+ ]
+}

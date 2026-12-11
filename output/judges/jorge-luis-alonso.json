@@ -1,0 +1,163 @@
+{
+ "judge": "Jorge Luis Alonso",
+ "cases": 1139,
+ "first_year": 2011,
+ "last_year": 2014,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.6022827041264267,
+ "prison_rate_cmp": 0.6024626209322779,
+ "expected_prison_rate": 0.5690837416234943,
+ "prison_se": 0.013596465177664403,
+ "cmp_cases": 1137,
+ "median_prison_months": 36.0,
+ "length_ratio": 1.0762788514009183,
+ "length_cases": 682,
+ "trial_share": 0.04214223002633889,
+ "specialty_court_share": 0.008787346221441126,
+ "prison_diff_pp": 3.3378879308783582,
+ "prison_diff_ci95_pp": 2.664907174822223,
+ "n_black": 881.0,
+ "n_white": 75.0,
+ "n_hispanic": 172.0,
+ "black_white_gap_pp": 20.13236951557014,
+ "hispanic_white_gap_pp": 7.932492959382189,
+ "bench_decisions": 190.0,
+ "bench_acquittal_rate": 0.6894736842105263,
+ "expected_bench_acquittal_rate": 0.6283191694536799,
+ "slug": "jorge-luis-alonso",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 7.0698687692578055,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 248,
+   "prison_rate": 0.5806451612903226,
+   "expected": 0.5379656574958439
+  },
+  {
+   "year": 2012,
+   "cases": 328,
+   "prison_rate": 0.5640243902439024,
+   "expected": 0.5741124155745
+  },
+  {
+   "year": 2013,
+   "cases": 299,
+   "prison_rate": 0.6622073578595318,
+   "expected": 0.5778219131518211
+  },
+  {
+   "year": 2014,
+   "cases": 264,
+   "prison_rate": 0.6022727272727273,
+   "expected": 0.5821029372000406
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 363,
+   "prison_rate": 0.5950413223140496,
+   "expected": 0.5320136243664612,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 104,
+   "prison_rate": 0.7788461538461539,
+   "expected": 0.7551454613490252,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 101,
+   "prison_rate": 0.4158415841584158,
+   "expected": 0.2955075199572234,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 60,
+   "prison_rate": 0.65,
+   "expected": 0.6492315780454389,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 56,
+   "prison_rate": 0.625,
+   "expected": 0.6021970438786374,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 49,
+   "prison_rate": 0.7142857142857143,
+   "expected": 0.621019532802666,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 44,
+   "prison_rate": 0.6136363636363636,
+   "expected": 0.6153564675019534,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 42,
+   "prison_rate": 0.8571428571428571,
+   "expected": 0.7702217935345397,
+   "median_prison_months": 120.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 40,
+   "prison_rate": 0.475,
+   "expected": 0.5629449607621793,
+   "median_prison_months": 45.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 34,
+   "prison_rate": 0.38235294117647056,
+   "expected": 0.4778919393855985,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 34,
+   "prison_rate": 0.9705882352941176,
+   "expected": 0.9359765947022183,
+   "median_prison_months": 120.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 26,
+   "prison_rate": 0.7307692307692307,
+   "expected": 0.6587400959313334,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 25,
+   "prison_rate": 0.32,
+   "expected": 0.49552065423870695,
+   "median_prison_months": 51.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 21,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.41260393393852046,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Failure to Register as a Sex Offender",
+   "cases": 18,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.7115454704299646,
+   "median_prison_months": 36.0
+  }
+ ]
+}

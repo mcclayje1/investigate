@@ -1,0 +1,205 @@
+{
+ "judge": "Diana Kenworthy",
+ "cases": 619,
+ "first_year": 2011,
+ "last_year": 2024,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.5395799676898223,
+ "prison_rate_cmp": 0.5354200988467874,
+ "expected_prison_rate": 0.6027964102586686,
+ "prison_se": 0.017552694143148036,
+ "cmp_cases": 607,
+ "median_prison_months": 24.0,
+ "length_ratio": 0.908363847977584,
+ "length_cases": 322,
+ "trial_share": 0.04038772213247173,
+ "specialty_court_share": 0.009693053311793215,
+ "prison_diff_pp": -6.737631141188116,
+ "prison_diff_ci95_pp": 3.440328052057015,
+ "n_black": 472.0,
+ "n_white": 42.0,
+ "n_hispanic": 90.0,
+ "black_white_gap_pp": null,
+ "hispanic_white_gap_pp": null,
+ "bench_decisions": 34.0,
+ "bench_acquittal_rate": 0.5882352941176471,
+ "expected_bench_acquittal_rate": 0.7067372147011493,
+ "slug": "diana-kenworthy",
+ "published": true,
+ "black_white_gap_vs_typical_pp": null,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.9333333333333333
+  },
+  {
+   "year": 2015,
+   "cases": 2,
+   "prison_rate": 1.0,
+   "expected": 0.7802197802197802
+  },
+  {
+   "year": 2016,
+   "cases": 2,
+   "prison_rate": 0.5,
+   "expected": 0.8125
+  },
+  {
+   "year": 2017,
+   "cases": 10,
+   "prison_rate": 0.3,
+   "expected": 0.6636363636363638
+  },
+  {
+   "year": 2018,
+   "cases": 3,
+   "prison_rate": 1.0,
+   "expected": 0.923076923076923
+  },
+  {
+   "year": 2019,
+   "cases": 92,
+   "prison_rate": 0.5,
+   "expected": 0.574046234647824
+  },
+  {
+   "year": 2020,
+   "cases": 95,
+   "prison_rate": 0.5263157894736842,
+   "expected": 0.5645825340133013
+  },
+  {
+   "year": 2021,
+   "cases": 126,
+   "prison_rate": 0.5,
+   "expected": 0.618336130880986
+  },
+  {
+   "year": 2022,
+   "cases": 117,
+   "prison_rate": 0.5213675213675214,
+   "expected": 0.6201216905474245
+  },
+  {
+   "year": 2023,
+   "cases": 98,
+   "prison_rate": 0.6122448979591837,
+   "expected": 0.6388826023129619
+  },
+  {
+   "year": 2024,
+   "cases": 73,
+   "prison_rate": 0.6164383561643836,
+   "expected": 0.5516456577903474
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 155,
+   "prison_rate": 0.6451612903225806,
+   "expected": 0.6643416908806257,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 116,
+   "prison_rate": 0.3275862068965517,
+   "expected": 0.4409864427755683,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 39,
+   "prison_rate": 0.2564102564102564,
+   "expected": 0.37398485809338367,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 26,
+   "prison_rate": 0.3076923076923077,
+   "expected": 0.5834412938695775,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 23,
+   "prison_rate": 0.5217391304347826,
+   "expected": 0.6215429675427528,
+   "median_prison_months": 33.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 23,
+   "prison_rate": 0.8260869565217391,
+   "expected": 0.8461056607669346,
+   "median_prison_months": 84.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 21,
+   "prison_rate": 0.5714285714285714,
+   "expected": 0.679176450250494,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 21,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.5904820621869438,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 16,
+   "prison_rate": 0.9375,
+   "expected": 0.8934364639155911,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 16,
+   "prison_rate": 0.375,
+   "expected": 0.47386602033650943,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 15,
+   "prison_rate": 0.2,
+   "expected": 0.3790278349101879,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 14,
+   "prison_rate": 0.6428571428571429,
+   "expected": 0.5200783468888031,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Violation Order Of Protection",
+   "cases": 14,
+   "prison_rate": 0.5714285714285714,
+   "expected": 0.7735249869178441,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 14,
+   "prison_rate": 0.6428571428571429,
+   "expected": 0.7202438380828211,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 13,
+   "prison_rate": 0.6923076923076923,
+   "expected": 0.6933122765458095,
+   "median_prison_months": 24.0
+  }
+ ]
+}

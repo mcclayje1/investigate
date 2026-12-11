@@ -1,0 +1,157 @@
+{
+ "judge": "Thomas M Tucker",
+ "cases": 889,
+ "first_year": 2011,
+ "last_year": 2013,
+ "main_courthouse": "Maywood Courthouse",
+ "prison_rate": 0.2924634420697413,
+ "prison_rate_cmp": 0.2882147024504084,
+ "expected_prison_rate": 0.4408376845117316,
+ "prison_se": 0.01425082158869777,
+ "cmp_cases": 857,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.7851084892149479,
+ "length_cases": 237,
+ "trial_share": 0.043869516310461196,
+ "specialty_court_share": 0.013559322033898305,
+ "prison_diff_pp": -15.262298206132318,
+ "prison_diff_ci95_pp": 2.793161031384763,
+ "n_black": 350.0,
+ "n_white": 214.0,
+ "n_hispanic": 252.0,
+ "black_white_gap_pp": -0.2838368301335631,
+ "hispanic_white_gap_pp": -6.152652053186738,
+ "bench_decisions": 102.0,
+ "bench_acquittal_rate": 0.6666666666666666,
+ "expected_bench_acquittal_rate": 0.5393383951621405,
+ "slug": "thomas-m-tucker",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -13.346337576445897,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 481,
+   "prison_rate": 0.25571725571725573,
+   "expected": 0.4405209059047305
+  },
+  {
+   "year": 2012,
+   "cases": 402,
+   "prison_rate": 0.3308457711442786,
+   "expected": 0.4381677463324572
+  },
+  {
+   "year": 2013,
+   "cases": 6,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.634016503324757
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 153,
+   "prison_rate": 0.13071895424836602,
+   "expected": 0.36294293139204015,
+   "median_prison_months": 42.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 96,
+   "prison_rate": 0.1875,
+   "expected": 0.2095551953754445,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 95,
+   "prison_rate": 0.2736842105263158,
+   "expected": 0.3716694739487361,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 89,
+   "prison_rate": 0.39325842696629215,
+   "expected": 0.5519845629432113,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 70,
+   "prison_rate": 0.4142857142857143,
+   "expected": 0.642576497103786,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 62,
+   "prison_rate": 0.16129032258064516,
+   "expected": 0.4095458740468806,
+   "median_prison_months": 15.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 58,
+   "prison_rate": 0.39655172413793105,
+   "expected": 0.6858733840737732,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 37,
+   "prison_rate": 0.35135135135135137,
+   "expected": 0.727888182299947,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 35,
+   "prison_rate": 0.37142857142857144,
+   "expected": 0.2925578652513637,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 24,
+   "prison_rate": 0.4166666666666667,
+   "expected": 0.3781694738216476,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 18,
+   "prison_rate": 0.16666666666666666,
+   "expected": 0.23778966131907306,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 18,
+   "prison_rate": 1.0,
+   "expected": 1.0,
+   "median_prison_months": 96.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 16,
+   "prison_rate": 0.3125,
+   "expected": 0.2086004273504274,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Forgery",
+   "cases": 14,
+   "prison_rate": 0.14285714285714285,
+   "expected": 0.2307692307692308,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Robbery",
+   "cases": 11,
+   "prison_rate": 0.36363636363636365,
+   "expected": 0.2727272727272727,
+   "median_prison_months": 96.0
+  }
+ ]
+}

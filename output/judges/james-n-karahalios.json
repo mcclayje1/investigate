@@ -1,0 +1,187 @@
+{
+ "judge": "James N Karahalios",
+ "cases": 779,
+ "first_year": 2012,
+ "last_year": 2024,
+ "main_courthouse": "Rolling Meadows Courthouse",
+ "prison_rate": 0.5096277278562259,
+ "prison_rate_cmp": 0.5020134228187919,
+ "expected_prison_rate": 0.3995172497122495,
+ "prison_se": 0.015256153083917234,
+ "cmp_cases": 745,
+ "median_prison_months": 30.0,
+ "length_ratio": 1.0727135366447174,
+ "length_cases": 356,
+ "trial_share": 0.03979460847240052,
+ "specialty_court_share": 0.038510911424903725,
+ "prison_diff_pp": 10.24961731065424,
+ "prison_diff_ci95_pp": 2.990206004447778,
+ "n_black": 167.0,
+ "n_white": 316.0,
+ "n_hispanic": 231.0,
+ "black_white_gap_pp": 15.877599152306331,
+ "hispanic_white_gap_pp": -2.6080218245220483,
+ "bench_decisions": 38.0,
+ "bench_acquittal_rate": 0.5526315789473685,
+ "expected_bench_acquittal_rate": 0.5947034880892539,
+ "slug": "james-n-karahalios",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 2.8150984059939965,
+ "by_year": [
+  {
+   "year": 2012,
+   "cases": 3,
+   "prison_rate": 0.0,
+   "expected": 0.1963502784690129
+  },
+  {
+   "year": 2013,
+   "cases": 8,
+   "prison_rate": 0.25,
+   "expected": 0.2909246593072239
+  },
+  {
+   "year": 2014,
+   "cases": 20,
+   "prison_rate": 0.55,
+   "expected": 0.48176263430783983
+  },
+  {
+   "year": 2015,
+   "cases": 72,
+   "prison_rate": 0.4583333333333333,
+   "expected": 0.45099539071035344
+  },
+  {
+   "year": 2016,
+   "cases": 430,
+   "prison_rate": 0.5023255813953489,
+   "expected": 0.36856936892897413
+  },
+  {
+   "year": 2017,
+   "cases": 244,
+   "prison_rate": 0.5491803278688525,
+   "expected": 0.4406034803924359
+  },
+  {
+   "year": 2021,
+   "cases": 1,
+   "prison_rate": 1.0,
+   "expected": 0.24444444444444444
+  },
+  {
+   "year": 2024,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.25
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Aggravated DUI",
+   "cases": 145,
+   "prison_rate": 0.4827586206896552,
+   "expected": 0.31292075949180603,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 107,
+   "prison_rate": 0.29906542056074764,
+   "expected": 0.2700704148119778,
+   "median_prison_months": 21.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 85,
+   "prison_rate": 0.6235294117647059,
+   "expected": 0.47597812404725454,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 80,
+   "prison_rate": 0.625,
+   "expected": 0.3691371310674797,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 55,
+   "prison_rate": 0.6,
+   "expected": 0.4398127809418134,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 45,
+   "prison_rate": 0.28888888888888886,
+   "expected": 0.2492544976205107,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 33,
+   "prison_rate": 0.6363636363636364,
+   "expected": 0.6634199134199132,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 27,
+   "prison_rate": 0.6296296296296297,
+   "expected": 0.6333774250440917,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 20,
+   "prison_rate": 0.6,
+   "expected": 0.20476190476190476,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Forgery",
+   "cases": 19,
+   "prison_rate": 0.3157894736842105,
+   "expected": 0.29512160140963384,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 19,
+   "prison_rate": 0.7368421052631579,
+   "expected": 0.736842105263158,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 17,
+   "prison_rate": 0.35294117647058826,
+   "expected": 0.6313920454545454,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 12,
+   "prison_rate": 0.25,
+   "expected": 0.3429752066115703,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Credit Card Cases",
+   "cases": 12,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.27,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Criminal Damage to Property",
+   "cases": 11,
+   "prison_rate": 0.18181818181818182,
+   "expected": 0.13636363636363635,
+   "median_prison_months": 45.0
+  }
+ ]
+}

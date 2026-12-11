@@ -1,0 +1,169 @@
+{
+ "judge": "Kay M Hanlon",
+ "cases": 909,
+ "first_year": 2011,
+ "last_year": 2015,
+ "main_courthouse": "Rolling Meadows Courthouse",
+ "prison_rate": 0.4367436743674367,
+ "prison_rate_cmp": 0.4295612009237875,
+ "expected_prison_rate": 0.37653114291190015,
+ "prison_se": 0.01403648727116265,
+ "cmp_cases": 866,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9175560783821645,
+ "length_cases": 352,
+ "trial_share": 0.022002200220022004,
+ "specialty_court_share": 0.0022123893805309734,
+ "prison_diff_pp": 5.303005801188737,
+ "prison_diff_ci95_pp": 2.751151505147879,
+ "n_black": 134.0,
+ "n_white": 425.0,
+ "n_hispanic": 271.0,
+ "black_white_gap_pp": 17.29722466926271,
+ "hispanic_white_gap_pp": -0.87229701598894,
+ "bench_decisions": 26.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "kay-m-hanlon",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 4.234723922950376,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 106,
+   "prison_rate": 0.4528301886792453,
+   "expected": 0.48048535611334753
+  },
+  {
+   "year": 2012,
+   "cases": 407,
+   "prison_rate": 0.43734643734643736,
+   "expected": 0.352411209803539
+  },
+  {
+   "year": 2013,
+   "cases": 390,
+   "prison_rate": 0.4307692307692308,
+   "expected": 0.3715058334346825
+  },
+  {
+   "year": 2014,
+   "cases": 3,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.5221088435374149
+  },
+  {
+   "year": 2015,
+   "cases": 3,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.5065999863917806
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Aggravated DUI",
+   "cases": 175,
+   "prison_rate": 0.32,
+   "expected": 0.33452139608421283,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 136,
+   "prison_rate": 0.3602941176470588,
+   "expected": 0.1973396297819598,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 101,
+   "prison_rate": 0.38613861386138615,
+   "expected": 0.43434929270210026,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 100,
+   "prison_rate": 0.59,
+   "expected": 0.29305535616176337,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 58,
+   "prison_rate": 0.5172413793103449,
+   "expected": 0.6137477313974596,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 52,
+   "prison_rate": 0.5576923076923077,
+   "expected": 0.4346412846412846,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 38,
+   "prison_rate": 0.47368421052631576,
+   "expected": 0.36589446589446584,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 30,
+   "prison_rate": 0.6333333333333333,
+   "expected": 0.5895061728395061,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 28,
+   "prison_rate": 0.6071428571428571,
+   "expected": 0.7365095395547037,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Forgery",
+   "cases": 25,
+   "prison_rate": 0.24,
+   "expected": 0.3305322128851539,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 15,
+   "prison_rate": 0.13333333333333333,
+   "expected": 0.5952380952380952,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Criminal Damage to Property",
+   "cases": 15,
+   "prison_rate": 0.6,
+   "expected": 0.23809523809523805,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 14,
+   "prison_rate": 0.35714285714285715,
+   "expected": 0.07142857142857142,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 12,
+   "prison_rate": 0.5833333333333334,
+   "expected": 0.8933333333333333,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 11,
+   "prison_rate": 0.18181818181818182,
+   "expected": 0.07272727272727272,
+   "median_prison_months": 18.0
+  }
+ ]
+}

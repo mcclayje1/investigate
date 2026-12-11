@@ -1,0 +1,175 @@
+{
+ "judge": "James L Rhodes",
+ "cases": 496,
+ "first_year": 2011,
+ "last_year": 2016,
+ "main_courthouse": "Markham Courthouse",
+ "prison_rate": 0.37298387096774194,
+ "prison_rate_cmp": 0.36885245901639346,
+ "expected_prison_rate": 0.4698710171852202,
+ "prison_se": 0.019683170714923173,
+ "cmp_cases": 488,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.8896113300884394,
+ "length_cases": 175,
+ "trial_share": 0.07459677419354839,
+ "specialty_court_share": 0.004123711340206186,
+ "prison_diff_pp": -10.10185581688267,
+ "prison_diff_ci95_pp": 3.857901460124942,
+ "n_black": 388.0,
+ "n_white": 70.0,
+ "n_hispanic": 27.0,
+ "black_white_gap_pp": 24.63502876851232,
+ "hispanic_white_gap_pp": null,
+ "bench_decisions": 83.0,
+ "bench_acquittal_rate": 0.7228915662650602,
+ "expected_bench_acquittal_rate": 0.5185001732213151,
+ "slug": "james-l-rhodes",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 11.572528022199986,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 214,
+   "prison_rate": 0.35514018691588783,
+   "expected": 0.4344293432965513
+  },
+  {
+   "year": 2012,
+   "cases": 242,
+   "prison_rate": 0.371900826446281,
+   "expected": 0.48698251154440486
+  },
+  {
+   "year": 2013,
+   "cases": 13,
+   "prison_rate": 0.5384615384615384,
+   "expected": 0.6078370999025835
+  },
+  {
+   "year": 2014,
+   "cases": 3,
+   "prison_rate": 0.0,
+   "expected": 0.42084594321948404
+  },
+  {
+   "year": 2015,
+   "cases": 9,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.5381522814698783
+  },
+  {
+   "year": 2016,
+   "cases": 15,
+   "prison_rate": 0.6,
+   "expected": 0.5438177256615133
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 90,
+   "prison_rate": 0.17777777777777778,
+   "expected": 0.29859983459101896,
+   "median_prison_months": 21.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 70,
+   "prison_rate": 0.4714285714285714,
+   "expected": 0.5751927100276372,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 53,
+   "prison_rate": 0.22641509433962265,
+   "expected": 0.731101629575126,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 35,
+   "prison_rate": 0.37142857142857144,
+   "expected": 0.45415756826407055,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 35,
+   "prison_rate": 0.45714285714285713,
+   "expected": 0.4319638764613262,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 32,
+   "prison_rate": 0.34375,
+   "expected": 0.34616477272727264,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 27,
+   "prison_rate": 0.4444444444444444,
+   "expected": 0.4101031231636187,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 23,
+   "prison_rate": 0.6521739130434783,
+   "expected": 0.6347750478185261,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 16,
+   "prison_rate": 0.5,
+   "expected": 0.5260340283118417,
+   "median_prison_months": 29.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 14,
+   "prison_rate": 0.21428571428571427,
+   "expected": 0.17857142857142858,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Failure to Register as a Sex Offender",
+   "cases": 11,
+   "prison_rate": 0.36363636363636365,
+   "expected": 0.4545454545454545,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 9,
+   "prison_rate": 0.4444444444444444,
+   "expected": 0.4957719368113634,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Forgery",
+   "cases": 9,
+   "prison_rate": 0.2222222222222222,
+   "expected": 0.24596774193548387,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 7,
+   "prison_rate": 0.42857142857142855,
+   "expected": 0.5661957090528519,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 7,
+   "prison_rate": 0.7142857142857143,
+   "expected": 0.3843984962406015,
+   "median_prison_months": 72.0
+  }
+ ]
+}

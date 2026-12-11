@@ -1,0 +1,205 @@
+{
+ "judge": "Michael Clancy",
+ "cases": 587,
+ "first_year": 2013,
+ "last_year": 2024,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.6098807495741057,
+ "prison_rate_cmp": 0.6095890410958904,
+ "expected_prison_rate": 0.5789742748268321,
+ "prison_se": 0.01820341623045402,
+ "cmp_cases": 584,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.979987464652871,
+ "length_cases": 354,
+ "trial_share": 0.03747870528109029,
+ "specialty_court_share": 0.0017035775127768314,
+ "prison_diff_pp": 3.0614766269058347,
+ "prison_diff_ci95_pp": 3.567869581168988,
+ "n_black": 460.0,
+ "n_white": 30.0,
+ "n_hispanic": 93.0,
+ "black_white_gap_pp": null,
+ "hispanic_white_gap_pp": null,
+ "bench_decisions": 33.0,
+ "bench_acquittal_rate": 0.7272727272727273,
+ "expected_bench_acquittal_rate": 0.6932048444279671,
+ "slug": "michael-clancy",
+ "published": true,
+ "black_white_gap_vs_typical_pp": null,
+ "by_year": [
+  {
+   "year": 2013,
+   "cases": 1,
+   "prison_rate": 1.0,
+   "expected": 0.5702280912364946
+  },
+  {
+   "year": 2014,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.6807387862796834
+  },
+  {
+   "year": 2015,
+   "cases": 3,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.6371623931623931
+  },
+  {
+   "year": 2016,
+   "cases": 3,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.6076663734975081
+  },
+  {
+   "year": 2017,
+   "cases": 1,
+   "prison_rate": 1.0,
+   "expected": 0.734375
+  },
+  {
+   "year": 2019,
+   "cases": 36,
+   "prison_rate": 0.5833333333333334,
+   "expected": 0.5186005779275611
+  },
+  {
+   "year": 2020,
+   "cases": 15,
+   "prison_rate": 0.8,
+   "expected": 0.5289004704252931
+  },
+  {
+   "year": 2021,
+   "cases": 159,
+   "prison_rate": 0.5974842767295597,
+   "expected": 0.5999172979910121
+  },
+  {
+   "year": 2022,
+   "cases": 185,
+   "prison_rate": 0.5513513513513514,
+   "expected": 0.6097856814337973
+  },
+  {
+   "year": 2023,
+   "cases": 98,
+   "prison_rate": 0.6938775510204082,
+   "expected": 0.5241255258481791
+  },
+  {
+   "year": 2024,
+   "cases": 85,
+   "prison_rate": 0.6588235294117647,
+   "expected": 0.5643570115991804
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 159,
+   "prison_rate": 0.5911949685534591,
+   "expected": 0.6422146660899991,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 118,
+   "prison_rate": 0.5338983050847458,
+   "expected": 0.43849362975233686,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 37,
+   "prison_rate": 0.6486486486486487,
+   "expected": 0.5554191222514018,
+   "median_prison_months": 42.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 34,
+   "prison_rate": 0.4411764705882353,
+   "expected": 0.5488733349804464,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 28,
+   "prison_rate": 0.6071428571428571,
+   "expected": 0.3716979528457437,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 22,
+   "prison_rate": 0.5909090909090909,
+   "expected": 0.5445928600965867,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 20,
+   "prison_rate": 0.65,
+   "expected": 0.8370576313130661,
+   "median_prison_months": 84.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 16,
+   "prison_rate": 0.4375,
+   "expected": 0.5010041236443925,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 15,
+   "prison_rate": 1.0,
+   "expected": 0.976027397260274,
+   "median_prison_months": 144.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 11,
+   "prison_rate": 0.45454545454545453,
+   "expected": 0.42869804767037967,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 10,
+   "prison_rate": 0.7,
+   "expected": 0.731577104526021,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Vehicular Hijacking",
+   "cases": 10,
+   "prison_rate": 1.0,
+   "expected": 0.9708333333333332,
+   "median_prison_months": 132.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 10,
+   "prison_rate": 0.8,
+   "expected": 0.654201605733368,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 9,
+   "prison_rate": 1.0,
+   "expected": 0.5941337799135965,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 9,
+   "prison_rate": 0.7777777777777778,
+   "expected": 0.5761444655320506,
+   "median_prison_months": 24.0
+  }
+ ]
+}

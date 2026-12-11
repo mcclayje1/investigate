@@ -1,0 +1,175 @@
+{
+ "judge": "Tiana Blakely",
+ "cases": 248,
+ "first_year": 2019,
+ "last_year": 2024,
+ "main_courthouse": "Markham Courthouse",
+ "prison_rate": 0.39919354838709675,
+ "prison_rate_cmp": 0.3939393939393939,
+ "expected_prison_rate": 0.4076085237649319,
+ "prison_se": 0.025173140344900504,
+ "cmp_cases": 231,
+ "median_prison_months": 48.0,
+ "length_ratio": 1.012466568436026,
+ "length_cases": 83,
+ "trial_share": 0.024193548387096774,
+ "specialty_court_share": 0.028455284552845527,
+ "prison_diff_pp": -1.3669129825537973,
+ "prison_diff_ci95_pp": 4.9339355076004985,
+ "n_black": 197.0,
+ "n_white": 9.0,
+ "n_hispanic": 20.0,
+ "black_white_gap_pp": null,
+ "hispanic_white_gap_pp": null,
+ "bench_decisions": 3.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "tiana-blakely",
+ "published": true,
+ "black_white_gap_vs_typical_pp": null,
+ "by_year": [
+  {
+   "year": 2019,
+   "cases": 3,
+   "prison_rate": 1.0,
+   "expected": 0.19444444444444445
+  },
+  {
+   "year": 2020,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 1.0
+  },
+  {
+   "year": 2021,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": NaN
+  },
+  {
+   "year": 2022,
+   "cases": 29,
+   "prison_rate": 0.4482758620689655,
+   "expected": 0.5554040353975921
+  },
+  {
+   "year": 2023,
+   "cases": 103,
+   "prison_rate": 0.34951456310679613,
+   "expected": 0.36831263872569114
+  },
+  {
+   "year": 2024,
+   "cases": 111,
+   "prison_rate": 0.42342342342342343,
+   "expected": 0.4072138482096846
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 108,
+   "prison_rate": 0.4074074074074074,
+   "expected": 0.4015426596650479,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 11,
+   "prison_rate": 0.36363636363636365,
+   "expected": 0.2870361007179695,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 8,
+   "prison_rate": 1.0,
+   "expected": 0.8541666666666667,
+   "median_prison_months": 102.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 8,
+   "prison_rate": 0.375,
+   "expected": 0.40476190476190477,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 8,
+   "prison_rate": 0.125,
+   "expected": 0.03125,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 8,
+   "prison_rate": 0.25,
+   "expected": 0.4714285714285714,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 7,
+   "prison_rate": 0.14285714285714285,
+   "expected": 0.26866883116883117,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 7,
+   "prison_rate": 0.2857142857142857,
+   "expected": 0.45,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 7,
+   "prison_rate": 0.0,
+   "expected": 0.29931972789115646,
+   "median_prison_months": NaN
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 6,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.3148148148148148,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 6,
+   "prison_rate": 0.16666666666666666,
+   "expected": 0.46820533769063183,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 6,
+   "prison_rate": 0.8333333333333334,
+   "expected": 0.72,
+   "median_prison_months": 120.0
+  },
+  {
+   "offense": "Aggravated Robbery",
+   "cases": 5,
+   "prison_rate": 0.6,
+   "expected": 0.75,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 5,
+   "prison_rate": 0.2,
+   "expected": 0.5257142857142857,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 4,
+   "prison_rate": 0.75,
+   "expected": 0.7,
+   "median_prison_months": 48.0
+  }
+ ]
+}

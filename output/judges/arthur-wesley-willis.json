@@ -1,0 +1,163 @@
+{
+ "judge": "Arthur Wesley Willis",
+ "cases": 439,
+ "first_year": 2021,
+ "last_year": 2024,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.44874715261959,
+ "prison_rate_cmp": 0.45080091533180777,
+ "expected_prison_rate": 0.5045551274415467,
+ "prison_se": 0.02157736372160516,
+ "cmp_cases": 437,
+ "median_prison_months": 24.0,
+ "length_ratio": 0.905607163777834,
+ "length_cases": 197,
+ "trial_share": 0.02050113895216401,
+ "specialty_court_share": 0.0,
+ "prison_diff_pp": -5.375421210973896,
+ "prison_diff_ci95_pp": 4.229163289434611,
+ "n_black": 339.0,
+ "n_white": 19.0,
+ "n_hispanic": 77.0,
+ "black_white_gap_pp": null,
+ "hispanic_white_gap_pp": null,
+ "bench_decisions": 10.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "arthur-wesley-willis",
+ "published": true,
+ "black_white_gap_vs_typical_pp": null,
+ "by_year": [
+  {
+   "year": 2021,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.2
+  },
+  {
+   "year": 2022,
+   "cases": 200,
+   "prison_rate": 0.385,
+   "expected": 0.48579324936383317
+  },
+  {
+   "year": 2023,
+   "cases": 141,
+   "prison_rate": 0.45390070921985815,
+   "expected": 0.5112736783882029
+  },
+  {
+   "year": 2024,
+   "cases": 97,
+   "prison_rate": 0.5773195876288659,
+   "expected": 0.5367515414765873
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 181,
+   "prison_rate": 0.35359116022099446,
+   "expected": 0.38083334347649406,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 113,
+   "prison_rate": 0.415929203539823,
+   "expected": 0.5711722903254223,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 16,
+   "prison_rate": 0.875,
+   "expected": 0.8334697420634919,
+   "median_prison_months": 84.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 15,
+   "prison_rate": 0.4666666666666667,
+   "expected": 0.5293067837266162,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 12,
+   "prison_rate": 0.75,
+   "expected": 0.4795635515218973,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 11,
+   "prison_rate": 0.5454545454545454,
+   "expected": 0.5981918972636415,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 9,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.4338328063354666,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 8,
+   "prison_rate": 0.25,
+   "expected": 0.34486621532456435,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 8,
+   "prison_rate": 0.25,
+   "expected": 0.4406254943108121,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 6,
+   "prison_rate": 1.0,
+   "expected": 0.8618055555555556,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Arson",
+   "cases": 6,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.5861111111111111,
+   "median_prison_months": 66.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 6,
+   "prison_rate": 0.16666666666666666,
+   "expected": 0.3394244644244644,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Vehicular Hijacking",
+   "cases": 5,
+   "prison_rate": 1.0,
+   "expected": 0.9644736842105264,
+   "median_prison_months": 96.0
+  },
+  {
+   "offense": "Aggravated Discharge Firearm",
+   "cases": 5,
+   "prison_rate": 1.0,
+   "expected": 0.8114285714285714,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 5,
+   "prison_rate": 0.4,
+   "expected": 0.5583333333333333,
+   "median_prison_months": 30.0
+  }
+ ]
+}

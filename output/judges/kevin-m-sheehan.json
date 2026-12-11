@@ -1,0 +1,187 @@
+{
+ "judge": "Kevin M Sheehan",
+ "cases": 1928,
+ "first_year": 2011,
+ "last_year": 2018,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.703838174273859,
+ "prison_rate_cmp": 0.704841228526809,
+ "expected_prison_rate": 0.5988275929597436,
+ "prison_se": 0.010272128674564611,
+ "cmp_cases": 1921,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9789317433910973,
+ "length_cases": 1349,
+ "trial_share": 0.06431535269709543,
+ "specialty_court_share": 0.005186721991701245,
+ "prison_diff_pp": 10.601363556706534,
+ "prison_diff_ci95_pp": 2.0133372202146638,
+ "n_black": 1447.0,
+ "n_white": 139.0,
+ "n_hispanic": 334.0,
+ "black_white_gap_pp": 7.516190773736539,
+ "hispanic_white_gap_pp": -1.6983495202257552,
+ "bench_decisions": 269.0,
+ "bench_acquittal_rate": 0.5315985130111525,
+ "expected_bench_acquittal_rate": 0.590792111200168,
+ "slug": "kevin-m-sheehan",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -5.546309972575796,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 238,
+   "prison_rate": 0.7100840336134454,
+   "expected": 0.5413311672469137
+  },
+  {
+   "year": 2012,
+   "cases": 291,
+   "prison_rate": 0.7044673539518901,
+   "expected": 0.5759196718574137
+  },
+  {
+   "year": 2013,
+   "cases": 314,
+   "prison_rate": 0.7356687898089171,
+   "expected": 0.619315027305354
+  },
+  {
+   "year": 2014,
+   "cases": 325,
+   "prison_rate": 0.6430769230769231,
+   "expected": 0.6336663230357883
+  },
+  {
+   "year": 2015,
+   "cases": 245,
+   "prison_rate": 0.6938775510204082,
+   "expected": 0.5728133112186722
+  },
+  {
+   "year": 2016,
+   "cases": 237,
+   "prison_rate": 0.6835443037974683,
+   "expected": 0.5956736678515722
+  },
+  {
+   "year": 2017,
+   "cases": 189,
+   "prison_rate": 0.7724867724867724,
+   "expected": 0.6526342347141352
+  },
+  {
+   "year": 2018,
+   "cases": 89,
+   "prison_rate": 0.7303370786516854,
+   "expected": 0.596255492441125
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 587,
+   "prison_rate": 0.6473594548551959,
+   "expected": 0.5289562874165754,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 220,
+   "prison_rate": 0.9090909090909091,
+   "expected": 0.8036521722374865,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 143,
+   "prison_rate": 0.5804195804195804,
+   "expected": 0.3114554364688979,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 132,
+   "prison_rate": 0.6818181818181818,
+   "expected": 0.6068914155344396,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 101,
+   "prison_rate": 0.6831683168316832,
+   "expected": 0.5925814949572136,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 84,
+   "prison_rate": 0.7619047619047619,
+   "expected": 0.5961122980716331,
+   "median_prison_months": 15.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 72,
+   "prison_rate": 0.9305555555555556,
+   "expected": 0.9518216850969586,
+   "median_prison_months": 120.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 71,
+   "prison_rate": 0.6338028169014085,
+   "expected": 0.5955346874983642,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Failure to Register as a Sex Offender",
+   "cases": 54,
+   "prison_rate": 0.9814814814814815,
+   "expected": 0.717949484452148,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 52,
+   "prison_rate": 0.8461538461538461,
+   "expected": 0.620679718484925,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 50,
+   "prison_rate": 0.6,
+   "expected": 0.4903181217917661,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 48,
+   "prison_rate": 0.7291666666666666,
+   "expected": 0.6124203198107468,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 47,
+   "prison_rate": 0.723404255319149,
+   "expected": 0.6313525598317148,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 38,
+   "prison_rate": 0.3684210526315789,
+   "expected": 0.5177053503748175,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 36,
+   "prison_rate": 0.6388888888888888,
+   "expected": 0.6811103065119891,
+   "median_prison_months": 24.0
+  }
+ ]
+}

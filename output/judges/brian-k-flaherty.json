@@ -1,0 +1,217 @@
+{
+ "judge": "Brian K Flaherty",
+ "cases": 2663,
+ "first_year": 2011,
+ "last_year": 2023,
+ "main_courthouse": "Markham Courthouse",
+ "prison_rate": 0.4862936537739392,
+ "prison_rate_cmp": 0.4809486780715397,
+ "expected_prison_rate": 0.4669578677201583,
+ "prison_se": 0.00841048698635549,
+ "cmp_cases": 2572,
+ "median_prison_months": 36.0,
+ "length_ratio": 1.0200943609463142,
+ "length_cases": 1194,
+ "trial_share": 0.06571535861809989,
+ "specialty_court_share": 0.023511566173682216,
+ "prison_diff_pp": 1.3990810351381389,
+ "prison_diff_ci95_pp": 1.648455449325676,
+ "n_black": 1990.0,
+ "n_white": 351.0,
+ "n_hispanic": 206.0,
+ "black_white_gap_pp": 8.609037368271249,
+ "hispanic_white_gap_pp": -6.201421137133574,
+ "bench_decisions": 663.0,
+ "bench_acquittal_rate": 0.27601809954751133,
+ "expected_bench_acquittal_rate": 0.48386448860473,
+ "slug": "brian-k-flaherty",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -4.453463378041086,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 302,
+   "prison_rate": 0.45695364238410596,
+   "expected": 0.47863235410417604
+  },
+  {
+   "year": 2012,
+   "cases": 305,
+   "prison_rate": 0.5639344262295082,
+   "expected": 0.4756278951718811
+  },
+  {
+   "year": 2013,
+   "cases": 352,
+   "prison_rate": 0.5852272727272727,
+   "expected": 0.5021116143390507
+  },
+  {
+   "year": 2014,
+   "cases": 352,
+   "prison_rate": 0.5113636363636364,
+   "expected": 0.4718195660089943
+  },
+  {
+   "year": 2015,
+   "cases": 255,
+   "prison_rate": 0.4549019607843137,
+   "expected": 0.5013104563916584
+  },
+  {
+   "year": 2016,
+   "cases": 222,
+   "prison_rate": 0.38738738738738737,
+   "expected": 0.47802263293992325
+  },
+  {
+   "year": 2017,
+   "cases": 247,
+   "prison_rate": 0.4574898785425101,
+   "expected": 0.4617142045663256
+  },
+  {
+   "year": 2018,
+   "cases": 198,
+   "prison_rate": 0.45454545454545453,
+   "expected": 0.4063586912344805
+  },
+  {
+   "year": 2019,
+   "cases": 171,
+   "prison_rate": 0.38596491228070173,
+   "expected": 0.35953306114274475
+  },
+  {
+   "year": 2020,
+   "cases": 74,
+   "prison_rate": 0.40540540540540543,
+   "expected": 0.4695900584375473
+  },
+  {
+   "year": 2021,
+   "cases": 115,
+   "prison_rate": 0.4956521739130435,
+   "expected": 0.44005720173356355
+  },
+  {
+   "year": 2022,
+   "cases": 69,
+   "prison_rate": 0.5797101449275363,
+   "expected": 0.49394028529237843
+  },
+  {
+   "year": 2023,
+   "cases": 1,
+   "prison_rate": 1.0,
+   "expected": 1.0
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 420,
+   "prison_rate": 0.2976190476190476,
+   "expected": 0.28900259642683807,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 235,
+   "prison_rate": 0.5872340425531914,
+   "expected": 0.6328787872221748,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 215,
+   "prison_rate": 0.6139534883720931,
+   "expected": 0.4589755034821417,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 197,
+   "prison_rate": 0.7208121827411168,
+   "expected": 0.6451931606570114,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 188,
+   "prison_rate": 0.44680851063829785,
+   "expected": 0.4501443331020834,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 158,
+   "prison_rate": 0.4240506329113924,
+   "expected": 0.47387841735864095,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 150,
+   "prison_rate": 0.64,
+   "expected": 0.6321271977945179,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 126,
+   "prison_rate": 0.40476190476190477,
+   "expected": 0.4409839591741001,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Forgery",
+   "cases": 102,
+   "prison_rate": 0.29411764705882354,
+   "expected": 0.23864588414904123,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 94,
+   "prison_rate": 0.9468085106382979,
+   "expected": 0.9133126487505445,
+   "median_prison_months": 156.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 89,
+   "prison_rate": 0.33707865168539325,
+   "expected": 0.23203224458727023,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 79,
+   "prison_rate": 0.3291139240506329,
+   "expected": 0.45190115865403213,
+   "median_prison_months": 13.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 63,
+   "prison_rate": 0.4603174603174603,
+   "expected": 0.4757715261909215,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 54,
+   "prison_rate": 0.42592592592592593,
+   "expected": 0.44908269237537524,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 49,
+   "prison_rate": 0.1836734693877551,
+   "expected": 0.3008998524623525,
+   "median_prison_months": 48.0
+  }
+ ]
+}

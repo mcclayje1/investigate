@@ -1,0 +1,217 @@
+{
+ "judge": "Steven J Goebel",
+ "cases": 1214,
+ "first_year": 2011,
+ "last_year": 2023,
+ "main_courthouse": "Rolling Meadows Courthouse",
+ "prison_rate": 0.49835255354200986,
+ "prison_rate_cmp": 0.4956597222222222,
+ "expected_prison_rate": 0.4229396972210464,
+ "prison_se": 0.011872430814618827,
+ "cmp_cases": 1152,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9952939892198968,
+ "length_cases": 533,
+ "trial_share": 0.032948929159802305,
+ "specialty_court_share": 0.03212520593080725,
+ "prison_diff_pp": 7.27200250011758,
+ "prison_diff_ci95_pp": 2.3269964396652902,
+ "n_black": 465.0,
+ "n_white": 304.0,
+ "n_hispanic": 341.0,
+ "black_white_gap_pp": -0.6833058380253665,
+ "hispanic_white_gap_pp": -7.8830774659886025,
+ "bench_decisions": 41.0,
+ "bench_acquittal_rate": 0.7317073170731707,
+ "expected_bench_acquittal_rate": 0.629147270417206,
+ "slug": "steven-j-goebel",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -13.745806584337702,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 48,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.5779545002033128
+  },
+  {
+   "year": 2012,
+   "cases": 88,
+   "prison_rate": 0.6363636363636364,
+   "expected": 0.6162049281196225
+  },
+  {
+   "year": 2013,
+   "cases": 124,
+   "prison_rate": 0.6209677419354839,
+   "expected": 0.6007328947726448
+  },
+  {
+   "year": 2014,
+   "cases": 65,
+   "prison_rate": 0.7076923076923077,
+   "expected": 0.6432615220052421
+  },
+  {
+   "year": 2015,
+   "cases": 67,
+   "prison_rate": 0.5970149253731343,
+   "expected": 0.5693181747929746
+  },
+  {
+   "year": 2016,
+   "cases": 12,
+   "prison_rate": 0.4166666666666667,
+   "expected": 0.429080575406954
+  },
+  {
+   "year": 2017,
+   "cases": 17,
+   "prison_rate": 0.35294117647058826,
+   "expected": 0.35166720456026884
+  },
+  {
+   "year": 2018,
+   "cases": 226,
+   "prison_rate": 0.4424778761061947,
+   "expected": 0.3772557779202485
+  },
+  {
+   "year": 2019,
+   "cases": 309,
+   "prison_rate": 0.4336569579288026,
+   "expected": 0.2830319445224378
+  },
+  {
+   "year": 2020,
+   "cases": 140,
+   "prison_rate": 0.40714285714285714,
+   "expected": 0.32766022240837667
+  },
+  {
+   "year": 2021,
+   "cases": 103,
+   "prison_rate": 0.4174757281553398,
+   "expected": 0.3411167394394693
+  },
+  {
+   "year": 2022,
+   "cases": 8,
+   "prison_rate": 0.375,
+   "expected": 0.2374338624338624
+  },
+  {
+   "year": 2023,
+   "cases": 7,
+   "prison_rate": 0.8571428571428571,
+   "expected": 0.5481346384707729
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 328,
+   "prison_rate": 0.4146341463414634,
+   "expected": 0.3792114099929164,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 143,
+   "prison_rate": 0.4125874125874126,
+   "expected": 0.23651180887052717,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 102,
+   "prison_rate": 0.46078431372549017,
+   "expected": 0.37387656119341756,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 64,
+   "prison_rate": 0.65625,
+   "expected": 0.6723427560178107,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 62,
+   "prison_rate": 0.25806451612903225,
+   "expected": 0.3185451819939661,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 52,
+   "prison_rate": 0.8269230769230769,
+   "expected": 0.7163987400733697,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 46,
+   "prison_rate": 0.6304347826086957,
+   "expected": 0.4966384037507339,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 44,
+   "prison_rate": 0.5681818181818182,
+   "expected": 0.4778498898444619,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 38,
+   "prison_rate": 0.47368421052631576,
+   "expected": 0.3267165814463112,
+   "median_prison_months": 54.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 31,
+   "prison_rate": 0.7096774193548387,
+   "expected": 0.32853539955714484,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 30,
+   "prison_rate": 0.6333333333333333,
+   "expected": 0.7097062013211082,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 29,
+   "prison_rate": 0.6551724137931034,
+   "expected": 0.565280602003949,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 27,
+   "prison_rate": 0.37037037037037035,
+   "expected": 0.27437246224860573,
+   "median_prison_months": 12.5
+  },
+  {
+   "offense": "Forgery",
+   "cases": 23,
+   "prison_rate": 0.2608695652173913,
+   "expected": 0.2867258936347582,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 18,
+   "prison_rate": 0.3888888888888889,
+   "expected": 0.27372490662931837,
+   "median_prison_months": 36.0
+  }
+ ]
+}

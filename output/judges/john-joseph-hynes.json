@@ -1,0 +1,181 @@
+{
+ "judge": "John Joseph Hynes",
+ "cases": 1985,
+ "first_year": 2011,
+ "last_year": 2019,
+ "main_courthouse": "Bridgeview Courthouse",
+ "prison_rate": 0.49974811083123427,
+ "prison_rate_cmp": 0.4979253112033195,
+ "expected_prison_rate": 0.535255493167843,
+ "prison_se": 0.010245679138482391,
+ "cmp_cases": 1928,
+ "median_prison_months": 30.0,
+ "length_ratio": 0.997861849483326,
+ "length_cases": 942,
+ "trial_share": 0.01712846347607053,
+ "specialty_court_share": 0.01060070671378092,
+ "prison_diff_pp": -3.7330181964523534,
+ "prison_diff_ci95_pp": 2.0081531111425486,
+ "n_black": 782.0,
+ "n_white": 879.0,
+ "n_hispanic": 227.0,
+ "black_white_gap_pp": 14.514617302332123,
+ "hispanic_white_gap_pp": -1.1930086155312116,
+ "bench_decisions": 82.0,
+ "bench_acquittal_rate": 0.7195121951219512,
+ "expected_bench_acquittal_rate": 0.5547510191026411,
+ "slug": "john-joseph-hynes",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 1.4521165560197886,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 368,
+   "prison_rate": 0.5163043478260869,
+   "expected": 0.5715481214073251
+  },
+  {
+   "year": 2012,
+   "cases": 432,
+   "prison_rate": 0.4976851851851852,
+   "expected": 0.5029750991161129
+  },
+  {
+   "year": 2013,
+   "cases": 491,
+   "prison_rate": 0.4786150712830957,
+   "expected": 0.530011988367991
+  },
+  {
+   "year": 2014,
+   "cases": 438,
+   "prison_rate": 0.5228310502283106,
+   "expected": 0.5474648377637772
+  },
+  {
+   "year": 2015,
+   "cases": 223,
+   "prison_rate": 0.47085201793721976,
+   "expected": 0.524997430489411
+  },
+  {
+   "year": 2016,
+   "cases": 32,
+   "prison_rate": 0.5625,
+   "expected": 0.5498701308535939
+  },
+  {
+   "year": 2019,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.35714285714285715
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Retail Theft",
+   "cases": 436,
+   "prison_rate": 0.5642201834862385,
+   "expected": 0.557190645968765,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 293,
+   "prison_rate": 0.2935153583617747,
+   "expected": 0.4639052917693785,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 185,
+   "prison_rate": 0.6378378378378379,
+   "expected": 0.5468952481316363,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 136,
+   "prison_rate": 0.4338235294117647,
+   "expected": 0.4582670902334657,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 124,
+   "prison_rate": 0.6612903225806451,
+   "expected": 0.6099677576743607,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 124,
+   "prison_rate": 0.41935483870967744,
+   "expected": 0.58244912100095,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 102,
+   "prison_rate": 0.6274509803921569,
+   "expected": 0.7443190264862377,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Forgery",
+   "cases": 74,
+   "prison_rate": 0.33783783783783783,
+   "expected": 0.3522048004806627,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 53,
+   "prison_rate": 0.6792452830188679,
+   "expected": 0.6857797025185908,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Credit Card Cases",
+   "cases": 45,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.41800136007032557,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 42,
+   "prison_rate": 0.7619047619047619,
+   "expected": 0.6993414502955655,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 40,
+   "prison_rate": 0.15,
+   "expected": 0.3003118226802437,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 35,
+   "prison_rate": 0.34285714285714286,
+   "expected": 0.38828232636928284,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 32,
+   "prison_rate": 0.5,
+   "expected": 0.6153375051554751,
+   "median_prison_months": 39.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 32,
+   "prison_rate": 0.4375,
+   "expected": 0.43229942100909846,
+   "median_prison_months": 42.0
+  }
+ ]
+}

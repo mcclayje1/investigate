@@ -1,0 +1,181 @@
+{
+ "judge": "Samuel J Betar",
+ "cases": 345,
+ "first_year": 2018,
+ "last_year": 2024,
+ "main_courthouse": "Rolling Meadows Courthouse",
+ "prison_rate": 0.34782608695652173,
+ "prison_rate_cmp": 0.3496932515337423,
+ "expected_prison_rate": 0.28091278176550394,
+ "prison_se": 0.020785036174851317,
+ "cmp_cases": 326,
+ "median_prison_months": 24.0,
+ "length_ratio": 0.982938579381473,
+ "length_cases": 101,
+ "trial_share": 0.0463768115942029,
+ "specialty_court_share": 0.028985507246376812,
+ "prison_diff_pp": 6.878046976823837,
+ "prison_diff_ci95_pp": 4.073867090270858,
+ "n_black": 88.0,
+ "n_white": 115.0,
+ "n_hispanic": 111.0,
+ "black_white_gap_pp": 10.32873855061528,
+ "hispanic_white_gap_pp": -0.36300709416881916,
+ "bench_decisions": 11.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "samuel-j-betar",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -2.7337621956970555,
+ "by_year": [
+  {
+   "year": 2018,
+   "cases": 10,
+   "prison_rate": 0.5,
+   "expected": 0.23487654320987655
+  },
+  {
+   "year": 2019,
+   "cases": 4,
+   "prison_rate": 0.25,
+   "expected": 0.3119047619047619
+  },
+  {
+   "year": 2020,
+   "cases": 6,
+   "prison_rate": 0.16666666666666666,
+   "expected": 0.30073924731182794
+  },
+  {
+   "year": 2021,
+   "cases": 84,
+   "prison_rate": 0.40476190476190477,
+   "expected": 0.31360054777776286
+  },
+  {
+   "year": 2022,
+   "cases": 211,
+   "prison_rate": 0.3175355450236967,
+   "expected": 0.2760182132316056
+  },
+  {
+   "year": 2023,
+   "cases": 26,
+   "prison_rate": 0.34615384615384615,
+   "expected": 0.19206628177541618
+  },
+  {
+   "year": 2024,
+   "cases": 4,
+   "prison_rate": 0.75,
+   "expected": 0.5242165242165242
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Aggravated DUI",
+   "cases": 58,
+   "prison_rate": 0.25862068965517243,
+   "expected": 0.2389324615289758,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 41,
+   "prison_rate": 0.3902439024390244,
+   "expected": 0.2003378378378379,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 37,
+   "prison_rate": 0.35135135135135137,
+   "expected": 0.21923278116826503,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 25,
+   "prison_rate": 0.56,
+   "expected": 0.5826349206349206,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 24,
+   "prison_rate": 0.4166666666666667,
+   "expected": 0.32781339031339035,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 21,
+   "prison_rate": 0.42857142857142855,
+   "expected": 0.11092390172443244,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 18,
+   "prison_rate": 0.4444444444444444,
+   "expected": 0.26211496039082244,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 14,
+   "prison_rate": 0.35714285714285715,
+   "expected": 0.5714285714285714,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 12,
+   "prison_rate": 0.08333333333333333,
+   "expected": 0.07954545454545454,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 11,
+   "prison_rate": 0.09090909090909091,
+   "expected": 0.1325,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Domestic Battery",
+   "cases": 10,
+   "prison_rate": 0.4,
+   "expected": 0.30952380952380953,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 9,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.44475308641975303,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 8,
+   "prison_rate": 0.125,
+   "expected": 0.3816326530612244,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 8,
+   "prison_rate": 0.25,
+   "expected": 0.16666666666666666,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 7,
+   "prison_rate": 0.5714285714285714,
+   "expected": 0.12244897959183673,
+   "median_prison_months": 12.0
+  }
+ ]
+}

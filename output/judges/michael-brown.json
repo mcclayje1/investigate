@@ -1,0 +1,163 @@
+{
+ "judge": "Michael Brown",
+ "cases": 941,
+ "first_year": 2011,
+ "last_year": 2015,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.565356004250797,
+ "prison_rate_cmp": 0.5651709401709402,
+ "expected_prison_rate": 0.5848532249591599,
+ "prison_se": 0.014853642650108634,
+ "cmp_cases": 936,
+ "median_prison_months": 48.0,
+ "length_ratio": 1.096626099930742,
+ "length_cases": 527,
+ "trial_share": 0.06482465462274177,
+ "specialty_court_share": 0.011689691817215728,
+ "prison_diff_pp": -1.9682284788219762,
+ "prison_diff_ci95_pp": 2.911313959421292,
+ "n_black": 735.0,
+ "n_white": 57.0,
+ "n_hispanic": 141.0,
+ "black_white_gap_pp": 12.396742143585575,
+ "hispanic_white_gap_pp": 1.3795603261155296,
+ "bench_decisions": 153.0,
+ "bench_acquittal_rate": 0.5163398692810458,
+ "expected_bench_acquittal_rate": 0.603014142025402,
+ "slug": "michael-brown",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -0.6657586027267595,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 372,
+   "prison_rate": 0.4838709677419355,
+   "expected": 0.5652992217400145
+  },
+  {
+   "year": 2012,
+   "cases": 408,
+   "prison_rate": 0.6078431372549019,
+   "expected": 0.5926130569712255
+  },
+  {
+   "year": 2013,
+   "cases": 160,
+   "prison_rate": 0.65,
+   "expected": 0.6110286905705876
+  },
+  {
+   "year": 2015,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.5347574221578566
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 245,
+   "prison_rate": 0.5551020408163265,
+   "expected": 0.5192984782442474,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 112,
+   "prison_rate": 0.6696428571428571,
+   "expected": 0.7345107110835329,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 81,
+   "prison_rate": 0.2839506172839506,
+   "expected": 0.32762762544647317,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 78,
+   "prison_rate": 0.6538461538461539,
+   "expected": 0.5780366537147832,
+   "median_prison_months": 84.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 51,
+   "prison_rate": 0.7450980392156863,
+   "expected": 0.6538220625893644,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 36,
+   "prison_rate": 0.6388888888888888,
+   "expected": 0.6799676689230619,
+   "median_prison_months": 78.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 35,
+   "prison_rate": 0.3142857142857143,
+   "expected": 0.4952334477575106,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 34,
+   "prison_rate": 0.7941176470588235,
+   "expected": 0.9227476443931392,
+   "median_prison_months": 120.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 33,
+   "prison_rate": 0.42424242424242425,
+   "expected": 0.5311828917416732,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 33,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.6670478351540411,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Failure to Register as a Sex Offender",
+   "cases": 32,
+   "prison_rate": 0.8125,
+   "expected": 0.7976046062498314,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 29,
+   "prison_rate": 0.6551724137931034,
+   "expected": 0.6091363381008237,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 16,
+   "prison_rate": 0.5625,
+   "expected": 0.5702495382493085,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 15,
+   "prison_rate": 0.4666666666666667,
+   "expected": 0.4288753038753038,
+   "median_prison_months": 96.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 15,
+   "prison_rate": 0.2,
+   "expected": 0.4594634114419006,
+   "median_prison_months": 36.0
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "judge": "Peggy Chiampas",
+ "cases": 998,
+ "first_year": 2017,
+ "last_year": 2024,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.5761523046092184,
+ "prison_rate_cmp": 0.5756345177664974,
+ "expected_prison_rate": 0.5992750409893326,
+ "prison_se": 0.013965130419418938,
+ "cmp_cases": 985,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9700304530773644,
+ "length_cases": 561,
+ "trial_share": 0.028056112224448898,
+ "specialty_court_share": 0.021042084168336674,
+ "prison_diff_pp": -2.3640523222835164,
+ "prison_diff_ci95_pp": 2.737165562206112,
+ "n_black": 736.0,
+ "n_white": 78.0,
+ "n_hispanic": 168.0,
+ "black_white_gap_pp": 1.782929841487247,
+ "hispanic_white_gap_pp": -9.174876930278883,
+ "bench_decisions": 37.0,
+ "bench_acquittal_rate": 0.4594594594594595,
+ "expected_bench_acquittal_rate": 0.6417663653195651,
+ "slug": "peggy-chiampas",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -11.279570904825087,
+ "by_year": [
+  {
+   "year": 2017,
+   "cases": 24,
+   "prison_rate": 0.5,
+   "expected": 0.49113101271238685
+  },
+  {
+   "year": 2018,
+   "cases": 89,
+   "prison_rate": 0.5730337078651685,
+   "expected": 0.6324240808318075
+  },
+  {
+   "year": 2019,
+   "cases": 208,
+   "prison_rate": 0.5576923076923077,
+   "expected": 0.5888850005815351
+  },
+  {
+   "year": 2020,
+   "cases": 84,
+   "prison_rate": 0.5,
+   "expected": 0.538230928159689
+  },
+  {
+   "year": 2021,
+   "cases": 143,
+   "prison_rate": 0.6573426573426573,
+   "expected": 0.6305304059202466
+  },
+  {
+   "year": 2022,
+   "cases": 154,
+   "prison_rate": 0.564935064935065,
+   "expected": 0.6187495537046999
+  },
+  {
+   "year": 2023,
+   "cases": 131,
+   "prison_rate": 0.549618320610687,
+   "expected": 0.6081847866152452
+  },
+  {
+   "year": 2024,
+   "cases": 165,
+   "prison_rate": 0.6121212121212121,
+   "expected": 0.5895438634894017
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 230,
+   "prison_rate": 0.5956521739130435,
+   "expected": 0.6621561755333184,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 200,
+   "prison_rate": 0.465,
+   "expected": 0.458955840213219,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 72,
+   "prison_rate": 0.7638888888888888,
+   "expected": 0.6353264361922721,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 43,
+   "prison_rate": 0.6511627906976745,
+   "expected": 0.5157385501098884,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 41,
+   "prison_rate": 0.4146341463414634,
+   "expected": 0.547065886424902,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 40,
+   "prison_rate": 0.55,
+   "expected": 0.7397052818847911,
+   "median_prison_months": 66.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 37,
+   "prison_rate": 0.6216216216216216,
+   "expected": 0.6288077659868837,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 36,
+   "prison_rate": 0.4444444444444444,
+   "expected": 0.4149948407870225,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 28,
+   "prison_rate": 0.8928571428571429,
+   "expected": 0.850570633960895,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 28,
+   "prison_rate": 0.4642857142857143,
+   "expected": 0.5773633481595046,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 27,
+   "prison_rate": 0.7407407407407407,
+   "expected": 0.7163337407218655,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 24,
+   "prison_rate": 0.4583333333333333,
+   "expected": 0.3120977818996753,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 21,
+   "prison_rate": 0.5714285714285714,
+   "expected": 0.695025835406198,
+   "median_prison_months": 42.0
+  },
+  {
+   "offense": "Failure to Register as a Sex Offender",
+   "cases": 18,
+   "prison_rate": 0.5,
+   "expected": 0.5717418173325659,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 18,
+   "prison_rate": 0.8888888888888888,
+   "expected": 0.9218833950892125,
+   "median_prison_months": 96.0
+  }
+ ]
+}

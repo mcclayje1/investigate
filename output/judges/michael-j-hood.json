@@ -1,0 +1,199 @@
+{
+ "judge": "Michael J Hood",
+ "cases": 1053,
+ "first_year": 2015,
+ "last_year": 2024,
+ "main_courthouse": "Skokie Courthouse",
+ "prison_rate": 0.5375118708452041,
+ "prison_rate_cmp": 0.5316205533596838,
+ "expected_prison_rate": 0.5066073378084324,
+ "prison_se": 0.013461367138900452,
+ "cmp_cases": 1012,
+ "median_prison_months": 36.0,
+ "length_ratio": 1.019313889328144,
+ "length_cases": 527,
+ "trial_share": 0.030389363722697058,
+ "specialty_court_share": 0.03802281368821293,
+ "prison_diff_pp": 2.5013215551251466,
+ "prison_diff_ci95_pp": 2.6384279592244884,
+ "n_black": 492.0,
+ "n_white": 177.0,
+ "n_hispanic": 313.0,
+ "black_white_gap_pp": 12.986086086360638,
+ "hispanic_white_gap_pp": 7.478184074081708,
+ "bench_decisions": 16.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "michael-j-hood",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -0.0764146599516966,
+ "by_year": [
+  {
+   "year": 2015,
+   "cases": 2,
+   "prison_rate": 0.0,
+   "expected": 0.5367064487012336
+  },
+  {
+   "year": 2016,
+   "cases": 10,
+   "prison_rate": 0.2,
+   "expected": 0.36934453503204795
+  },
+  {
+   "year": 2017,
+   "cases": 7,
+   "prison_rate": 0.42857142857142855,
+   "expected": 0.447712444005289
+  },
+  {
+   "year": 2018,
+   "cases": 134,
+   "prison_rate": 0.417910447761194,
+   "expected": 0.4911717612872632
+  },
+  {
+   "year": 2019,
+   "cases": 88,
+   "prison_rate": 0.3068181818181818,
+   "expected": 0.46429233981527257
+  },
+  {
+   "year": 2020,
+   "cases": 20,
+   "prison_rate": 0.75,
+   "expected": 0.5571893661985239
+  },
+  {
+   "year": 2021,
+   "cases": 200,
+   "prison_rate": 0.605,
+   "expected": 0.5114411836702539
+  },
+  {
+   "year": 2022,
+   "cases": 219,
+   "prison_rate": 0.5981735159817352,
+   "expected": 0.5773266252422392
+  },
+  {
+   "year": 2023,
+   "cases": 248,
+   "prison_rate": 0.5887096774193549,
+   "expected": 0.44383546271628155
+  },
+  {
+   "year": 2024,
+   "cases": 125,
+   "prison_rate": 0.52,
+   "expected": 0.5484546294891961
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 233,
+   "prison_rate": 0.6351931330472103,
+   "expected": 0.5571721879859013,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 119,
+   "prison_rate": 0.6890756302521008,
+   "expected": 0.5127185412708963,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 118,
+   "prison_rate": 0.3559322033898305,
+   "expected": 0.36398169246445256,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 106,
+   "prison_rate": 0.3018867924528302,
+   "expected": 0.29438894339594557,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 66,
+   "prison_rate": 0.48484848484848486,
+   "expected": 0.38912409350256927,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 58,
+   "prison_rate": 0.5172413793103449,
+   "expected": 0.5704001466941467,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 36,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.4510351966873706,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 32,
+   "prison_rate": 0.46875,
+   "expected": 0.5104244306418219,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 31,
+   "prison_rate": 0.8709677419354839,
+   "expected": 0.9447580645161291,
+   "median_prison_months": 132.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 29,
+   "prison_rate": 0.3793103448275862,
+   "expected": 0.4148530849289862,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 25,
+   "prison_rate": 0.68,
+   "expected": 0.7225325917806735,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 24,
+   "prison_rate": 0.9166666666666666,
+   "expected": 0.7363489930022188,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 23,
+   "prison_rate": 0.34782608695652173,
+   "expected": 0.5619997010661972,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 22,
+   "prison_rate": 0.6363636363636364,
+   "expected": 0.5940959678984735,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 17,
+   "prison_rate": 1.0,
+   "expected": 0.7279014844804317,
+   "median_prison_months": 24.0
+  }
+ ]
+}

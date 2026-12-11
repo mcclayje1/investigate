@@ -1,0 +1,187 @@
+{
+ "judge": "Evelyn B Clay",
+ "cases": 1836,
+ "first_year": 2011,
+ "last_year": 2021,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.4923747276688453,
+ "prison_rate_cmp": 0.4923580786026201,
+ "expected_prison_rate": 0.6011007589146933,
+ "prison_se": 0.01051906938188791,
+ "cmp_cases": 1832,
+ "median_prison_months": 36.0,
+ "length_ratio": 1.0617324374075494,
+ "length_cases": 901,
+ "trial_share": 0.08115468409586056,
+ "specialty_court_share": 0.01252723311546841,
+ "prison_diff_pp": -10.874268031207318,
+ "prison_diff_ci95_pp": 2.061737598850031,
+ "n_black": 1381.0,
+ "n_white": 125.0,
+ "n_hispanic": 321.0,
+ "black_white_gap_pp": 18.154337191035985,
+ "hispanic_white_gap_pp": 7.716707041201095,
+ "bench_decisions": 389.0,
+ "bench_acquittal_rate": 0.6452442159383034,
+ "expected_bench_acquittal_rate": 0.6137409455739695,
+ "slug": "evelyn-b-clay",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 5.091836444723651,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 217,
+   "prison_rate": 0.47465437788018433,
+   "expected": 0.5632549826829021
+  },
+  {
+   "year": 2012,
+   "cases": 361,
+   "prison_rate": 0.5013850415512465,
+   "expected": 0.5966388811096625
+  },
+  {
+   "year": 2013,
+   "cases": 329,
+   "prison_rate": 0.45592705167173253,
+   "expected": 0.626113750506634
+  },
+  {
+   "year": 2014,
+   "cases": 264,
+   "prison_rate": 0.5113636363636364,
+   "expected": 0.5640198304364513
+  },
+  {
+   "year": 2015,
+   "cases": 264,
+   "prison_rate": 0.4128787878787879,
+   "expected": 0.5652102015602196
+  },
+  {
+   "year": 2016,
+   "cases": 272,
+   "prison_rate": 0.5257352941176471,
+   "expected": 0.6562031975527985
+  },
+  {
+   "year": 2017,
+   "cases": 128,
+   "prison_rate": 0.6484375,
+   "expected": 0.6496516011262775
+  },
+  {
+   "year": 2021,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.3218390804597701
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 627,
+   "prison_rate": 0.4178628389154705,
+   "expected": 0.5431669017764004,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 188,
+   "prison_rate": 0.8031914893617021,
+   "expected": 0.8282536799434852,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 140,
+   "prison_rate": 0.17142857142857143,
+   "expected": 0.31949121087926846,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 114,
+   "prison_rate": 0.3508771929824561,
+   "expected": 0.6200263127890817,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 82,
+   "prison_rate": 0.6829268292682927,
+   "expected": 0.6273089922946357,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 75,
+   "prison_rate": 0.41333333333333333,
+   "expected": 0.6051629028977576,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 63,
+   "prison_rate": 0.5238095238095238,
+   "expected": 0.6556766248449054,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 57,
+   "prison_rate": 0.9649122807017544,
+   "expected": 0.957324715441483,
+   "median_prison_months": 144.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 53,
+   "prison_rate": 0.41509433962264153,
+   "expected": 0.49853545519610853,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 48,
+   "prison_rate": 0.5,
+   "expected": 0.5517677620800834,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Failure to Register as a Sex Offender",
+   "cases": 43,
+   "prison_rate": 0.5813953488372093,
+   "expected": 0.7250529856150699,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 42,
+   "prison_rate": 0.5952380952380952,
+   "expected": 0.5939050651247119,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 35,
+   "prison_rate": 0.4857142857142857,
+   "expected": 0.6879832694915703,
+   "median_prison_months": 120.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 35,
+   "prison_rate": 0.2857142857142857,
+   "expected": 0.5001844431410912,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 33,
+   "prison_rate": 0.5757575757575758,
+   "expected": 0.6749160223117464,
+   "median_prison_months": 24.0
+  }
+ ]
+}

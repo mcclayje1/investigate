@@ -1,0 +1,181 @@
+{
+ "judge": "Gregory Robert Ginex",
+ "cases": 1481,
+ "first_year": 2012,
+ "last_year": 2018,
+ "main_courthouse": "Maywood Courthouse",
+ "prison_rate": 0.45577312626603644,
+ "prison_rate_cmp": 0.4527503526093089,
+ "expected_prison_rate": 0.4657251110477237,
+ "prison_se": 0.01092263270225482,
+ "cmp_cases": 1418,
+ "median_prison_months": 36.0,
+ "length_ratio": 1.1258268069834079,
+ "length_cases": 614,
+ "trial_share": 0.03848750844024308,
+ "specialty_court_share": 0.02025658338960162,
+ "prison_diff_pp": -1.297475843841478,
+ "prison_diff_ci95_pp": 2.1408360096419448,
+ "n_black": 621.0,
+ "n_white": 286.0,
+ "n_hispanic": 473.0,
+ "black_white_gap_pp": 8.247230468796795,
+ "hispanic_white_gap_pp": -2.542308625518758,
+ "bench_decisions": 98.0,
+ "bench_acquittal_rate": 0.5612244897959183,
+ "expected_bench_acquittal_rate": 0.5922443760126097,
+ "slug": "gregory-robert-ginex",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -4.815270277515539,
+ "by_year": [
+  {
+   "year": 2012,
+   "cases": 23,
+   "prison_rate": 0.17391304347826086,
+   "expected": 0.3030343644158176
+  },
+  {
+   "year": 2013,
+   "cases": 33,
+   "prison_rate": 0.5454545454545454,
+   "expected": 0.45923979809291143
+  },
+  {
+   "year": 2014,
+   "cases": 392,
+   "prison_rate": 0.4719387755102041,
+   "expected": 0.452455693699065
+  },
+  {
+   "year": 2015,
+   "cases": 366,
+   "prison_rate": 0.42349726775956287,
+   "expected": 0.4181664038829112
+  },
+  {
+   "year": 2016,
+   "cases": 364,
+   "prison_rate": 0.4532967032967033,
+   "expected": 0.4752979305860061
+  },
+  {
+   "year": 2017,
+   "cases": 294,
+   "prison_rate": 0.4931972789115646,
+   "expected": 0.5513790896236487
+  },
+  {
+   "year": 2018,
+   "cases": 9,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.2143687707641196
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Aggravated DUI",
+   "cases": 209,
+   "prison_rate": 0.24401913875598086,
+   "expected": 0.2618462542257462,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 202,
+   "prison_rate": 0.5099009900990099,
+   "expected": 0.6199904749515449,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 151,
+   "prison_rate": 0.44370860927152317,
+   "expected": 0.4721787928965365,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 148,
+   "prison_rate": 0.38513513513513514,
+   "expected": 0.4804649394062995,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 139,
+   "prison_rate": 0.460431654676259,
+   "expected": 0.5084162188585959,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 84,
+   "prison_rate": 0.2261904761904762,
+   "expected": 0.375407426053899,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 67,
+   "prison_rate": 0.7761194029850746,
+   "expected": 0.7895377961225196,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 47,
+   "prison_rate": 0.574468085106383,
+   "expected": 0.4836314112447322,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 39,
+   "prison_rate": 0.7692307692307693,
+   "expected": 0.6543918918918918,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 37,
+   "prison_rate": 0.40540540540540543,
+   "expected": 0.33679760996694635,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 37,
+   "prison_rate": 0.9459459459459459,
+   "expected": 0.8888888888888888,
+   "median_prison_months": 120.0
+  },
+  {
+   "offense": "Criminal Damage to Property",
+   "cases": 33,
+   "prison_rate": 0.30303030303030304,
+   "expected": 0.16328891754423666,
+   "median_prison_months": 15.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 29,
+   "prison_rate": 0.4827586206896552,
+   "expected": 0.4994252873563218,
+   "median_prison_months": 14.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 27,
+   "prison_rate": 0.5925925925925926,
+   "expected": 0.331522644022644,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 27,
+   "prison_rate": 0.5185185185185185,
+   "expected": 0.21823361823361825,
+   "median_prison_months": 36.0
+  }
+ ]
+}

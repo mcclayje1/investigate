@@ -1,0 +1,187 @@
+{
+ "judge": "Thomas V Gainer",
+ "cases": 2164,
+ "first_year": 2011,
+ "last_year": 2018,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.6233826247689463,
+ "prison_rate_cmp": 0.6236059479553904,
+ "expected_prison_rate": 0.5955233319916503,
+ "prison_se": 0.00970503587266493,
+ "cmp_cases": 2152,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.978569427976792,
+ "length_cases": 1337,
+ "trial_share": 0.0933456561922366,
+ "specialty_court_share": 0.02546296296296296,
+ "prison_diff_pp": 2.8082615963740065,
+ "prison_diff_ci95_pp": 1.9021870310423263,
+ "n_black": 1694.0,
+ "n_white": 156.0,
+ "n_hispanic": 288.0,
+ "black_white_gap_pp": 14.361797393869724,
+ "hispanic_white_gap_pp": -3.6912338139724583,
+ "bench_decisions": 373.0,
+ "bench_acquittal_rate": 0.46380697050938335,
+ "expected_bench_acquittal_rate": 0.5772058345951404,
+ "slug": "thomas-v-gainer",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 1.299296647557389,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 267,
+   "prison_rate": 0.5880149812734082,
+   "expected": 0.5665575498163683
+  },
+  {
+   "year": 2012,
+   "cases": 276,
+   "prison_rate": 0.6811594202898551,
+   "expected": 0.5657160188690111
+  },
+  {
+   "year": 2013,
+   "cases": 287,
+   "prison_rate": 0.5888501742160279,
+   "expected": 0.6144495592035976
+  },
+  {
+   "year": 2014,
+   "cases": 344,
+   "prison_rate": 0.5843023255813954,
+   "expected": 0.5973056271436802
+  },
+  {
+   "year": 2015,
+   "cases": 305,
+   "prison_rate": 0.6524590163934426,
+   "expected": 0.5808113516469876
+  },
+  {
+   "year": 2016,
+   "cases": 297,
+   "prison_rate": 0.6262626262626263,
+   "expected": 0.5804208953811699
+  },
+  {
+   "year": 2017,
+   "cases": 257,
+   "prison_rate": 0.5875486381322957,
+   "expected": 0.6373765090125031
+  },
+  {
+   "year": 2018,
+   "cases": 131,
+   "prison_rate": 0.7480916030534351,
+   "expected": 0.6583121263704058
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 691,
+   "prison_rate": 0.5759768451519537,
+   "expected": 0.5336367469225948,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 238,
+   "prison_rate": 0.8403361344537815,
+   "expected": 0.8046208771646343,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 143,
+   "prison_rate": 0.35664335664335667,
+   "expected": 0.326976658467419,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 126,
+   "prison_rate": 0.46825396825396826,
+   "expected": 0.6017757738507339,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 103,
+   "prison_rate": 0.6116504854368932,
+   "expected": 0.587416618129389,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 98,
+   "prison_rate": 0.6428571428571429,
+   "expected": 0.6168004090325437,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 91,
+   "prison_rate": 0.6593406593406593,
+   "expected": 0.691796825759081,
+   "median_prison_months": 87.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 73,
+   "prison_rate": 0.6438356164383562,
+   "expected": 0.5655651624525665,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 58,
+   "prison_rate": 0.5344827586206896,
+   "expected": 0.7151054796534622,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 57,
+   "prison_rate": 1.0,
+   "expected": 0.9756574330100748,
+   "median_prison_months": 132.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 56,
+   "prison_rate": 0.6607142857142857,
+   "expected": 0.5953347962736711,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Failure to Register as a Sex Offender",
+   "cases": 54,
+   "prison_rate": 0.8888888888888888,
+   "expected": 0.71665907883284,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 48,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.6524886988599203,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 42,
+   "prison_rate": 0.5476190476190477,
+   "expected": 0.4432013806686005,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 40,
+   "prison_rate": 0.45,
+   "expected": 0.508330054328731,
+   "median_prison_months": 36.0
+  }
+ ]
+}

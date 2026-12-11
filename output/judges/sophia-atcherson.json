@@ -1,0 +1,187 @@
+{
+ "judge": "Sophia Atcherson",
+ "cases": 446,
+ "first_year": 2016,
+ "last_year": 2024,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.3901345291479821,
+ "prison_rate_cmp": 0.3914027149321267,
+ "expected_prison_rate": 0.5182967196097011,
+ "prison_se": 0.02217853057277635,
+ "cmp_cases": 442,
+ "median_prison_months": 24.0,
+ "length_ratio": 0.9046707352395286,
+ "length_cases": 173,
+ "trial_share": 0.02914798206278027,
+ "specialty_court_share": 0.015765765765765764,
+ "prison_diff_pp": -12.689400467757444,
+ "prison_diff_ci95_pp": 4.346991992264164,
+ "n_black": 354.0,
+ "n_white": 33.0,
+ "n_hispanic": 53.0,
+ "black_white_gap_pp": null,
+ "hispanic_white_gap_pp": null,
+ "bench_decisions": 19.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "sophia-atcherson",
+ "published": true,
+ "black_white_gap_vs_typical_pp": null,
+ "by_year": [
+  {
+   "year": 2016,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.0
+  },
+  {
+   "year": 2017,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 1.0
+  },
+  {
+   "year": 2019,
+   "cases": 121,
+   "prison_rate": 0.4132231404958678,
+   "expected": 0.5217114784977999
+  },
+  {
+   "year": 2020,
+   "cases": 50,
+   "prison_rate": 0.4,
+   "expected": 0.4192899642029252
+  },
+  {
+   "year": 2021,
+   "cases": 95,
+   "prison_rate": 0.30526315789473685,
+   "expected": 0.47322116505972156
+  },
+  {
+   "year": 2022,
+   "cases": 40,
+   "prison_rate": 0.35,
+   "expected": 0.6058349088507805
+  },
+  {
+   "year": 2023,
+   "cases": 86,
+   "prison_rate": 0.29069767441860467,
+   "expected": 0.5776688695658784
+  },
+  {
+   "year": 2024,
+   "cases": 52,
+   "prison_rate": 0.6923076923076923,
+   "expected": 0.5241649855821859
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 262,
+   "prison_rate": 0.3511450381679389,
+   "expected": 0.46144079582313086,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 57,
+   "prison_rate": 0.49122807017543857,
+   "expected": 0.5912638209399936,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 17,
+   "prison_rate": 0.29411764705882354,
+   "expected": 0.4485806210881527,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 15,
+   "prison_rate": 0.26666666666666666,
+   "expected": 0.7014505494505495,
+   "median_prison_months": 42.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 12,
+   "prison_rate": 0.08333333333333333,
+   "expected": 0.5331593846939855,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 11,
+   "prison_rate": 0.8181818181818182,
+   "expected": 0.8354343559735088,
+   "median_prison_months": 96.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 9,
+   "prison_rate": 0.2222222222222222,
+   "expected": 0.46285474612187616,
+   "median_prison_months": 54.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 5,
+   "prison_rate": 0.6,
+   "expected": 0.6056579969923598,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 5,
+   "prison_rate": 0.2,
+   "expected": 0.5485800809616513,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 5,
+   "prison_rate": 0.6,
+   "expected": 0.42365700483091795,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Criminal Damage to Property",
+   "cases": 4,
+   "prison_rate": 0.5,
+   "expected": 0.49745475113122173,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Violation Order Of Protection",
+   "cases": 3,
+   "prison_rate": 0.0,
+   "expected": 0.6666666666666666,
+   "median_prison_months": NaN
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 3,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.529872495446266,
+   "median_prison_months": 33.0
+  },
+  {
+   "offense": "Child Pornography",
+   "cases": 3,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.7777777777777777,
+   "median_prison_months": 66.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 3,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.7065217391304347,
+   "median_prison_months": 12.0
+  }
+ ]
+}

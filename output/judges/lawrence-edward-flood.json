@@ -1,0 +1,223 @@
+{
+ "judge": "Lawrence Edward Flood",
+ "cases": 3231,
+ "first_year": 2011,
+ "last_year": 2024,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.5753636645001547,
+ "prison_rate_cmp": 0.5752019888129273,
+ "expected_prison_rate": 0.5761601943744314,
+ "prison_se": 0.008026567799112164,
+ "cmp_cases": 3218,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9720120054314209,
+ "length_cases": 1842,
+ "trial_share": 0.039306716186939025,
+ "specialty_court_share": 0.00836172189532363,
+ "prison_diff_pp": -0.09582055615041662,
+ "prison_diff_ci95_pp": 1.573207288625984,
+ "n_black": 2548.0,
+ "n_white": 189.0,
+ "n_hispanic": 461.0,
+ "black_white_gap_pp": 26.52279107402013,
+ "hispanic_white_gap_pp": 11.246385465780921,
+ "bench_decisions": 258.0,
+ "bench_acquittal_rate": 0.5542635658914729,
+ "expected_bench_acquittal_rate": 0.6229271439452265,
+ "slug": "lawrence-edward-flood",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 13.460290327707796,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 441,
+   "prison_rate": 0.5827664399092971,
+   "expected": 0.5313254172217324
+  },
+  {
+   "year": 2012,
+   "cases": 370,
+   "prison_rate": 0.5405405405405406,
+   "expected": 0.5613404255327566
+  },
+  {
+   "year": 2013,
+   "cases": 362,
+   "prison_rate": 0.5939226519337016,
+   "expected": 0.6016071361566158
+  },
+  {
+   "year": 2014,
+   "cases": 398,
+   "prison_rate": 0.5175879396984925,
+   "expected": 0.5874664992513134
+  },
+  {
+   "year": 2015,
+   "cases": 376,
+   "prison_rate": 0.6143617021276596,
+   "expected": 0.5581137808016157
+  },
+  {
+   "year": 2016,
+   "cases": 240,
+   "prison_rate": 0.6041666666666666,
+   "expected": 0.6056635864128367
+  },
+  {
+   "year": 2017,
+   "cases": 199,
+   "prison_rate": 0.6432160804020101,
+   "expected": 0.6339608154054895
+  },
+  {
+   "year": 2018,
+   "cases": 198,
+   "prison_rate": 0.601010101010101,
+   "expected": 0.574600147365176
+  },
+  {
+   "year": 2019,
+   "cases": 194,
+   "prison_rate": 0.5927835051546392,
+   "expected": 0.5732069661485308
+  },
+  {
+   "year": 2020,
+   "cases": 71,
+   "prison_rate": 0.4084507042253521,
+   "expected": 0.4949791381954717
+  },
+  {
+   "year": 2021,
+   "cases": 117,
+   "prison_rate": 0.5726495726495726,
+   "expected": 0.5878681807019163
+  },
+  {
+   "year": 2022,
+   "cases": 175,
+   "prison_rate": 0.5428571428571428,
+   "expected": 0.6042036454699625
+  },
+  {
+   "year": 2023,
+   "cases": 89,
+   "prison_rate": 0.5842696629213483,
+   "expected": 0.5711238823421566
+  },
+  {
+   "year": 2024,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 1.0
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 1337,
+   "prison_rate": 0.5168287210172027,
+   "expected": 0.5086479009014319,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 366,
+   "prison_rate": 0.76775956284153,
+   "expected": 0.7678529015525278,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 189,
+   "prison_rate": 0.2804232804232804,
+   "expected": 0.31853078669752094,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 135,
+   "prison_rate": 0.7407407407407407,
+   "expected": 0.650100396456073,
+   "median_prison_months": 51.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 129,
+   "prison_rate": 0.5426356589147286,
+   "expected": 0.6035456633204038,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 102,
+   "prison_rate": 0.6176470588235294,
+   "expected": 0.605160232146207,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 95,
+   "prison_rate": 0.6421052631578947,
+   "expected": 0.5653826464398456,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 78,
+   "prison_rate": 0.5128205128205128,
+   "expected": 0.5180231934108617,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 76,
+   "prison_rate": 0.4473684210526316,
+   "expected": 0.4805523711799801,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 75,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.6557553288731384,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Failure to Register as a Sex Offender",
+   "cases": 74,
+   "prison_rate": 0.6351351351351351,
+   "expected": 0.7043049072786217,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 72,
+   "prison_rate": 0.9722222222222222,
+   "expected": 0.9519966537171585,
+   "median_prison_months": 132.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 63,
+   "prison_rate": 0.5873015873015873,
+   "expected": 0.6789698584255993,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 60,
+   "prison_rate": 0.55,
+   "expected": 0.5867927116276713,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 50,
+   "prison_rate": 0.82,
+   "expected": 0.8088383920878927,
+   "median_prison_months": 72.0
+  }
+ ]
+}

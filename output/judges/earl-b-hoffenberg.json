@@ -1,0 +1,199 @@
+{
+ "judge": "Earl B Hoffenberg",
+ "cases": 1070,
+ "first_year": 2011,
+ "last_year": 2020,
+ "main_courthouse": "Skokie Courthouse",
+ "prison_rate": 0.5383177570093458,
+ "prison_rate_cmp": 0.5362318840579711,
+ "expected_prison_rate": 0.5090213829735447,
+ "prison_se": 0.013158570465325939,
+ "cmp_cases": 1035,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9665236343719378,
+ "length_cases": 547,
+ "trial_share": 0.01588785046728972,
+ "specialty_court_share": 0.011214953271028037,
+ "prison_diff_pp": 2.7210501084426353,
+ "prison_diff_ci95_pp": 2.579079811203884,
+ "n_black": 481.0,
+ "n_white": 132.0,
+ "n_hispanic": 399.0,
+ "black_white_gap_pp": 16.135715833560884,
+ "hispanic_white_gap_pp": -2.5944785240354484,
+ "bench_decisions": 32.0,
+ "bench_acquittal_rate": 0.71875,
+ "expected_bench_acquittal_rate": 0.6279664254356292,
+ "slug": "earl-b-hoffenberg",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 3.073215087248549,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 7,
+   "prison_rate": 0.42857142857142855,
+   "expected": 0.528380988978815
+  },
+  {
+   "year": 2012,
+   "cases": 6,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.5865942684766214
+  },
+  {
+   "year": 2013,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.13720316622691292
+  },
+  {
+   "year": 2014,
+   "cases": 11,
+   "prison_rate": 0.7272727272727273,
+   "expected": 0.5837490253005471
+  },
+  {
+   "year": 2015,
+   "cases": 147,
+   "prison_rate": 0.5238095238095238,
+   "expected": 0.48736652750296866
+  },
+  {
+   "year": 2016,
+   "cases": 325,
+   "prison_rate": 0.48,
+   "expected": 0.469913908261823
+  },
+  {
+   "year": 2017,
+   "cases": 179,
+   "prison_rate": 0.6033519553072626,
+   "expected": 0.5444351994164983
+  },
+  {
+   "year": 2018,
+   "cases": 174,
+   "prison_rate": 0.5977011494252874,
+   "expected": 0.5443902049028996
+  },
+  {
+   "year": 2019,
+   "cases": 196,
+   "prison_rate": 0.5357142857142857,
+   "expected": 0.5231666642954093
+  },
+  {
+   "year": 2020,
+   "cases": 24,
+   "prison_rate": 0.4583333333333333,
+   "expected": 0.5102125661061551
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Aggravated DUI",
+   "cases": 156,
+   "prison_rate": 0.1794871794871795,
+   "expected": 0.17377476433139138,
+   "median_prison_months": 15.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 138,
+   "prison_rate": 0.644927536231884,
+   "expected": 0.5467186895529964,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 119,
+   "prison_rate": 0.3949579831932773,
+   "expected": 0.40144778842833234,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 95,
+   "prison_rate": 0.6210526315789474,
+   "expected": 0.5932618711366547,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 94,
+   "prison_rate": 0.6382978723404256,
+   "expected": 0.5766996572730185,
+   "median_prison_months": 57.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 75,
+   "prison_rate": 0.56,
+   "expected": 0.5018877090275868,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 66,
+   "prison_rate": 0.8484848484848485,
+   "expected": 0.9185397314089981,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 56,
+   "prison_rate": 0.6785714285714286,
+   "expected": 0.531108613011839,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 36,
+   "prison_rate": 0.4444444444444444,
+   "expected": 0.4053494623655914,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 30,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.6139906629318393,
+   "median_prison_months": 54.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 21,
+   "prison_rate": 0.47619047619047616,
+   "expected": 0.5255604186118891,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 20,
+   "prison_rate": 0.5,
+   "expected": 0.5179729180348375,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Criminal Damage to Property",
+   "cases": 16,
+   "prison_rate": 0.4375,
+   "expected": 0.3917567026810723,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 16,
+   "prison_rate": 0.8125,
+   "expected": 0.708819826007326,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 15,
+   "prison_rate": 0.26666666666666666,
+   "expected": 0.4101693121693122,
+   "median_prison_months": 30.0
+  }
+ ]
+}

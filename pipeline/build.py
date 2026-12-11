@@ -1,0 +1,195 @@
+"""Build per-judge felony statistics for Cook County from CCSAO open data.
+
+Unit of analysis
+  Sentencing: one row per defendant-case (CASE_PARTICIPANT_ID): primary charge,
+  current sentence, original sentencing phase, felony classes X/1/2/3/4,
+  sentenced 2011-2024.
+  Dispositions: one row per defendant-case primary charge, felony classes, disposed 2011-2024.
+
+Peer comparison ("adjusted" metrics)
+  Each case is compared with all *other* judges' cases in the same cell
+  (offense category x felony class x year x courthouse district). A judge's expected rate is the average
+  of those leave-one-judge-out cell rates over the judge's own caseload, so
+  a judge with a heavier docket isn't scored as harsher for it.
+
+Outputs (output/): judges.csv, judges.json, judges/<slug>.json
+"""
+import json
+import math
+import pathlib
+
+import duckdb
+import pandas as pd
+
+from judge_names import normalize, slugify
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+RAW = ROOT / "data" / "raw"
+OUT = ROOT / "output"
+MIN_CASES = 200          # minimum sentenced cases for a judge to get published metrics
+MIN_GROUP = 50           # minimum cases per race group for a race comparison
+MIN_BENCH = 30           # minimum bench decisions for a bench-trial acquittal rate
+FELONY = "('X','1','2','3','4')"
+
+HISPANIC = "('White [Hispanic or Latino]','HISPANIC','White/Black [Hispanic or Latino]')"
+
+
+def connect():
+    c = duckdb.connect()
+    for name in ("sentencing", "dispositions"):
+        c.execute(f"create view {name}_raw as select * from read_csv_auto('{RAW / (name + '.csv')}', all_varchar=true)")
+    raw_names = c.sql("""
+        select distinct SENTENCE_JUDGE as raw from sentencing_raw
+        union select distinct JUDGE from dispositions_raw""").fetchdf()["raw"]
+    names = pd.DataFrame({"raw": raw_names, "judge": [normalize(r) for r in raw_names]})
+    c.register("judge_map", names)
+    return c
+
+
+def build_sentencing(c):
+    c.execute(f"""
+    create table sent as
+    select s.CASE_PARTICIPANT_ID id, m.judge,
+      strptime(s.SENTENCE_DATE, '%m/%d/%Y %I:%M:%S %p')::date dt,
+      year(dt) yr,
+      s.UPDATED_OFFENSE_CATEGORY cat, s.DISPOSITION_CHARGED_CLASS cls,
+      s.SENTENCE_TYPE stype, s.SENTENCE_COURT_FACILITY facility,
+      coalesce(s.SENTENCE_COURT_NAME, 'Unknown') court,
+      (s.COMMITMENT_TYPE in ('Drug Court Probation','Mental Health Probation',
+        'Veteran''s Court Probation','2nd Chance Probation'))::int specialty,
+      s.CHARGE_DISPOSITION disp,
+      case when s.RACE='Black' then 'Black' when s.RACE='White' then 'White'
+           when s.RACE in {HISPANIC} then 'Hispanic' else 'Other/Unknown' end race,
+      (s.SENTENCE_TYPE='Prison')::int prison,
+      case when s.SENTENCE_TYPE='Prison' and s.COMMITMENT_UNIT='Year(s)' then try_cast(s.COMMITMENT_TERM as double)*12
+           when s.SENTENCE_TYPE='Prison' and s.COMMITMENT_UNIT='Months' then try_cast(s.COMMITMENT_TERM as double) end pmonths
+    from sentencing_raw s join judge_map m on m.raw = s.SENTENCE_JUDGE
+    where s.PRIMARY_CHARGE_FLAG='true' and s.CURRENT_SENTENCE_FLAG='true'
+      and s.SENTENCE_PHASE='Original Sentencing'
+      and s.DISPOSITION_CHARGED_CLASS in {FELONY}
+      and m.judge is not null
+    """)
+    c.execute("delete from sent where yr not between 2011 and 2024 or cat is null")
+    c.execute("update sent set pmonths = null where pmonths <= 0")
+
+    # Leave-one-judge-out peer expectations per case.
+    c.execute("""
+    create table sent_adj as
+    with cell as (select cat, cls, yr, court, count(*) n, sum(prison) p,
+                         count(pmonths) ln, sum(ln(pmonths)) lsum from sent group by all),
+         jcell as (select judge, cat, cls, yr, court, count(*) n, sum(prison) p,
+                          count(pmonths) ln, sum(ln(pmonths)) lsum from sent group by all)
+    select s.*,
+      (cell.p - jcell.p) / nullif(cell.n - jcell.n, 0) exp_prison,
+      (cell.lsum - jcell.lsum) / nullif(cell.ln - jcell.ln, 0) exp_logmonths
+    from sent s
+    join cell using (cat, cls, yr, court)
+    join jcell using (judge, cat, cls, yr, court)
+    """)
+
+
+def judge_summary(c):
+    base = c.sql(f"""
+    select judge, count(*) cases, min(yr) first_year, max(yr) last_year,
+      mode(facility) main_courthouse,
+      avg(prison) prison_rate,
+      avg(prison) filter (where exp_prison is not null) prison_rate_cmp,
+      avg(exp_prison) expected_prison_rate,
+      sqrt(sum(exp_prison*(1-exp_prison))) / count(exp_prison) prison_se,
+      count(exp_prison) cmp_cases,
+      median(pmonths) median_prison_months,
+      exp(avg(ln(pmonths) - exp_logmonths)) length_ratio,
+      count(pmonths) filter (where exp_logmonths is not null) length_cases,
+      avg((disp not like 'Plea%')::int) trial_share,
+      avg(specialty) specialty_court_share
+    from sent_adj group by judge
+    """).fetchdf()
+    base["prison_diff_pp"] = (base.prison_rate_cmp - base.expected_prison_rate) * 100
+    base["prison_diff_ci95_pp"] = 1.96 * base.prison_se * 100
+
+    race = c.sql("""
+    select judge, race, count(*) n, avg(prison - exp_prison) diff
+    from sent_adj where exp_prison is not null and race in ('Black','White','Hispanic')
+    group by all""").fetchdf()
+    piv = race.pivot(index="judge", columns="race", values=["n", "diff"])
+    piv.columns = [f"{a}_{b.lower()}" for a, b in piv.columns]
+    piv = piv.reset_index()
+    ok = (piv.n_black >= MIN_GROUP) & (piv.n_white >= MIN_GROUP)
+    piv["black_white_gap_pp"] = ((piv.diff_black - piv.diff_white) * 100).where(ok)
+    ok_h = (piv.n_hispanic >= MIN_GROUP) & (piv.n_white >= MIN_GROUP)
+    piv["hispanic_white_gap_pp"] = ((piv.diff_hispanic - piv.diff_white) * 100).where(ok_h)
+    base = base.merge(piv[["judge", "n_black", "n_white", "n_hispanic", "black_white_gap_pp", "hispanic_white_gap_pp"]],
+                      on="judge", how="left")
+    return base
+
+
+def build_bench(c):
+    """Bench trials: the judge alone decides guilt. Share of bench decisions that are acquittals."""
+    c.execute(f"""
+    create table bench as
+    select m.judge, d.UPDATED_OFFENSE_CATEGORY cat, d.DISPOSITION_CHARGED_CLASS cls,
+      (d.CHARGE_DISPOSITION = 'FNG')::int acquit
+    from dispositions_raw d join judge_map m on m.raw = d.JUDGE
+    where d.PRIMARY_CHARGE_FLAG='true' and d.DISPOSITION_CHARGED_CLASS in {FELONY}
+      and m.judge is not null
+      and year(strptime(d.DISPOSITION_DATE, '%m/%d/%Y %I:%M:%S %p')) between 2011 and 2024
+      and (d.CHARGE_DISPOSITION = 'FNG' or d.CHARGE_DISPOSITION like 'Finding Guilty%')
+    """)
+    return c.sql("""
+    with cell as (select cat, cls, count(*) n, sum(acquit) a from bench group by all),
+         jcell as (select judge, cat, cls, count(*) n, sum(acquit) a from bench group by all),
+         b as (select b.*, (cell.a - jcell.a) / nullif(cell.n - jcell.n, 0) exp_a
+               from bench b join cell using (cat, cls) join jcell using (judge, cat, cls))
+    select judge, count(*) bench_decisions, avg(acquit) bench_acquittal_rate,
+           avg(exp_a) expected_bench_acquittal_rate
+    from b group by judge""").fetchdf()
+
+
+def per_judge_detail(c, judge):
+    by_year = c.sql("""select yr as "year", count(*) cases, avg(prison) prison_rate, avg(exp_prison) expected
+                       from sent_adj where judge=$j group by yr order by yr""", params={"j": judge}).fetchdf()
+    by_cat = c.sql("""select cat as offense, count(*) cases, avg(prison) prison_rate, avg(exp_prison) expected,
+                             median(pmonths) median_prison_months
+                      from sent_adj where judge=$j group by cat order by cases desc limit 15""",
+                   params={"j": judge}).fetchdf()
+    return {"by_year": by_year.to_dict("records"), "by_offense": by_cat.to_dict("records")}
+
+
+def clean(v):
+    if isinstance(v, float) and (math.isnan(v) or math.isinf(v)):
+        return None
+    if hasattr(v, "item"):
+        return clean(v.item())
+    return v
+
+
+def main():
+    OUT.mkdir(exist_ok=True)
+    (OUT / "judges").mkdir(exist_ok=True)
+    c = connect()
+    build_sentencing(c)
+    df = judge_summary(c).merge(build_bench(c), on="judge", how="left")
+    df["slug"] = df.judge.map(slugify)
+    df["published"] = df.cases >= MIN_CASES
+    # Nearly every judge shows a Black-white gap (largely reflecting factors the data lacks,
+    # e.g. criminal history), so also express each judge's gap relative to the typical judge.
+    typical = df.loc[df.published, "black_white_gap_pp"].median()
+    df["black_white_gap_vs_typical_pp"] = df.black_white_gap_pp - typical
+    bench_ok = df.bench_decisions >= MIN_BENCH
+    df.loc[~bench_ok, ["bench_acquittal_rate", "expected_bench_acquittal_rate"]] = float("nan")
+    df = df.sort_values("cases", ascending=False)
+    df.to_csv(OUT / "judges.csv", index=False, float_format="%.4f")
+
+    records = [{k: clean(v) for k, v in r.items()} for r in df.to_dict("records")]
+    (OUT / "judges.json").write_text(json.dumps(records, indent=1, default=str))
+    for r in records:
+        if r["published"]:
+            detail = {**r, **per_judge_detail(c, r["judge"])}
+            detail = json.loads(json.dumps(detail, default=lambda v: clean(v)))
+            (OUT / "judges" / f"{r['slug']}.json").write_text(json.dumps(detail, indent=1, default=str))
+    print(f"{len(df)} judges, {int(df.published.sum())} published (>= {MIN_CASES} cases), "
+          f"{int(df.cases.sum())} sentenced cases")
+
+
+if __name__ == "__main__":
+    main()

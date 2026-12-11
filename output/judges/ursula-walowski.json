@@ -1,0 +1,217 @@
+{
+ "judge": "Ursula Walowski",
+ "cases": 1321,
+ "first_year": 2011,
+ "last_year": 2024,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.6131718395155186,
+ "prison_rate_cmp": 0.6172839506172839,
+ "expected_prison_rate": 0.6109010453793596,
+ "prison_se": 0.012006370016853259,
+ "cmp_cases": 1296,
+ "median_prison_months": 36.0,
+ "length_ratio": 1.0261997762364516,
+ "length_cases": 796,
+ "trial_share": 0.03709311127933384,
+ "specialty_court_share": 0.010630220197418374,
+ "prison_diff_pp": 0.6382905237924286,
+ "prison_diff_ci95_pp": 2.3532485233032387,
+ "n_black": 1008.0,
+ "n_white": 85.0,
+ "n_hispanic": 200.0,
+ "black_white_gap_pp": 10.408426180358454,
+ "hispanic_white_gap_pp": 8.373153572636658,
+ "bench_decisions": 91.0,
+ "bench_acquittal_rate": 0.8131868131868132,
+ "expected_bench_acquittal_rate": 0.6554124657451613,
+ "slug": "ursula-walowski",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -2.6540745659538807,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 10,
+   "prison_rate": 0.8,
+   "expected": 0.564957264957265
+  },
+  {
+   "year": 2012,
+   "cases": 2,
+   "prison_rate": 0.0,
+   "expected": 0.358974358974359
+  },
+  {
+   "year": 2013,
+   "cases": 2,
+   "prison_rate": 1.0,
+   "expected": 1.0
+  },
+  {
+   "year": 2015,
+   "cases": 3,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.8412698412698413
+  },
+  {
+   "year": 2016,
+   "cases": 33,
+   "prison_rate": 0.42424242424242425,
+   "expected": 0.566108269909001
+  },
+  {
+   "year": 2017,
+   "cases": 182,
+   "prison_rate": 0.6648351648351648,
+   "expected": 0.6318756971321461
+  },
+  {
+   "year": 2018,
+   "cases": 188,
+   "prison_rate": 0.6117021276595744,
+   "expected": 0.6238737271413007
+  },
+  {
+   "year": 2019,
+   "cases": 254,
+   "prison_rate": 0.6614173228346457,
+   "expected": 0.6082575239782686
+  },
+  {
+   "year": 2020,
+   "cases": 122,
+   "prison_rate": 0.36065573770491804,
+   "expected": 0.5323865990031816
+  },
+  {
+   "year": 2021,
+   "cases": 142,
+   "prison_rate": 0.6619718309859155,
+   "expected": 0.6128413165233217
+  },
+  {
+   "year": 2022,
+   "cases": 134,
+   "prison_rate": 0.7089552238805971,
+   "expected": 0.6176224250340806
+  },
+  {
+   "year": 2023,
+   "cases": 127,
+   "prison_rate": 0.5984251968503937,
+   "expected": 0.6442853183931281
+  },
+  {
+   "year": 2024,
+   "cases": 122,
+   "prison_rate": 0.5819672131147541,
+   "expected": 0.6032176998545755
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 262,
+   "prison_rate": 0.46946564885496184,
+   "expected": 0.4586155845720108,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 244,
+   "prison_rate": 0.7581967213114754,
+   "expected": 0.7403858101823937,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 75,
+   "prison_rate": 0.64,
+   "expected": 0.6344419577719813,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 64,
+   "prison_rate": 0.546875,
+   "expected": 0.5950447242803402,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 61,
+   "prison_rate": 0.45901639344262296,
+   "expected": 0.5363424428199542,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 52,
+   "prison_rate": 0.3269230769230769,
+   "expected": 0.3845813518327901,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 46,
+   "prison_rate": 0.5,
+   "expected": 0.5389375123228123,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 42,
+   "prison_rate": 0.6904761904761905,
+   "expected": 0.773917705504679,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 40,
+   "prison_rate": 0.8,
+   "expected": 0.7241463990026904,
+   "median_prison_months": 78.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 36,
+   "prison_rate": 0.6111111111111112,
+   "expected": 0.6145464161707137,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 34,
+   "prison_rate": 0.7352941176470589,
+   "expected": 0.6342399370946469,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Failure to Register as a Sex Offender",
+   "cases": 33,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.5840610277909285,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 33,
+   "prison_rate": 0.9393939393939394,
+   "expected": 0.9342201335021201,
+   "median_prison_months": 120.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 30,
+   "prison_rate": 0.4666666666666667,
+   "expected": 0.4402473485234578,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 27,
+   "prison_rate": 0.4074074074074074,
+   "expected": 0.47264810806477475,
+   "median_prison_months": 36.0
+  }
+ ]
+}

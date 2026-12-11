@@ -1,0 +1,175 @@
+{
+ "judge": "Thomas M Davy",
+ "cases": 2174,
+ "first_year": 2011,
+ "last_year": 2016,
+ "main_courthouse": "Bridgeview Courthouse",
+ "prison_rate": 0.5262189512419503,
+ "prison_rate_cmp": 0.5263157894736842,
+ "expected_prison_rate": 0.6163022685437682,
+ "prison_se": 0.009276178204745597,
+ "cmp_cases": 2147,
+ "median_prison_months": 36.0,
+ "length_ratio": 1.0006059024078668,
+ "length_cases": 1115,
+ "trial_share": 0.03311867525298988,
+ "specialty_court_share": 0.005118659841786877,
+ "prison_diff_pp": -8.998647907008406,
+ "prison_diff_ci95_pp": 1.818130928130137,
+ "n_black": 1954.0,
+ "n_white": 58.0,
+ "n_hispanic": 130.0,
+ "black_white_gap_pp": 6.413413726552541,
+ "hispanic_white_gap_pp": -7.271082713852245,
+ "bench_decisions": 237.0,
+ "bench_acquittal_rate": 0.729957805907173,
+ "expected_bench_acquittal_rate": 0.6443004137004772,
+ "slug": "thomas-m-davy",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -6.6490870197597935,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 384,
+   "prison_rate": 0.5885416666666666,
+   "expected": 0.628810236272744
+  },
+  {
+   "year": 2012,
+   "cases": 523,
+   "prison_rate": 0.39961759082217974,
+   "expected": 0.6082980715968985
+  },
+  {
+   "year": 2013,
+   "cases": 415,
+   "prison_rate": 0.4674698795180723,
+   "expected": 0.5631330447346902
+  },
+  {
+   "year": 2014,
+   "cases": 314,
+   "prison_rate": 0.5445859872611465,
+   "expected": 0.6347856489028268
+  },
+  {
+   "year": 2015,
+   "cases": 270,
+   "prison_rate": 0.6370370370370371,
+   "expected": 0.6428398149817166
+  },
+  {
+   "year": 2016,
+   "cases": 268,
+   "prison_rate": 0.6417910447761194,
+   "expected": 0.6487135043083073
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 525,
+   "prison_rate": 0.34095238095238095,
+   "expected": 0.47004394424526685,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 365,
+   "prison_rate": 0.7041095890410959,
+   "expected": 0.788058068769971,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 182,
+   "prison_rate": 0.6648351648351648,
+   "expected": 0.7524296835926287,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 133,
+   "prison_rate": 0.6691729323308271,
+   "expected": 0.7318472736753712,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 131,
+   "prison_rate": 0.22137404580152673,
+   "expected": 0.42824376812314224,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 127,
+   "prison_rate": 0.5590551181102362,
+   "expected": 0.6075502498462716,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 125,
+   "prison_rate": 0.576,
+   "expected": 0.7177369446046304,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 95,
+   "prison_rate": 0.8842105263157894,
+   "expected": 0.9541841982234689,
+   "median_prison_months": 132.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 92,
+   "prison_rate": 0.532608695652174,
+   "expected": 0.5665029184492422,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 66,
+   "prison_rate": 0.5454545454545454,
+   "expected": 0.5514349847683185,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 51,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.5147647743794237,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 45,
+   "prison_rate": 0.4888888888888889,
+   "expected": 0.40243585199725557,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 29,
+   "prison_rate": 0.4482758620689655,
+   "expected": 0.34522637125667577,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 28,
+   "prison_rate": 0.5357142857142857,
+   "expected": 0.590039803800308,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 27,
+   "prison_rate": 0.37037037037037035,
+   "expected": 0.2729975827141819,
+   "median_prison_months": 24.0
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "judge": "Steven J Rosenblum",
+ "cases": 920,
+ "first_year": 2017,
+ "last_year": 2024,
+ "main_courthouse": "Bridgeview Courthouse",
+ "prison_rate": 0.49130434782608695,
+ "prison_rate_cmp": 0.4842840512223516,
+ "expected_prison_rate": 0.5099128195110934,
+ "prison_se": 0.014460465254230673,
+ "cmp_cases": 859,
+ "median_prison_months": 24.0,
+ "length_ratio": 1.0108921500116388,
+ "length_cases": 394,
+ "trial_share": 0.015217391304347827,
+ "specialty_court_share": 0.005434782608695652,
+ "prison_diff_pp": -2.5628768288741774,
+ "prison_diff_ci95_pp": 2.834251189829212,
+ "n_black": 423.0,
+ "n_white": 294.0,
+ "n_hispanic": 132.0,
+ "black_white_gap_pp": 0.01620450894160401,
+ "hispanic_white_gap_pp": -9.23027811878939,
+ "bench_decisions": 18.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "steven-j-rosenblum",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -13.046296237370731,
+ "by_year": [
+  {
+   "year": 2017,
+   "cases": 2,
+   "prison_rate": 0.5,
+   "expected": 1.0
+  },
+  {
+   "year": 2018,
+   "cases": 8,
+   "prison_rate": 0.75,
+   "expected": 0.6337050417399372
+  },
+  {
+   "year": 2019,
+   "cases": 197,
+   "prison_rate": 0.5025380710659898,
+   "expected": 0.5184911549930243
+  },
+  {
+   "year": 2020,
+   "cases": 74,
+   "prison_rate": 0.4189189189189189,
+   "expected": 0.5474551179923298
+  },
+  {
+   "year": 2021,
+   "cases": 120,
+   "prison_rate": 0.5083333333333333,
+   "expected": 0.4881633896176832
+  },
+  {
+   "year": 2022,
+   "cases": 196,
+   "prison_rate": 0.44387755102040816,
+   "expected": 0.4899013894430574
+  },
+  {
+   "year": 2023,
+   "cases": 185,
+   "prison_rate": 0.6054054054054054,
+   "expected": 0.5222744867487684
+  },
+  {
+   "year": 2024,
+   "cases": 138,
+   "prison_rate": 0.39855072463768115,
+   "expected": 0.4964338305971307
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 95,
+   "prison_rate": 0.35789473684210527,
+   "expected": 0.41220425238664504,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 84,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.5660364365474125,
+   "median_prison_months": 15.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 80,
+   "prison_rate": 0.5375,
+   "expected": 0.6111845090573556,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 78,
+   "prison_rate": 0.6410256410256411,
+   "expected": 0.5881360037858707,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 65,
+   "prison_rate": 0.36923076923076925,
+   "expected": 0.5021740868880268,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 64,
+   "prison_rate": 0.6875,
+   "expected": 0.6466741091997743,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 56,
+   "prison_rate": 0.2857142857142857,
+   "expected": 0.4021851164708307,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 44,
+   "prison_rate": 0.1590909090909091,
+   "expected": 0.26103143736833573,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 34,
+   "prison_rate": 0.5294117647058824,
+   "expected": 0.5583694083694084,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 28,
+   "prison_rate": 0.35714285714285715,
+   "expected": 0.4882074715408049,
+   "median_prison_months": 27.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 28,
+   "prison_rate": 0.4642857142857143,
+   "expected": 0.5033249158249158,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 28,
+   "prison_rate": 0.8214285714285714,
+   "expected": 0.9204545454545454,
+   "median_prison_months": 96.0
+  },
+  {
+   "offense": "Forgery",
+   "cases": 28,
+   "prison_rate": 0.21428571428571427,
+   "expected": 0.2887493458922031,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 26,
+   "prison_rate": 0.34615384615384615,
+   "expected": 0.4502518315018315,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 19,
+   "prison_rate": 0.5263157894736842,
+   "expected": 0.5609375,
+   "median_prison_months": 67.0
+  }
+ ]
+}

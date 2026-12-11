@@ -1,0 +1,169 @@
+{
+ "judge": "Thomas P Fecarotta",
+ "cases": 1225,
+ "first_year": 2011,
+ "last_year": 2015,
+ "main_courthouse": "Rolling Meadows Courthouse",
+ "prison_rate": 0.5004081632653061,
+ "prison_rate_cmp": 0.49530315969257044,
+ "expected_prison_rate": 0.4040786380103839,
+ "prison_se": 0.012112149701116588,
+ "cmp_cases": 1171,
+ "median_prison_months": 36.0,
+ "length_ratio": 1.0117262637152975,
+ "length_cases": 554,
+ "trial_share": 0.011428571428571429,
+ "specialty_court_share": 0.0016835016835016834,
+ "prison_diff_pp": 9.122452168218654,
+ "prison_diff_ci95_pp": 2.373981341418851,
+ "n_black": 235.0,
+ "n_white": 543.0,
+ "n_hispanic": 368.0,
+ "black_white_gap_pp": 9.874317484382713,
+ "hispanic_white_gap_pp": 8.36272382691796,
+ "bench_decisions": 22.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "thomas-p-fecarotta",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -3.1881832619296215,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 248,
+   "prison_rate": 0.5403225806451613,
+   "expected": 0.46201476119737955
+  },
+  {
+   "year": 2012,
+   "cases": 12,
+   "prison_rate": 0.08333333333333333,
+   "expected": 0.3399607482213672
+  },
+  {
+   "year": 2013,
+   "cases": 32,
+   "prison_rate": 0.6875,
+   "expected": 0.5123537630575955
+  },
+  {
+   "year": 2014,
+   "cases": 522,
+   "prison_rate": 0.46360153256704983,
+   "expected": 0.385883220530416
+  },
+  {
+   "year": 2015,
+   "cases": 411,
+   "prison_rate": 0.5206812652068127,
+   "expected": 0.3865878340782949
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Aggravated DUI",
+   "cases": 221,
+   "prison_rate": 0.4751131221719457,
+   "expected": 0.2823355746094794,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 214,
+   "prison_rate": 0.35046728971962615,
+   "expected": 0.36984437448698865,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 131,
+   "prison_rate": 0.4580152671755725,
+   "expected": 0.41602132808665276,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 103,
+   "prison_rate": 0.4563106796116505,
+   "expected": 0.38164104703528995,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 86,
+   "prison_rate": 0.686046511627907,
+   "expected": 0.36274047889151667,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 86,
+   "prison_rate": 0.7906976744186046,
+   "expected": 0.6592682270648369,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 73,
+   "prison_rate": 0.3150684931506849,
+   "expected": 0.3864889899372656,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 47,
+   "prison_rate": 0.8085106382978723,
+   "expected": 0.6793313069908814,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Forgery",
+   "cases": 34,
+   "prison_rate": 0.23529411764705882,
+   "expected": 0.29406120195593877,
+   "median_prison_months": 33.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 26,
+   "prison_rate": 0.3076923076923077,
+   "expected": 0.4008333333333334,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 20,
+   "prison_rate": 0.5,
+   "expected": 0.4083333333333332,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 20,
+   "prison_rate": 0.75,
+   "expected": 0.6215686274509804,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 17,
+   "prison_rate": 0.47058823529411764,
+   "expected": 0.3055555555555556,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 15,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.35851851851851857,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 12,
+   "prison_rate": 0.8333333333333334,
+   "expected": 0.4848484848484848,
+   "median_prison_months": 48.0
+  }
+ ]
+}

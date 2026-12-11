@@ -1,0 +1,199 @@
+{
+ "judge": "Carl B Boyd",
+ "cases": 1042,
+ "first_year": 2014,
+ "last_year": 2024,
+ "main_courthouse": "Markham Courthouse",
+ "prison_rate": 0.3982725527831094,
+ "prison_rate_cmp": 0.3895705521472393,
+ "expected_prison_rate": 0.4259575519418144,
+ "prison_se": 0.01273257408867614,
+ "cmp_cases": 978,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9230495371257847,
+ "length_cases": 359,
+ "trial_share": 0.03934740882917467,
+ "specialty_court_share": 0.03275529865125241,
+ "prison_diff_pp": -3.6386999794575106,
+ "prison_diff_ci95_pp": 2.4955845213805232,
+ "n_black": 803.0,
+ "n_white": 86.0,
+ "n_hispanic": 77.0,
+ "black_white_gap_pp": 16.053556020773062,
+ "hispanic_white_gap_pp": 14.6774435938608,
+ "bench_decisions": 30.0,
+ "bench_acquittal_rate": 0.4666666666666667,
+ "expected_bench_acquittal_rate": 0.5781111207868305,
+ "slug": "carl-b-boyd",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 2.9910552744607273,
+ "by_year": [
+  {
+   "year": 2014,
+   "cases": 1,
+   "prison_rate": 1.0,
+   "expected": 0.375
+  },
+  {
+   "year": 2016,
+   "cases": 2,
+   "prison_rate": 0.5,
+   "expected": 0.2845094664371773
+  },
+  {
+   "year": 2017,
+   "cases": 222,
+   "prison_rate": 0.3783783783783784,
+   "expected": 0.44635005956423035
+  },
+  {
+   "year": 2018,
+   "cases": 217,
+   "prison_rate": 0.3317972350230415,
+   "expected": 0.41367992635191614
+  },
+  {
+   "year": 2019,
+   "cases": 181,
+   "prison_rate": 0.3867403314917127,
+   "expected": 0.41280555241808536
+  },
+  {
+   "year": 2020,
+   "cases": 36,
+   "prison_rate": 0.5,
+   "expected": 0.42497165532879816
+  },
+  {
+   "year": 2021,
+   "cases": 86,
+   "prison_rate": 0.43023255813953487,
+   "expected": 0.3987588699947127
+  },
+  {
+   "year": 2022,
+   "cases": 60,
+   "prison_rate": 0.5166666666666667,
+   "expected": 0.5025240196513542
+  },
+  {
+   "year": 2023,
+   "cases": 123,
+   "prison_rate": 0.4878048780487805,
+   "expected": 0.47272919192324775
+  },
+  {
+   "year": 2024,
+   "cases": 114,
+   "prison_rate": 0.35964912280701755,
+   "expected": 0.3695534397451568
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 183,
+   "prison_rate": 0.4644808743169399,
+   "expected": 0.44399645001595467,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 109,
+   "prison_rate": 0.25688073394495414,
+   "expected": 0.2546552018610946,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 65,
+   "prison_rate": 0.2923076923076923,
+   "expected": 0.39381522527534496,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 58,
+   "prison_rate": 0.3103448275862069,
+   "expected": 0.5099482348079009,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 46,
+   "prison_rate": 0.2826086956521739,
+   "expected": 0.43593685678154,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 46,
+   "prison_rate": 0.8478260869565217,
+   "expected": 0.9661712888115077,
+   "median_prison_months": 120.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 45,
+   "prison_rate": 0.5555555555555556,
+   "expected": 0.5593308434484904,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 42,
+   "prison_rate": 0.14285714285714285,
+   "expected": 0.16198034769463338,
+   "median_prison_months": 33.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 41,
+   "prison_rate": 0.0975609756097561,
+   "expected": 0.2387918325224827,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 38,
+   "prison_rate": 0.34210526315789475,
+   "expected": 0.32329168195042557,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 34,
+   "prison_rate": 0.6764705882352942,
+   "expected": 0.7045698924731184,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 33,
+   "prison_rate": 0.45454545454545453,
+   "expected": 0.4433857733450126,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 30,
+   "prison_rate": 0.26666666666666666,
+   "expected": 0.27845286897011035,
+   "median_prison_months": 21.0
+  },
+  {
+   "offense": "Forgery",
+   "cases": 27,
+   "prison_rate": 0.07407407407407407,
+   "expected": 0.2023655356988691,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 25,
+   "prison_rate": 0.52,
+   "expected": 0.4606594794094794,
+   "median_prison_months": 12.0
+  }
+ ]
+}

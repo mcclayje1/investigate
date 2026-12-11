@@ -1,0 +1,205 @@
+{
+ "judge": "Pamela A Leeming",
+ "cases": 821,
+ "first_year": 2012,
+ "last_year": 2023,
+ "main_courthouse": "Maywood Courthouse",
+ "prison_rate": 0.5408038976857491,
+ "prison_rate_cmp": 0.5451080050825922,
+ "expected_prison_rate": 0.4245453240269224,
+ "prison_se": 0.014883832980237835,
+ "cmp_cases": 787,
+ "median_prison_months": 24.0,
+ "length_ratio": 0.9971289082912388,
+ "length_cases": 412,
+ "trial_share": 0.018270401948842874,
+ "specialty_court_share": 0.02679658952496955,
+ "prison_diff_pp": 12.056268105566975,
+ "prison_diff_ci95_pp": 2.917231264126616,
+ "n_black": 417.0,
+ "n_white": 145.0,
+ "n_hispanic": 207.0,
+ "black_white_gap_pp": 10.473281203689332,
+ "hispanic_white_gap_pp": 2.120487563554041,
+ "bench_decisions": 32.0,
+ "bench_acquittal_rate": 0.6875,
+ "expected_bench_acquittal_rate": 0.6366982703246414,
+ "slug": "pamela-a-leeming",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -2.5892195426230025,
+ "by_year": [
+  {
+   "year": 2012,
+   "cases": 4,
+   "prison_rate": 0.5,
+   "expected": 0.2657021946263023
+  },
+  {
+   "year": 2013,
+   "cases": 14,
+   "prison_rate": 0.2857142857142857,
+   "expected": 0.49030698277398693
+  },
+  {
+   "year": 2014,
+   "cases": 41,
+   "prison_rate": 0.8536585365853658,
+   "expected": 0.543878073326035
+  },
+  {
+   "year": 2015,
+   "cases": 83,
+   "prison_rate": 0.927710843373494,
+   "expected": 0.452285191131608
+  },
+  {
+   "year": 2016,
+   "cases": 63,
+   "prison_rate": 0.7936507936507936,
+   "expected": 0.5269951039354667
+  },
+  {
+   "year": 2017,
+   "cases": 78,
+   "prison_rate": 0.5512820512820513,
+   "expected": 0.5226793558292321
+  },
+  {
+   "year": 2018,
+   "cases": 247,
+   "prison_rate": 0.4493927125506073,
+   "expected": 0.4120600336533265
+  },
+  {
+   "year": 2019,
+   "cases": 213,
+   "prison_rate": 0.4507042253521127,
+   "expected": 0.4001042136149394
+  },
+  {
+   "year": 2020,
+   "cases": 75,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.22383286647992529
+  },
+  {
+   "year": 2021,
+   "cases": 2,
+   "prison_rate": 0.5,
+   "expected": 0.3625
+  },
+  {
+   "year": 2023,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.6666666666666666
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Retail Theft",
+   "cases": 171,
+   "prison_rate": 0.8538011695906432,
+   "expected": 0.5583498804772463,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 103,
+   "prison_rate": 0.34951456310679613,
+   "expected": 0.2344403858212735,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 67,
+   "prison_rate": 0.6567164179104478,
+   "expected": 0.343964391703101,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 66,
+   "prison_rate": 0.5151515151515151,
+   "expected": 0.5251310720652754,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 55,
+   "prison_rate": 0.6909090909090909,
+   "expected": 0.49947157229708794,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 54,
+   "prison_rate": 0.37037037037037035,
+   "expected": 0.279772278815035,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 41,
+   "prison_rate": 0.4146341463414634,
+   "expected": 0.31161380144464323,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 36,
+   "prison_rate": 0.5833333333333334,
+   "expected": 0.6209323896704998,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 21,
+   "prison_rate": 0.5238095238095238,
+   "expected": 0.42269362729720794,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 18,
+   "prison_rate": 0.2222222222222222,
+   "expected": 0.4861946532999164,
+   "median_prison_months": 54.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 17,
+   "prison_rate": 0.17647058823529413,
+   "expected": 0.21378968253968256,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 17,
+   "prison_rate": 0.29411764705882354,
+   "expected": 0.30531655844155847,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 16,
+   "prison_rate": 0.625,
+   "expected": 0.65625,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 15,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.9583333333333334,
+   "median_prison_months": 168.0
+  },
+  {
+   "offense": "Forgery",
+   "cases": 15,
+   "prison_rate": 0.2,
+   "expected": 0.24603174603174605,
+   "median_prison_months": 24.0
+  }
+ ]
+}

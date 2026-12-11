@@ -1,0 +1,151 @@
+{
+ "judge": "John Wellington Wilson",
+ "cases": 235,
+ "first_year": 2023,
+ "last_year": 2024,
+ "main_courthouse": "Maywood Courthouse",
+ "prison_rate": 0.15319148936170213,
+ "prison_rate_cmp": 0.14150943396226415,
+ "expected_prison_rate": 0.17393460295407073,
+ "prison_se": 0.021351442324279487,
+ "cmp_cases": 212,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9748858378002474,
+ "length_cases": 22,
+ "trial_share": 0.00851063829787234,
+ "specialty_court_share": 0.01276595744680851,
+ "prison_diff_pp": -3.2425168991806586,
+ "prison_diff_ci95_pp": 4.1848826955587795,
+ "n_black": 100.0,
+ "n_white": 35.0,
+ "n_hispanic": 66.0,
+ "black_white_gap_pp": null,
+ "hispanic_white_gap_pp": null,
+ "bench_decisions": 4.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "john-wellington-wilson",
+ "published": true,
+ "black_white_gap_vs_typical_pp": null,
+ "by_year": [
+  {
+   "year": 2023,
+   "cases": 50,
+   "prison_rate": 0.14,
+   "expected": 0.2701813391046209
+  },
+  {
+   "year": 2024,
+   "cases": 185,
+   "prison_rate": 0.15675675675675677,
+   "expected": 0.14422882019155503
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 49,
+   "prison_rate": 0.08163265306122448,
+   "expected": 0.15071973064808497,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 16,
+   "prison_rate": 0.125,
+   "expected": 0.16743421052631585,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 15,
+   "prison_rate": 0.26666666666666666,
+   "expected": 0.20728818283166106,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 15,
+   "prison_rate": 0.2,
+   "expected": 0.3815384615384616,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 15,
+   "prison_rate": 0.13333333333333333,
+   "expected": 0.0,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 10,
+   "prison_rate": 0.5,
+   "expected": 0.4602272727272727,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 9,
+   "prison_rate": 0.2222222222222222,
+   "expected": 0.08514492753623189,
+   "median_prison_months": 51.0
+  },
+  {
+   "offense": "Criminal Damage to Property",
+   "cases": 9,
+   "prison_rate": 0.0,
+   "expected": 0.20105820105820105,
+   "median_prison_months": NaN
+  },
+  {
+   "offense": "Theft",
+   "cases": 9,
+   "prison_rate": 0.0,
+   "expected": 0.0,
+   "median_prison_months": NaN
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 8,
+   "prison_rate": 0.125,
+   "expected": 0.2,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 8,
+   "prison_rate": 0.0,
+   "expected": 0.0,
+   "median_prison_months": NaN
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 7,
+   "prison_rate": 0.14285714285714285,
+   "expected": 0.14035087719298242,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 7,
+   "prison_rate": 0.2857142857142857,
+   "expected": 0.2509157509157509,
+   "median_prison_months": 42.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 6,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.043859649122807015,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Reckless Discharge of Firearm",
+   "cases": 6,
+   "prison_rate": 0.0,
+   "expected": 0.49999999999999994,
+   "median_prison_months": NaN
+  }
+ ]
+}

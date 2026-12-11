@@ -1,0 +1,193 @@
+{
+ "judge": "Maria Kuriakos Ciesil",
+ "cases": 937,
+ "first_year": 2016,
+ "last_year": 2024,
+ "main_courthouse": "26TH Street",
+ "prison_rate": 0.5090715048025614,
+ "prison_rate_cmp": 0.5085470085470085,
+ "expected_prison_rate": 0.504302170193375,
+ "prison_se": 0.014994573667371336,
+ "cmp_cases": 936,
+ "median_prison_months": 24.0,
+ "length_ratio": 0.9527810537838359,
+ "length_cases": 469,
+ "trial_share": 0.010672358591248666,
+ "specialty_court_share": 0.006423982869379015,
+ "prison_diff_pp": 0.424483835363354,
+ "prison_diff_ci95_pp": 2.938936438804782,
+ "n_black": 788.0,
+ "n_white": 31.0,
+ "n_hispanic": 113.0,
+ "black_white_gap_pp": null,
+ "hispanic_white_gap_pp": null,
+ "bench_decisions": 24.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "maria-kuriakos-ciesil",
+ "published": true,
+ "black_white_gap_vs_typical_pp": null,
+ "by_year": [
+  {
+   "year": 2016,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.5729991204925242
+  },
+  {
+   "year": 2017,
+   "cases": 21,
+   "prison_rate": 0.7142857142857143,
+   "expected": 0.6302715881434944
+  },
+  {
+   "year": 2018,
+   "cases": 98,
+   "prison_rate": 0.42857142857142855,
+   "expected": 0.5252853879839883
+  },
+  {
+   "year": 2019,
+   "cases": 166,
+   "prison_rate": 0.536144578313253,
+   "expected": 0.5260482531332816
+  },
+  {
+   "year": 2020,
+   "cases": 71,
+   "prison_rate": 0.4225352112676056,
+   "expected": 0.384798730789728
+  },
+  {
+   "year": 2021,
+   "cases": 183,
+   "prison_rate": 0.6120218579234973,
+   "expected": 0.48107178116378857
+  },
+  {
+   "year": 2022,
+   "cases": 218,
+   "prison_rate": 0.5,
+   "expected": 0.4918206244962898
+  },
+  {
+   "year": 2023,
+   "cases": 97,
+   "prison_rate": 0.4639175257731959,
+   "expected": 0.5274293828021526
+  },
+  {
+   "year": 2024,
+   "cases": 82,
+   "prison_rate": 0.4268292682926829,
+   "expected": 0.5635266836426293
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 598,
+   "prison_rate": 0.44481605351170567,
+   "expected": 0.4247297175142802,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 135,
+   "prison_rate": 0.7111111111111111,
+   "expected": 0.7060856027263867,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 25,
+   "prison_rate": 0.56,
+   "expected": 0.5382375793810786,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 20,
+   "prison_rate": 0.15,
+   "expected": 0.3865011617396425,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Escape - Failure to Return",
+   "cases": 19,
+   "prison_rate": 0.7894736842105263,
+   "expected": 0.7600600543249928,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 19,
+   "prison_rate": 0.5789473684210527,
+   "expected": 0.523134692220422,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 16,
+   "prison_rate": 0.1875,
+   "expected": 0.6422911929738357,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 8,
+   "prison_rate": 1.0,
+   "expected": 0.9235143215918533,
+   "median_prison_months": 96.0
+  },
+  {
+   "offense": "Attempt Homicide",
+   "cases": 8,
+   "prison_rate": 1.0,
+   "expected": 0.9837199837199837,
+   "median_prison_months": 120.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 8,
+   "prison_rate": 0.5,
+   "expected": 0.5638644023852736,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 8,
+   "prison_rate": 0.5,
+   "expected": 0.6117929292929293,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 7,
+   "prison_rate": 0.8571428571428571,
+   "expected": 0.735696834475109,
+   "median_prison_months": 42.0
+  },
+  {
+   "offense": "Domestic Battery",
+   "cases": 6,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.5055842849960497,
+   "median_prison_months": 54.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 5,
+   "prison_rate": 0.0,
+   "expected": 0.32121212121212117,
+   "median_prison_months": NaN
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 5,
+   "prison_rate": 0.0,
+   "expected": 0.46785714285714286,
+   "median_prison_months": NaN
+  }
+ ]
+}

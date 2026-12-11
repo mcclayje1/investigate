@@ -1,0 +1,223 @@
+{
+ "judge": "Geary W Kull",
+ "cases": 2777,
+ "first_year": 2011,
+ "last_year": 2024,
+ "main_courthouse": "Maywood Courthouse",
+ "prison_rate": 0.39323010442924017,
+ "prison_rate_cmp": 0.3894696089818041,
+ "expected_prison_rate": 0.40978250139492434,
+ "prison_se": 0.008159209800908314,
+ "cmp_cases": 2583,
+ "median_prison_months": 24.0,
+ "length_ratio": 0.8908997882583798,
+ "length_cases": 947,
+ "trial_share": 0.014404033129276198,
+ "specialty_court_share": 0.011163125675189053,
+ "prison_diff_pp": -2.031289241312023,
+ "prison_diff_ci95_pp": 1.5992051209780294,
+ "n_black": 1132.0,
+ "n_white": 546.0,
+ "n_hispanic": 844.0,
+ "black_white_gap_pp": 8.315320495757367,
+ "hispanic_white_gap_pp": -4.994161724564382,
+ "bench_decisions": 215.0,
+ "bench_acquittal_rate": 0.8186046511627907,
+ "expected_bench_acquittal_rate": 0.6083515618042312,
+ "slug": "geary-w-kull",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -4.747180250554967,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 5,
+   "prison_rate": 0.2,
+   "expected": 0.37083248902397836
+  },
+  {
+   "year": 2012,
+   "cases": 80,
+   "prison_rate": 0.4375,
+   "expected": 0.40760023954888125
+  },
+  {
+   "year": 2013,
+   "cases": 197,
+   "prison_rate": 0.4873096446700508,
+   "expected": 0.4733746801812273
+  },
+  {
+   "year": 2014,
+   "cases": 258,
+   "prison_rate": 0.5658914728682171,
+   "expected": 0.4919826883678066
+  },
+  {
+   "year": 2015,
+   "cases": 348,
+   "prison_rate": 0.33045977011494254,
+   "expected": 0.42527500397596585
+  },
+  {
+   "year": 2016,
+   "cases": 307,
+   "prison_rate": 0.3713355048859935,
+   "expected": 0.4240999041637147
+  },
+  {
+   "year": 2017,
+   "cases": 316,
+   "prison_rate": 0.49683544303797467,
+   "expected": 0.5412198538115434
+  },
+  {
+   "year": 2018,
+   "cases": 245,
+   "prison_rate": 0.4326530612244898,
+   "expected": 0.3963878336516662
+  },
+  {
+   "year": 2019,
+   "cases": 212,
+   "prison_rate": 0.4811320754716981,
+   "expected": 0.44114762262420326
+  },
+  {
+   "year": 2020,
+   "cases": 94,
+   "prison_rate": 0.39361702127659576,
+   "expected": 0.4510170940170941
+  },
+  {
+   "year": 2021,
+   "cases": 181,
+   "prison_rate": 0.35911602209944754,
+   "expected": 0.3696885291002938
+  },
+  {
+   "year": 2022,
+   "cases": 189,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.2244398926458013
+  },
+  {
+   "year": 2023,
+   "cases": 204,
+   "prison_rate": 0.1715686274509804,
+   "expected": 0.28324641805753714
+  },
+  {
+   "year": 2024,
+   "cases": 141,
+   "prison_rate": 0.14184397163120568,
+   "expected": 0.2159985850430459
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Retail Theft",
+   "cases": 352,
+   "prison_rate": 0.6278409090909091,
+   "expected": 0.5373001351788239,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 314,
+   "prison_rate": 0.19745222929936307,
+   "expected": 0.23022074438678097,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 241,
+   "prison_rate": 0.4315352697095436,
+   "expected": 0.44213779446577023,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 233,
+   "prison_rate": 0.3133047210300429,
+   "expected": 0.2941195246395166,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 221,
+   "prison_rate": 0.38461538461538464,
+   "expected": 0.43511453222158175,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 217,
+   "prison_rate": 0.45622119815668205,
+   "expected": 0.4775204330843856,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 125,
+   "prison_rate": 0.312,
+   "expected": 0.3478252801190862,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 121,
+   "prison_rate": 0.5371900826446281,
+   "expected": 0.61210450757542,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 99,
+   "prison_rate": 0.23232323232323232,
+   "expected": 0.27125574255676294,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 87,
+   "prison_rate": 0.1839080459770115,
+   "expected": 0.29818965238068545,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 84,
+   "prison_rate": 0.2857142857142857,
+   "expected": 0.3183565999649395,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 81,
+   "prison_rate": 0.4074074074074074,
+   "expected": 0.41594291702188135,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 61,
+   "prison_rate": 0.5573770491803278,
+   "expected": 0.5711538461538461,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 59,
+   "prison_rate": 0.2542372881355932,
+   "expected": 0.33471883055216384,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 56,
+   "prison_rate": 0.6428571428571429,
+   "expected": 0.7774038461538462,
+   "median_prison_months": 120.0
+  }
+ ]
+}

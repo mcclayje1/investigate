@@ -1,0 +1,163 @@
+{
+ "judge": "Larry G Axelrood",
+ "cases": 949,
+ "first_year": 2011,
+ "last_year": 2014,
+ "main_courthouse": "Skokie Courthouse",
+ "prison_rate": 0.5089567966280295,
+ "prison_rate_cmp": 0.5069667738478028,
+ "expected_prison_rate": 0.5574528813709202,
+ "prison_se": 0.0138821723751015,
+ "cmp_cases": 933,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9392843471220146,
+ "length_cases": 470,
+ "trial_share": 0.01791359325605901,
+ "specialty_court_share": 0.0547945205479452,
+ "prison_diff_pp": -5.048610752311744,
+ "prison_diff_ci95_pp": 2.720905785519894,
+ "n_black": 440.0,
+ "n_white": 169.0,
+ "n_hispanic": 316.0,
+ "black_white_gap_pp": 20.273892027101994,
+ "hispanic_white_gap_pp": 11.357225983027599,
+ "bench_decisions": 14.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "larry-g-axelrood",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 7.211391280789659,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 159,
+   "prison_rate": 0.4716981132075472,
+   "expected": 0.5686365600375741
+  },
+  {
+   "year": 2012,
+   "cases": 152,
+   "prison_rate": 0.45394736842105265,
+   "expected": 0.568340141892846
+  },
+  {
+   "year": 2013,
+   "cases": 443,
+   "prison_rate": 0.5417607223476298,
+   "expected": 0.5653441659571087
+  },
+  {
+   "year": 2014,
+   "cases": 195,
+   "prison_rate": 0.5076923076923077,
+   "expected": 0.5222591670688097
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Retail Theft",
+   "cases": 166,
+   "prison_rate": 0.5843373493975904,
+   "expected": 0.6848318586042128,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 143,
+   "prison_rate": 0.13286713286713286,
+   "expected": 0.1979942675586372,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 131,
+   "prison_rate": 0.5038167938931297,
+   "expected": 0.4786727840787266,
+   "median_prison_months": 15.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 83,
+   "prison_rate": 0.6385542168674698,
+   "expected": 0.609691909188699,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 48,
+   "prison_rate": 1.0,
+   "expected": 0.9930555555555555,
+   "median_prison_months": 150.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 47,
+   "prison_rate": 0.6808510638297872,
+   "expected": 0.5434150660278365,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 36,
+   "prison_rate": 0.5833333333333334,
+   "expected": 0.7354563237980254,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 35,
+   "prison_rate": 0.5142857142857142,
+   "expected": 0.5055106731074224,
+   "median_prison_months": 30.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 35,
+   "prison_rate": 0.6285714285714286,
+   "expected": 0.7386458745447059,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 34,
+   "prison_rate": 0.9117647058823529,
+   "expected": 0.8399802019428151,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 32,
+   "prison_rate": 0.5,
+   "expected": 0.5878713421075902,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 28,
+   "prison_rate": 0.2857142857142857,
+   "expected": 0.47971567856542013,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 17,
+   "prison_rate": 0.5294117647058824,
+   "expected": 0.603221288515406,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Forgery",
+   "cases": 16,
+   "prison_rate": 0.0,
+   "expected": 0.46444165737644005,
+   "median_prison_months": NaN
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 16,
+   "prison_rate": 0.0625,
+   "expected": 0.38038277511961727,
+   "median_prison_months": 72.0
+  }
+ ]
+}

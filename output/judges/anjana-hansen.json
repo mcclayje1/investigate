@@ -1,0 +1,175 @@
+{
+ "judge": "Anjana Hansen",
+ "cases": 602,
+ "first_year": 2018,
+ "last_year": 2024,
+ "main_courthouse": "Skokie Courthouse",
+ "prison_rate": 0.5332225913621262,
+ "prison_rate_cmp": 0.5377855887521968,
+ "expected_prison_rate": 0.5228414107107098,
+ "prison_se": 0.017704434585020672,
+ "cmp_cases": 569,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9563788472292665,
+ "length_cases": 292,
+ "trial_share": 0.008305647840531562,
+ "specialty_court_share": 0.013289036544850499,
+ "prison_diff_pp": 1.4944178041487066,
+ "prison_diff_ci95_pp": 3.4700691786640516,
+ "n_black": 289.0,
+ "n_white": 141.0,
+ "n_hispanic": 105.0,
+ "black_white_gap_pp": 10.904128227549794,
+ "hispanic_white_gap_pp": -13.945820648540591,
+ "bench_decisions": null,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "anjana-hansen",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -2.1583725187625404,
+ "by_year": [
+  {
+   "year": 2018,
+   "cases": 8,
+   "prison_rate": 0.0,
+   "expected": 0.33815711845303087
+  },
+  {
+   "year": 2020,
+   "cases": 11,
+   "prison_rate": 0.8181818181818182,
+   "expected": 0.5990907667164403
+  },
+  {
+   "year": 2021,
+   "cases": 137,
+   "prison_rate": 0.45985401459854014,
+   "expected": 0.5603422726930263
+  },
+  {
+   "year": 2022,
+   "cases": 189,
+   "prison_rate": 0.6349206349206349,
+   "expected": 0.48405020739251836
+  },
+  {
+   "year": 2023,
+   "cases": 154,
+   "prison_rate": 0.43506493506493504,
+   "expected": 0.5367461232006259
+  },
+  {
+   "year": 2024,
+   "cases": 103,
+   "prison_rate": 0.6019417475728155,
+   "expected": 0.5323909805140326
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Burglary",
+   "cases": 79,
+   "prison_rate": 0.45569620253164556,
+   "expected": 0.6239042223916874,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 61,
+   "prison_rate": 0.8688524590163934,
+   "expected": 0.5231604387192285,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 55,
+   "prison_rate": 0.2909090909090909,
+   "expected": 0.3294654383755576,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 44,
+   "prison_rate": 0.5909090909090909,
+   "expected": 0.5864995036798467,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 44,
+   "prison_rate": 0.5909090909090909,
+   "expected": 0.33740046185698364,
+   "median_prison_months": 42.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 37,
+   "prison_rate": 0.32432432432432434,
+   "expected": 0.4435006415378088,
+   "median_prison_months": 27.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 30,
+   "prison_rate": 0.5,
+   "expected": 0.831244415386292,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 26,
+   "prison_rate": 0.38461538461538464,
+   "expected": 0.39794400137209496,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 25,
+   "prison_rate": 0.6,
+   "expected": 0.6051892130857648,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 23,
+   "prison_rate": 0.391304347826087,
+   "expected": 0.3656126482213439,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 19,
+   "prison_rate": 0.5789473684210527,
+   "expected": 0.7857142857142857,
+   "median_prison_months": 96.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 19,
+   "prison_rate": 0.7894736842105263,
+   "expected": 0.6130952380952381,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 16,
+   "prison_rate": 0.1875,
+   "expected": 0.3015114379084967,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 14,
+   "prison_rate": 0.7142857142857143,
+   "expected": 0.953968253968254,
+   "median_prison_months": 96.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 14,
+   "prison_rate": 0.14285714285714285,
+   "expected": 0.5182269031633824,
+   "median_prison_months": 36.0
+  }
+ ]
+}

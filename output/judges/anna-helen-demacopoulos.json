@@ -1,0 +1,163 @@
+{
+ "judge": "Anna Helen Demacopoulos",
+ "cases": 874,
+ "first_year": 2012,
+ "last_year": 2015,
+ "main_courthouse": "Markham Courthouse",
+ "prison_rate": 0.505720823798627,
+ "prison_rate_cmp": 0.5064327485380117,
+ "expected_prison_rate": 0.4893882778673888,
+ "prison_se": 0.014680995051615495,
+ "cmp_cases": 855,
+ "median_prison_months": 48.0,
+ "length_ratio": 1.0538953545612646,
+ "length_cases": 420,
+ "trial_share": 0.06636155606407322,
+ "specialty_court_share": 0.005807200929152149,
+ "prison_diff_pp": 1.7044470670622869,
+ "prison_diff_ci95_pp": 2.877475030116637,
+ "n_black": 652.0,
+ "n_white": 113.0,
+ "n_hispanic": 72.0,
+ "black_white_gap_pp": 15.138437381985472,
+ "hispanic_white_gap_pp": -0.6683322896352373,
+ "bench_decisions": 203.0,
+ "bench_acquittal_rate": 0.39408866995073893,
+ "expected_bench_acquittal_rate": 0.5218943033590538,
+ "slug": "anna-helen-demacopoulos",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 2.0759366356731377,
+ "by_year": [
+  {
+   "year": 2012,
+   "cases": 3,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.2281959378733572
+  },
+  {
+   "year": 2013,
+   "cases": 334,
+   "prison_rate": 0.46706586826347307,
+   "expected": 0.5171034448347417
+  },
+  {
+   "year": 2014,
+   "cases": 315,
+   "prison_rate": 0.5174603174603175,
+   "expected": 0.47951178578146525
+  },
+  {
+   "year": 2015,
+   "cases": 222,
+   "prison_rate": 0.5495495495495496,
+   "expected": 0.4644563613388096
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Narcotics",
+   "cases": 198,
+   "prison_rate": 0.40404040404040403,
+   "expected": 0.296631025213848,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 69,
+   "prison_rate": 0.42028985507246375,
+   "expected": 0.5626758055159032,
+   "median_prison_months": 66.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 65,
+   "prison_rate": 0.676923076923077,
+   "expected": 0.6906651556295453,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 65,
+   "prison_rate": 0.6461538461538462,
+   "expected": 0.6924150940858408,
+   "median_prison_months": 54.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 61,
+   "prison_rate": 0.6229508196721312,
+   "expected": 0.46570144054119694,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 52,
+   "prison_rate": 0.5192307692307693,
+   "expected": 0.5049970862470864,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 42,
+   "prison_rate": 0.30952380952380953,
+   "expected": 0.4742270970769045,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 36,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.3744141712629107,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Armed Robbery",
+   "cases": 36,
+   "prison_rate": 0.9444444444444444,
+   "expected": 0.9722408026755853,
+   "median_prison_months": 132.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 28,
+   "prison_rate": 0.5,
+   "expected": 0.4888655462184874,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 22,
+   "prison_rate": 0.18181818181818182,
+   "expected": 0.3288359788359788,
+   "median_prison_months": 57.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 19,
+   "prison_rate": 0.5789473684210527,
+   "expected": 0.4349586340433023,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 16,
+   "prison_rate": 0.625,
+   "expected": 0.5569852941176471,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Failure to Register as a Sex Offender",
+   "cases": 16,
+   "prison_rate": 0.5625,
+   "expected": 0.45873397435897434,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 15,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.5439276485788114,
+   "median_prison_months": 48.0
+  }
+ ]
+}

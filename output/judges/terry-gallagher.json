@@ -1,0 +1,163 @@
+{
+ "judge": "Terry Gallagher",
+ "cases": 585,
+ "first_year": 2021,
+ "last_year": 2024,
+ "main_courthouse": "Bridgeview Courthouse",
+ "prison_rate": 0.4700854700854701,
+ "prison_rate_cmp": 0.47368421052631576,
+ "expected_prison_rate": 0.500442891394934,
+ "prison_se": 0.017771655722377915,
+ "cmp_cases": 551,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9684213601851007,
+ "length_cases": 246,
+ "trial_share": 0.011965811965811967,
+ "specialty_court_share": 0.015384615384615385,
+ "prison_diff_pp": -2.6758680868618265,
+ "prison_diff_ci95_pp": 3.4832445215860717,
+ "n_black": 279.0,
+ "n_white": 170.0,
+ "n_hispanic": 92.0,
+ "black_white_gap_pp": 2.369111323599375,
+ "hispanic_white_gap_pp": -12.353323238557977,
+ "bench_decisions": 5.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "terry-gallagher",
+ "published": true,
+ "black_white_gap_vs_typical_pp": -10.69338942271296,
+ "by_year": [
+  {
+   "year": 2021,
+   "cases": 110,
+   "prison_rate": 0.4636363636363636,
+   "expected": 0.5859810725442877
+  },
+  {
+   "year": 2022,
+   "cases": 170,
+   "prison_rate": 0.45294117647058824,
+   "expected": 0.5203463462641486
+  },
+  {
+   "year": 2023,
+   "cases": 178,
+   "prison_rate": 0.42696629213483145,
+   "expected": 0.441442942055513
+  },
+  {
+   "year": 2024,
+   "cases": 127,
+   "prison_rate": 0.5590551181102362,
+   "expected": 0.4798908083688382
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 70,
+   "prison_rate": 0.4714285714285714,
+   "expected": 0.6181468699151669,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 61,
+   "prison_rate": 0.6065573770491803,
+   "expected": 0.5862824204503367,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 56,
+   "prison_rate": 0.6071428571428571,
+   "expected": 0.5171491864368208,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 38,
+   "prison_rate": 0.34210526315789475,
+   "expected": 0.43940400235329236,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 37,
+   "prison_rate": 0.43243243243243246,
+   "expected": 0.42602904363657035,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 34,
+   "prison_rate": 0.47058823529411764,
+   "expected": 0.4848641696467783,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 31,
+   "prison_rate": 0.41935483870967744,
+   "expected": 0.18403639371381306,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 31,
+   "prison_rate": 0.25806451612903225,
+   "expected": 0.159005376344086,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 22,
+   "prison_rate": 0.6818181818181818,
+   "expected": 0.6296220383032527,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 22,
+   "prison_rate": 0.36363636363636365,
+   "expected": 0.4576477425447677,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 21,
+   "prison_rate": 0.42857142857142855,
+   "expected": 0.3727272727272727,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 20,
+   "prison_rate": 0.6,
+   "expected": 0.7777777777777778,
+   "median_prison_months": 60.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 19,
+   "prison_rate": 0.631578947368421,
+   "expected": 0.6944444444444444,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 17,
+   "prison_rate": 0.29411764705882354,
+   "expected": 0.4161096256684491,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 15,
+   "prison_rate": 0.13333333333333333,
+   "expected": 0.316017316017316,
+   "median_prison_months": 36.0
+  }
+ ]
+}

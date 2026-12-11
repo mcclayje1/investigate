@@ -1,0 +1,199 @@
+{
+ "judge": "Joel L Greenblatt",
+ "cases": 230,
+ "first_year": 2011,
+ "last_year": 2020,
+ "main_courthouse": "Rolling Meadows Courthouse",
+ "prison_rate": 0.4391304347826087,
+ "prison_rate_cmp": 0.4246575342465753,
+ "expected_prison_rate": 0.4544164219658394,
+ "prison_se": 0.027360034479170302,
+ "cmp_cases": 146,
+ "median_prison_months": 36.0,
+ "length_ratio": 1.1103896314808854,
+ "length_cases": 47,
+ "trial_share": 0.04782608695652174,
+ "specialty_court_share": 0.043478260869565216,
+ "prison_diff_pp": -2.97588877192641,
+ "prison_diff_ci95_pp": 5.36256675791738,
+ "n_black": 24.0,
+ "n_white": 80.0,
+ "n_hispanic": 39.0,
+ "black_white_gap_pp": null,
+ "hispanic_white_gap_pp": null,
+ "bench_decisions": 19.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "joel-l-greenblatt",
+ "published": true,
+ "black_white_gap_vs_typical_pp": null,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 19,
+   "prison_rate": 0.631578947368421,
+   "expected": 0.5266124641124641
+  },
+  {
+   "year": 2012,
+   "cases": 21,
+   "prison_rate": 0.47619047619047616,
+   "expected": 0.34358288770053474
+  },
+  {
+   "year": 2013,
+   "cases": 17,
+   "prison_rate": 0.5294117647058824,
+   "expected": 0.25394975394975394
+  },
+  {
+   "year": 2014,
+   "cases": 49,
+   "prison_rate": 0.4489795918367347,
+   "expected": 0.30437794204199986
+  },
+  {
+   "year": 2015,
+   "cases": 16,
+   "prison_rate": 0.4375,
+   "expected": 0.6430570409982174
+  },
+  {
+   "year": 2016,
+   "cases": 42,
+   "prison_rate": 0.40476190476190477,
+   "expected": 0.42767158767158764
+  },
+  {
+   "year": 2017,
+   "cases": 39,
+   "prison_rate": 0.2564102564102564,
+   "expected": 0.6285714285714286
+  },
+  {
+   "year": 2018,
+   "cases": 25,
+   "prison_rate": 0.56,
+   "expected": 0.5484848484848486
+  },
+  {
+   "year": 2019,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": NaN
+  },
+  {
+   "year": 2020,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.41304347826086957
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Domestic Battery",
+   "cases": 91,
+   "prison_rate": 0.37362637362637363,
+   "expected": 0.5,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 32,
+   "prison_rate": 0.34375,
+   "expected": 0.3648752482085815,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Violation Order Of Protection",
+   "cases": 28,
+   "prison_rate": 0.42857142857142855,
+   "expected": 0.06666666666666667,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 15,
+   "prison_rate": 0.8666666666666667,
+   "expected": 0.8908158508158509,
+   "median_prison_months": 144.0
+  },
+  {
+   "offense": "Stalking",
+   "cases": 12,
+   "prison_rate": 0.4166666666666667,
+   "expected": 0.2,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 8,
+   "prison_rate": 0.625,
+   "expected": 0.21536796536796535,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 7,
+   "prison_rate": 0.2857142857142857,
+   "expected": 0.25435992578849714,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 6,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.20735781511212492,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Criminal Damage to Property",
+   "cases": 4,
+   "prison_rate": 0.25,
+   "expected": 0.37499999999999994,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Unlawful Restraint",
+   "cases": 4,
+   "prison_rate": 0.25,
+   "expected": NaN,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Attempt Homicide",
+   "cases": 3,
+   "prison_rate": 1.0,
+   "expected": 1.0,
+   "median_prison_months": 84.0
+  },
+  {
+   "offense": "Residential Burglary",
+   "cases": 3,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.5699685534591196,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 2,
+   "prison_rate": 0.5,
+   "expected": 0.7602960102960103,
+   "median_prison_months": 384.0
+  },
+  {
+   "offense": "Robbery",
+   "cases": 2,
+   "prison_rate": 0.5,
+   "expected": 0.5,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 2,
+   "prison_rate": 0.5,
+   "expected": 0.875,
+   "median_prison_months": 84.0
+  }
+ ]
+}

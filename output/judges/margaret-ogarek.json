@@ -1,0 +1,169 @@
+{
+ "judge": "Margaret Ogarek",
+ "cases": 584,
+ "first_year": 2019,
+ "last_year": 2024,
+ "main_courthouse": "Bridgeview Courthouse",
+ "prison_rate": 0.4589041095890411,
+ "prison_rate_cmp": 0.453382084095064,
+ "expected_prison_rate": 0.5322748469070457,
+ "prison_se": 0.017334952412250085,
+ "cmp_cases": 547,
+ "median_prison_months": 36.0,
+ "length_ratio": 0.9972646629303047,
+ "length_cases": 233,
+ "trial_share": 0.010273972602739725,
+ "specialty_court_share": 0.003424657534246575,
+ "prison_diff_pp": -7.8892762811981765,
+ "prison_diff_ci95_pp": 3.397650672801017,
+ "n_black": 287.0,
+ "n_white": 151.0,
+ "n_hispanic": 100.0,
+ "black_white_gap_pp": 20.930072180868205,
+ "hispanic_white_gap_pp": 11.021680272766705,
+ "bench_decisions": 13.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "margaret-ogarek",
+ "published": true,
+ "black_white_gap_vs_typical_pp": 7.86757143455587,
+ "by_year": [
+  {
+   "year": 2019,
+   "cases": 1,
+   "prison_rate": 1.0,
+   "expected": 0.6153846153846154
+  },
+  {
+   "year": 2021,
+   "cases": 86,
+   "prison_rate": 0.46511627906976744,
+   "expected": 0.6139470324124812
+  },
+  {
+   "year": 2022,
+   "cases": 156,
+   "prison_rate": 0.5064102564102564,
+   "expected": 0.5701109678578279
+  },
+  {
+   "year": 2023,
+   "cases": 164,
+   "prison_rate": 0.40853658536585363,
+   "expected": 0.5019847393350082
+  },
+  {
+   "year": 2024,
+   "cases": 177,
+   "prison_rate": 0.4576271186440678,
+   "expected": 0.4868531988949413
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 75,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.6378789130874135,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 47,
+   "prison_rate": 0.46808510638297873,
+   "expected": 0.6416153518700884,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 43,
+   "prison_rate": 0.3488372093023256,
+   "expected": 0.5115966732542819,
+   "median_prison_months": 48.0
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 39,
+   "prison_rate": 0.5128205128205128,
+   "expected": 0.6063338371030681,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 37,
+   "prison_rate": 0.5675675675675675,
+   "expected": 0.6540429102398541,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 34,
+   "prison_rate": 0.4411764705882353,
+   "expected": 0.5678453947368421,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 31,
+   "prison_rate": 0.16129032258064516,
+   "expected": 0.20698924731182797,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 30,
+   "prison_rate": 0.16666666666666666,
+   "expected": 0.39414234511008694,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 26,
+   "prison_rate": 0.3076923076923077,
+   "expected": 0.48461538461538467,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 20,
+   "prison_rate": 0.1,
+   "expected": 0.2398251748251748,
+   "median_prison_months": 27.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 20,
+   "prison_rate": 0.4,
+   "expected": 0.3671451355661881,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Criminal Damage to Property",
+   "cases": 18,
+   "prison_rate": 0.3888888888888889,
+   "expected": 0.1317708333333333,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 16,
+   "prison_rate": 0.5,
+   "expected": 0.3723308270676692,
+   "median_prison_months": 36.0
+  },
+  {
+   "offense": "Forgery",
+   "cases": 15,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.2649350649350649,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 13,
+   "prison_rate": 0.38461538461538464,
+   "expected": 0.3272727272727272,
+   "median_prison_months": 12.0
+  }
+ ]
+}

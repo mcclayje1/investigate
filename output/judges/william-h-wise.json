@@ -1,0 +1,163 @@
+{
+ "judge": "William H Wise",
+ "cases": 210,
+ "first_year": 2011,
+ "last_year": 2018,
+ "main_courthouse": "Maywood Courthouse",
+ "prison_rate": 0.319047619047619,
+ "prison_rate_cmp": 0.32211538461538464,
+ "expected_prison_rate": 0.34825371630242014,
+ "prison_se": 0.029841916767580526,
+ "cmp_cases": 208,
+ "median_prison_months": 18.0,
+ "length_ratio": 0.9193763011155359,
+ "length_cases": 65,
+ "trial_share": 0.0,
+ "specialty_court_share": 0.01904761904761905,
+ "prison_diff_pp": -2.61383316870355,
+ "prison_diff_ci95_pp": 5.849015686445783,
+ "n_black": 81.0,
+ "n_white": 48.0,
+ "n_hispanic": 58.0,
+ "black_white_gap_pp": null,
+ "hispanic_white_gap_pp": null,
+ "bench_decisions": 2.0,
+ "bench_acquittal_rate": null,
+ "expected_bench_acquittal_rate": null,
+ "slug": "william-h-wise",
+ "published": true,
+ "black_white_gap_vs_typical_pp": null,
+ "by_year": [
+  {
+   "year": 2011,
+   "cases": 7,
+   "prison_rate": 0.42857142857142855,
+   "expected": 0.3808119131852253
+  },
+  {
+   "year": 2012,
+   "cases": 201,
+   "prison_rate": 0.31343283582089554,
+   "expected": 0.3448840407906335
+  },
+  {
+   "year": 2016,
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.5175438596491229
+  },
+  {
+   "year": 2018,
+   "cases": 1,
+   "prison_rate": 1.0,
+   "expected": 0.6216216216216216
+  }
+ ],
+ "by_offense": [
+  {
+   "offense": "Retail Theft",
+   "cases": 75,
+   "prison_rate": 0.49333333333333335,
+   "expected": 0.5406002400960387,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Narcotics",
+   "cases": 37,
+   "prison_rate": 0.10810810810810811,
+   "expected": 0.1484208718251271,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 24,
+   "prison_rate": 0.20833333333333334,
+   "expected": 0.1907803683594166,
+   "median_prison_months": 15.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 22,
+   "prison_rate": 0.2727272727272727,
+   "expected": 0.31452184179456905,
+   "median_prison_months": 15.0
+  },
+  {
+   "offense": "Theft",
+   "cases": 13,
+   "prison_rate": 0.38461538461538464,
+   "expected": 0.2062588904694168,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Forgery",
+   "cases": 6,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.16,
+   "median_prison_months": 42.0
+  },
+  {
+   "offense": "Burglary",
+   "cases": 6,
+   "prison_rate": 0.16666666666666666,
+   "expected": 0.5237324703344122,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 5,
+   "prison_rate": 0.4,
+   "expected": 0.34654654654654654,
+   "median_prison_months": 18.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 4,
+   "prison_rate": 0.0,
+   "expected": 0.25,
+   "median_prison_months": NaN
+  },
+  {
+   "offense": "Robbery",
+   "cases": 3,
+   "prison_rate": 0.0,
+   "expected": 0.4615384615384615,
+   "median_prison_months": NaN
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 2,
+   "prison_rate": 0.0,
+   "expected": 0.5921052631578947,
+   "median_prison_months": NaN
+  },
+  {
+   "offense": "Fraudulent ID",
+   "cases": 2,
+   "prison_rate": 0.0,
+   "expected": NaN,
+   "median_prison_months": NaN
+  },
+  {
+   "offense": "Violation Order Of Protection",
+   "cases": 2,
+   "prison_rate": 0.5,
+   "expected": 0.0,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 2,
+   "prison_rate": 0.5,
+   "expected": 0.03333333333333333,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 1,
+   "prison_rate": 1.0,
+   "expected": 0.8823529411764706,
+   "median_prison_months": 36.0
+  }
+ ]
+}
