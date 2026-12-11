@@ -25,6 +25,12 @@ npm run build      # static HTML in site/dist/
 
 Re-run `pipeline/build.py` and rebuild the site to refresh the numbers.
 
+## Domain, sitemap and robots.txt
+
+The site's address is set by `SITE_URL` (see `site/astro.config.mjs`). It defaults to the placeholder
+`https://example.com`, used in the sitemap (`/sitemap-index.xml`), canonical links and `/robots.txt`.
+Build with the real domain before publishing: `SITE_URL=https://yourdomain.com npm run build`.
+
 ## Corrections
 
 - Requests arrive by email at `CORRECTIONS_EMAIL` in `site/src/lib/site.ts`. **It's a placeholder

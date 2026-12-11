@@ -146,3 +146,12 @@ export function allCorrections(): Correction[] {
 export function correctionsFor(slug: string): Correction[] {
   return allCorrections().filter((c) => c.slug === slug);
 }
+
+/** A judge's sentences as shown on the site: nulls as "", courthouse names shortened. */
+export function judgeCasesForDisplay(slug: string): { columns: string[]; rows: string[][] } {
+  const data = judgeCases(slug);
+  const ci = data.columns.indexOf("courthouse");
+  const rows = data.rows.map((r) => r.map((x) => x ?? ""));
+  for (const r of rows) r[ci] = courthouse(r[ci])?.short ?? r[ci];
+  return { columns: data.columns, rows };
+}

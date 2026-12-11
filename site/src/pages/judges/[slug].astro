@@ -5,10 +5,9 @@ import YearChart from "../../components/YearChart.astro";
 import Icon from "../../components/Icon.astro";
 import SentenceMix from "../../components/SentenceMix.astro";
 import ClassTerms from "../../components/ClassTerms.astro";
-import CaseExplorer from "../../components/CaseExplorer.astro";
 import BarRatings from "../../components/BarRatings.astro";
 import SourceNote from "../../components/SourceNote.astro";
-import { publishedJudges, judgeDetail, courthouse, prisonVerdict, DATA_END_YEAR, ratingsByElection, correctionsFor } from "../../lib/data";
+import { publishedJudges, judgeDetail, courthouse, prisonVerdict, DATA_END_YEAR, ratingsByElection, correctionsFor, judgeCasesForDisplay } from "../../lib/data";
 import { reportErrorHref } from "../../lib/site";
 import { statuteFor } from "../../lib/sources";
 import { pct, pp, num, months, ratioPct } from "../../lib/format";
@@ -23,6 +22,9 @@ const c = courthouse(j.main_courthouse);
 const v = prisonVerdict(j);
 const ratingGroups = ratingsByElection(j.slug);
 const corrections = correctionsFor(j.slug);
+const allCases = judgeCasesForDisplay(j.slug);
+const recentCases = { rows: allCases.rows.slice(0, 8) };
+const rc = (k: string) => allCases.columns.indexOf(k);
 const reportHref = reportErrorHref(`Correction request: Judge ${j.judge}`, `/judges/${j.slug}/`);
 const recent = j.last_year >= DATA_END_YEAR;
 const diffAbs = j.prison_diff_pp == null ? null : Math.abs(j.prison_diff_pp).toFixed(1);
@@ -137,9 +139,19 @@ const jsonLd = {
   <p class="muted small">Offenses with at least 20 sentences. Small groups can swing widely by chance.</p>
   <SourceNote use={["sentencing"]} computed />
 
-  <h2 id="sentences">Every sentence</h2>
-  <p class="muted small">Each felony sentence Judge {j.judge} imposed from {j.first_year} to {j.last_year}, using the most serious charge in each case. Defendants' names and personal details are not shown.</p>
-  <CaseExplorer slug={j.slug} judge={j.judge} total={j.cases} />
+  <h2 id="sentences">Most recent sentences</h2>
+  <p class="muted small">The latest felony sentences Judge {j.judge} imposed, using the most serious charge in each case. Defendants' names and personal details are not shown.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Date</th><th>Charge</th><th>Class</th><th>Outcome</th><th>Sentence</th><th class="n">Term</th></tr></thead>
+      <tbody>
+        {recentCases.rows.map((r) => (
+          <tr><td class="nowrap">{r[rc("date")]}</td><td>{r[rc("charge")]}</td><td>{r[rc("class")]}</td><td class="nowrap">{r[rc("how")]}</td><td>{r[rc("sentence")]}</td><td class="n nowrap">{r[rc("term")]}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="more"><a href={`/judges/${j.slug}/sentences/`}>See all {num(j.cases)} sentences by Judge {j.judge}</a>, with the most common charges, yearly totals, search, filters and a CSV download →</p>
   <SourceNote use={["sentencing"]} />
 
   <h2>Other details</h2>
@@ -163,6 +175,7 @@ const jsonLd = {
 </Base>
 <style>
   .crumbs { margin-bottom: 8px; }
+  .more { font-weight: 600; margin: 10px 0 0; }
   .report { white-space: nowrap; }
   .corrections { background: #fff6e0; border: 1px solid #f2c96b; border-radius: 8px; padding: 10px 14px; margin: 16px 0 0; font-size: 0.9rem; }
   .corrections p { margin: 0; }

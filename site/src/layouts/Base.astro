@@ -13,6 +13,8 @@ const SITE = "Cook County Judge Tracker";
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title === SITE ? SITE : `${title} | ${SITE}`}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />

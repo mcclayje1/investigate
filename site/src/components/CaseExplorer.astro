@@ -1,7 +1,8 @@
 ---
 // Filterable, paginated list of a judge's individual felony sentences. Rows load from /data/cases/<slug>.json.
-interface Props { slug: string; judge: string; total: number }
-const { slug, judge, total } = Astro.props;
+interface Props { slug: string; judge: string; total: number; initial?: string[][]; columns?: string[] }
+const { slug, judge, total, initial = [], columns = [] } = Astro.props;
+const c = (r: string[], k: string) => r[columns.indexOf(k)] ?? "";
 ---
 <div class="explorer" data-src={`/data/cases/${slug}.json`} data-judge={judge}>
   <div class="filters">
@@ -17,7 +18,16 @@ const { slug, judge, total } = Astro.props;
       <thead><tr>
         <th>Date</th><th>Charge</th><th>Class</th><th>Outcome</th><th>Sentence</th><th class="n">Term</th><th>Courthouse</th>
       </tr></thead>
-      <tbody></tbody>
+      <tbody>
+        {initial.map((r) => (
+          <tr>
+            <td class="nowrap">{c(r, "date")}</td>
+            <td class="charge">{c(r, "charge")}{c(r, "offense").toLowerCase() !== c(r, "charge").toLowerCase() && <span class="cat">{c(r, "offense")}</span>}</td>
+            <td>{c(r, "class")}</td><td class="nowrap">{c(r, "how")}</td><td>{c(r, "sentence")}</td>
+            <td class="n nowrap">{c(r, "term")}</td><td class="muted nowrap small">{c(r, "courthouse")}</td>
+          </tr>
+        ))}
+      </tbody>
     </table>
   </div>
   <div class="pager small">

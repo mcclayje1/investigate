@@ -1,0 +1,91 @@
+---
+// Every felony sentence one judge imposed, as crawlable HTML plus the interactive explorer.
+import Base from "../../../layouts/Base.astro";
+import CaseExplorer from "../../../components/CaseExplorer.astro";
+import SourceNote from "../../../components/SourceNote.astro";
+import { publishedJudges, judgeDetail, judgeCasesForDisplay } from "../../../lib/data";
+import { reportErrorHref } from "../../../lib/site";
+import { num, pct } from "../../../lib/format";
+
+export function getStaticPaths() {
+  return publishedJudges().map((j) => ({ params: { slug: j.slug } }));
+}
+const { slug } = Astro.params;
+const j = judgeDetail(slug!);
+const { columns, rows } = judgeCasesForDisplay(slug!);
+const col = (k: string) => columns.indexOf(k);
+const isPrison = (r: string[]) => r[col("sentence")] === "Prison";
+const share = (rs: string[][], f: (r: string[]) => boolean) => (rs.length ? rs.filter(f).length / rs.length : null);
+
+// Most common charges, grouped case-insensitively under their most frequent spelling.
+const byCharge = new Map<string, string[][]>();
+for (const r of rows) {
+  const k = r[col("charge")].toLowerCase();
+  if (!byCharge.has(k)) byCharge.set(k, []);
+  byCharge.get(k)!.push(r);
+}
+const charges = [...byCharge.values()]
+  .sort((a, b) => b.length - a.length)
+  .slice(0, 15)
+  .map((rs) => ({
+    charge: rs[0][col("charge")],
+    offense: rs[0][col("offense")],
+    n: rs.length,
+    prison: share(rs, isPrison),
+    probation: share(rs, (r) => r[col("sentence")] === "Probation"),
+    trials: rs.filter((r) => r[col("how")] !== "Plea").length,
+  }));
+
+const years = [...new Set(rows.map((r) => r[col("date")].slice(0, 4)))].sort().reverse().map((y) => {
+  const rs = rows.filter((r) => r[col("date")].startsWith(y));
+  return { year: y, n: rs.length, prison: share(rs, isPrison) };
+});
+
+const profile = `/judges/${j.slug}/`;
+const reportHref = reportErrorHref(`Correction request: Judge ${j.judge} sentences`, `/judges/${j.slug}/sentences/`);
+const top3 = charges.slice(0, 3).map((c) => c.charge.toLowerCase());
+const description = `All ${num(rows.length)} felony sentences Cook County Judge ${j.judge} imposed from ${j.first_year} to ${j.last_year}, by charge and year: prison, probation and jail terms, with pleas and trials. Most common charges: ${top3.join(", ")}.`;
+---
+<Base title={`Judge ${j.judge} sentences, ${j.first_year}–${j.last_year}`} description={description}>
+  <p class="small crumbs"><a href="/">Judges</a> / <a href={profile}>Judge {j.judge}</a> / Sentences</p>
+  <h1>Judge {j.judge}: every felony sentence</h1>
+  <p class="lede">From {j.first_year} to {j.last_year}, Judge {j.judge} sentenced <strong>{num(rows.length)}</strong> felony defendants in the Circuit Court of Cook County. <strong>{pct(share(rows, isPrison))}</strong> were sent to prison. Below are the most common charges, the totals by year, and each individual sentence. For how this judge compares with peers handling similar cases, see <a href={profile}>Judge {j.judge}'s profile</a>.</p>
+
+  <h2>Most common charges</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Charge</th><th class="n">Sentences</th><th class="n">To prison</th><th class="n">Probation</th><th class="n">After a trial</th></tr></thead>
+      <tbody>
+        {charges.map((c) => (
+          <tr>
+            <td>{c.charge}{c.offense.toLowerCase() !== c.charge.toLowerCase() && <span class="cat">{c.offense}</span>}</td>
+            <td class="n">{num(c.n)}</td><td class="n">{pct(c.prison)}</td><td class="n">{pct(c.probation)}</td><td class="n">{num(c.trials)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="muted small">The 15 most frequent primary charges. These are raw shares, not adjusted for differences between cases; small groups can swing widely by chance.</p>
+
+  <h2>Sentences by year</h2>
+  <div class="table-wrap narrow">
+    <table>
+      <thead><tr><th>Year</th><th class="n">Sentences</th><th class="n">To prison</th></tr></thead>
+      <tbody>{years.map((y) => <tr><td>{y.year}</td><td class="n">{num(y.n)}</td><td class="n">{pct(y.prison)}</td></tr>)}</tbody>
+    </table>
+  </div>
+
+  <h2 id="all">All {num(rows.length)} sentences</h2>
+  <p class="muted small">Newest first, using the most serious charge in each case. Search, filter or download the list. Defendants' names and personal details are not shown.</p>
+  <CaseExplorer slug={j.slug} judge={j.judge} total={rows.length} initial={rows.slice(0, 25)} columns={columns} />
+  <SourceNote use={["sentencing"]} computed />
+
+  <p class="callout">Most felony cases in Cook County end in plea agreements that prosecutors negotiate, so a sentence reflects the charge, the plea deal and the defendant's history as well as the judge. <a href="/methodology/">Methodology and limitations</a>.</p>
+  <p class="small muted">See something wrong on this page? <a href={reportHref}>Report an error</a>.</p>
+</Base>
+<style>
+  .crumbs { margin-bottom: 8px; }
+  .lede { max-width: 760px; }
+  .cat { display: block; font-size: 0.75rem; color: var(--text-secondary); }
+  .narrow { max-width: 420px; }
+</style>
