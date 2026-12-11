@@ -36,13 +36,21 @@ The CCSAO stopped updating these datasets on 2024-12-30. Rows dated after 2024 a
 
 ## Bar association ratings
 
-`pipeline/ratings.py` parses three published evaluations and matches them to judges by name:
-ISBA 2022 general (PDF), CBA 2024 general "Judge Smart" guide (PDF) and the ISBA 2026 general Cook
-County page. Only the rating and a source link are kept. Matching requires the same first name (or
-a known nickname) and last name, and middle initials must agree when both records have one.
-Ambiguous names are skipped and reported. The CBA guides for 2020, 2022 and 2026 weren't
-available at their expected addresses, and voteforjudges.org (the Alliance of Bar Associations)
-refuses automated downloads, so neither is included yet.
+`pipeline/ratings.py` parses Cook County judicial evaluations from the Illinois State Bar Association
+(ISBA) and Chicago Bar Association (CBA) and matches them to judges by name:
+
+| Election | ISBA | CBA |
+|---|---|---|
+| 2022 general | ratings PDF | press release (62 of 64 recommended; the 2 exceptions named), via Internet Archive |
+| 2024 general | Cook County page as of 2024-11-02, via Internet Archive | "Judge Smart" guide PDF |
+| 2026 primary | | guide PDF (candidates) |
+| 2026 general | Cook County page | guide PDF |
+
+Only the rating and a source link are kept. Matching requires the same first name (or a known
+nickname) and last name, with middle initials agreeing when both records have one; ambiguous names
+are skipped. `MANUAL_MATCHES` holds hand-verified exceptions, each with its evidence. The script
+checks that the CBA's 2022 counts agree with ISBA's ballot list before deriving those ratings.
+voteforjudges.org (the Alliance of Bar Associations) refuses automated downloads, so it isn't included.
 
 ## Outputs
 

@@ -94,7 +94,7 @@ export function prisonVerdict(j: Judge): { label: string; tone: "more" | "less" 
 
 export interface Rating {
   slug: string; judge: string; name_as_rated: string; organization: string; organization_name: string;
-  election: string; kind: "retention" | "candidate"; rating: string; verdict: "positive" | "negative" | "none"; source_url: string;
+  election: string; kind: "retention" | "candidate"; rating: string; verdict: "positive" | "negative" | "none"; note: string; source_url: string;
 }
 let ratingsCache: Rating[] | null = null;
 export function ratingsFor(slug: string): Rating[] {
@@ -104,6 +104,18 @@ export function ratingsFor(slug: string): Rating[] {
   }
   // Newest election first.
   return ratingsCache!.filter((r) => r.slug === slug).sort((a, b) => b.election.localeCompare(a.election));
+}
+
+/** Ratings grouped by election, newest first; within an election, CBA then ISBA. */
+export function ratingsByElection(slug: string): { election: string; ratings: Rating[] }[] {
+  const groups = new Map<string, Rating[]>();
+  for (const r of ratingsFor(slug)) {
+    if (!groups.has(r.election)) groups.set(r.election, []);
+    groups.get(r.election)!.push(r);
+  }
+  return [...groups.entries()].map(([election, ratings]) => ({
+    election, ratings: ratings.sort((a, b) => a.organization.localeCompare(b.organization)),
+  }));
 }
 
 /** Plain-language label for a bar association rating. */

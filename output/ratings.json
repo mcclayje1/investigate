@@ -9,7 +9,34 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "adrienne-davis",
+  "judge": "Adrienne Davis",
+  "name_as_rated": "Adrienne E. Davis",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "aleksandra-gillespie",
+  "judge": "Aleksandra Gillespie",
+  "name_as_rated": "Aleksandra \u201cAlex\u201d Gillespie",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "aleksandra-gillespie",
@@ -21,7 +48,21 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
+ },
+ {
+  "slug": "anjana-hansen",
+  "judge": "Anjana Hansen",
+  "name_as_rated": "Anjana M.J. Hansen",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "anjana-hansen",
@@ -33,6 +74,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
  },
  {
@@ -45,7 +87,21 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "arthur-wesley-willis",
+  "judge": "Arthur Wesley Willis",
+  "name_as_rated": "Arthur Wesley Willis",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "beatriz-santiago",
@@ -57,7 +113,21 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "beatriz-santiago",
+  "judge": "Beatriz Santiago",
+  "name_as_rated": "Beatriz Santiago",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "carl-anthony-walker",
@@ -69,6 +139,7 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
  },
  {
@@ -81,7 +152,34 @@
   "kind": "candidate",
   "rating": "Highly Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "carl-anthony-walker",
+  "judge": "Carl Anthony Walker",
+  "name_as_rated": "Carl Anthony Walker",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "candidate",
+  "rating": "Highly Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "carl-anthony-walker",
+  "judge": "Carl Anthony Walker",
+  "name_as_rated": "Carl Anthony Walker",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "carl-b-boyd",
@@ -93,7 +191,21 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "carl-b-boyd",
+  "judge": "Carl B Boyd",
+  "name_as_rated": "Carl B. Boyd",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "carol-m-howard",
@@ -105,7 +217,34 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "carol-m-howard",
+  "judge": "Carol M Howard",
+  "name_as_rated": "Carol A. Howard",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "charles-p-burns",
+  "judge": "Charles P Burns",
+  "name_as_rated": "Charles Patrick Burns",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "charles-p-burns",
@@ -117,7 +256,21 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
+ },
+ {
+  "slug": "daniel-e-maloney",
+  "judge": "Daniel E Maloney",
+  "name_as_rated": "Daniel Edward Maloney",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "daniel-e-maloney",
@@ -129,7 +282,21 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "daniel-gallagher",
+  "judge": "Daniel Gallagher",
+  "name_as_rated": "Daniel J. Gallagher",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "daniel-gallagher",
@@ -141,6 +308,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
  },
  {
@@ -153,7 +321,34 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "daniel-patrick-brennan",
+  "judge": "Daniel Patrick Brennan",
+  "name_as_rated": "Daniel P. Brennan",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "diana-kenworthy",
+  "judge": "Diana Kenworthy",
+  "name_as_rated": "Diana L. Kenworthy",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "diana-kenworthy",
@@ -165,6 +360,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
  },
  {
@@ -177,7 +373,21 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "elizabeth-ciaccia-lezza",
+  "judge": "Elizabeth Ciaccia-Lezza",
+  "name_as_rated": "Elizabeth Ciaccia-Lezza",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "elizabeth-hayes",
@@ -189,7 +399,21 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "elizabeth-hayes",
+  "judge": "Elizabeth Hayes",
+  "name_as_rated": "Elizabeth Mary Hayes",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "erica-l-reddick",
@@ -201,7 +425,34 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "erica-l-reddick",
+  "judge": "Erica L Reddick",
+  "name_as_rated": "Erica L. Reddick",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "erin-haggerty-antonietti",
+  "judge": "Erin Haggerty Antonietti",
+  "name_as_rated": "Erin Haggerty Antonietti",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "erin-haggerty-antonietti",
@@ -213,7 +464,21 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "eulalia-v-de-la-rosa",
+  "judge": "Eulalia V De La Rosa",
+  "name_as_rated": "Eulalia \u201cEvie De La Rosa",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "eulalia-v-de-la-rosa",
@@ -225,6 +490,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
  },
  {
@@ -237,7 +503,34 @@
   "kind": "candidate",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "frank-john-andreou",
+  "judge": "Frank John Andreou",
+  "name_as_rated": "Frank J. Andreou",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "candidate",
+  "rating": "Highly Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "geary-w-kull",
+  "judge": "Geary W Kull",
+  "name_as_rated": "Geary W. Kull",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "geary-w-kull",
@@ -249,6 +542,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
  },
  {
@@ -261,7 +555,34 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "james-patrick-murphy",
+  "judge": "James Patrick Murphy",
+  "name_as_rated": "James Patrick Murphy",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "jesse-outlaw",
+  "judge": "Jesse Outlaw",
+  "name_as_rated": "Jesse Outlaw",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "jesse-outlaw",
@@ -273,6 +594,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
  },
  {
@@ -285,7 +607,34 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "jill-marisie",
+  "judge": "Jill Marisie",
+  "name_as_rated": "Jill C. Marisie",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "jim-ryan",
+  "judge": "Jim Ryan",
+  "name_as_rated": "Jim Ryan",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "jim-ryan",
@@ -297,6 +646,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
  },
  {
@@ -309,7 +659,34 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "joanne-rosado",
+  "judge": "Joanne Rosado",
+  "name_as_rated": "Joanne F. Rosado",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "john-f-lyke",
+  "judge": "John F Lyke",
+  "name_as_rated": "John Fitzgerald Lyke, Jr.",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "john-f-lyke",
@@ -321,7 +698,21 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
+ },
+ {
+  "slug": "john-p-kirby",
+  "judge": "John P Kirby",
+  "name_as_rated": "John Patrick Kirby",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "john-p-kirby",
@@ -333,6 +724,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
  },
  {
@@ -345,7 +737,34 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "kathaleen-lanahan",
+  "judge": "Kathaleen Lanahan",
+  "name_as_rated": "Kathaleen T. Lanahan",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "kathleen-marie-burke",
+  "judge": "Kathleen Marie Burke",
+  "name_as_rated": "Kathleen Marie Burke",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "kathleen-marie-burke",
@@ -357,7 +776,21 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
+ },
+ {
+  "slug": "kerry-m-kennedy",
+  "judge": "Kerry M Kennedy",
+  "name_as_rated": "Kerry M. Kennedy",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "kerry-m-kennedy",
@@ -369,6 +802,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
  },
  {
@@ -381,7 +815,34 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "kevin-p-cunningham",
+  "judge": "Kevin P Cunningham",
+  "name_as_rated": "Kevin P. Cunningham",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "kristyna-c-ryan",
+  "judge": "Kristyna C Ryan",
+  "name_as_rated": "Kristyna Colleen Ryan",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "kristyna-c-ryan",
@@ -393,7 +854,47 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "laura-ayala-gonzalez",
+  "judge": "Laura Ayala-Gonzalez",
+  "name_as_rated": "Laura Ayala-Gonzalez",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
+ },
+ {
+  "slug": "laura-ayala-gonzalez",
+  "judge": "Laura Ayala-Gonzalez",
+  "name_as_rated": "Laura Ayala - Gonzalez",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "leonard-murray",
+  "judge": "Leonard Murray",
+  "name_as_rated": "Leonard Murray",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "leonard-murray",
@@ -405,7 +906,21 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
+ },
+ {
+  "slug": "leroy-k-martin",
+  "judge": "Leroy K Martin",
+  "name_as_rated": "LeRoy K. Martin, Jr.",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "leroy-k-martin",
@@ -417,7 +932,21 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
+ },
+ {
+  "slug": "linzey-jones",
+  "judge": "Linzey Jones",
+  "name_as_rated": "Linzey D. Jones",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "linzey-jones",
@@ -429,7 +958,21 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
+ },
+ {
+  "slug": "lorraine-mary-murphy",
+  "judge": "Lorraine Mary Murphy",
+  "name_as_rated": "Lorraine Mary Murphy",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "lorraine-mary-murphy",
@@ -441,6 +984,7 @@
   "kind": "retention",
   "rating": "No",
   "verdict": "negative",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
  },
  {
@@ -453,7 +997,21 @@
   "kind": "candidate",
   "rating": "Not Recommended",
   "verdict": "negative",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "luciano-panici",
+  "judge": "Luciano Panici",
+  "name_as_rated": "Luciano \u201cLou\u201d Panici, Jr.",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "candidate",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "martin-c-kelley",
@@ -465,7 +1023,21 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "martin-c-kelley",
+  "judge": "Martin C Kelley",
+  "name_as_rated": "Martin C. Kelley",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "martin-s-agran",
@@ -477,7 +1049,34 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "martin-s-agran",
+  "judge": "Martin S Agran",
+  "name_as_rated": "Martin S. Agran",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "mary-c-marubio",
+  "judge": "Mary C Marubio",
+  "name_as_rated": "Mary Catherine Marubio",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "mary-c-marubio",
@@ -489,6 +1088,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
  },
  {
@@ -501,7 +1101,21 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "mary-c-roberts",
+  "judge": "Mary C Roberts",
+  "name_as_rated": "Mary Colleen Roberts",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "mary-margaret-brosnahan",
@@ -513,7 +1127,21 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "mary-margaret-brosnahan",
+  "judge": "Mary Margaret Brosnahan",
+  "name_as_rated": "Mary M. Brosnahan",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "maura-slattery-boyle",
@@ -525,7 +1153,34 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "maura-slattery-boyle",
+  "judge": "Maura Slattery Boyle",
+  "name_as_rated": "Maura Slattery Boyle",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "megan-goldish",
+  "judge": "Megan Goldish",
+  "name_as_rated": "Megan Elizabeth Goldish",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "megan-goldish",
@@ -537,6 +1192,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
  },
  {
@@ -549,7 +1205,21 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "michael-b-mchale",
+  "judge": "Michael B McHale",
+  "name_as_rated": "Mike McHale",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "michael-clancy",
@@ -561,7 +1231,21 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "michael-clancy",
+  "judge": "Michael Clancy",
+  "name_as_rated": "Michael R. Clancy",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "michael-mullen",
@@ -573,7 +1257,21 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "michael-mullen",
+  "judge": "Michael Mullen",
+  "name_as_rated": "Michael Tully Mullen",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "neil-cohen",
@@ -585,7 +1283,21 @@
   "kind": "candidate",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "neil-cohen",
+  "judge": "Neil Cohen",
+  "name_as_rated": "Neil Cohen",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "candidate",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "nicholas-kantas",
@@ -597,7 +1309,21 @@
   "kind": "candidate",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
+ },
+ {
+  "slug": "patrick-coughlin",
+  "judge": "Patrick Coughlin",
+  "name_as_rated": "Patrick Kevin Coughlin",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "patrick-coughlin",
@@ -609,6 +1335,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
  },
  {
@@ -621,7 +1348,21 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "paul-s-pavlus",
+  "judge": "Paul S Pavlus",
+  "name_as_rated": "Paul S. Pavlus",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "peter-m-gonzalez",
@@ -633,7 +1374,21 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "peter-m-gonzalez",
+  "judge": "Peter M Gonzalez",
+  "name_as_rated": "Peter Michael Gonzalez",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "ramon-ocasio",
@@ -645,7 +1400,34 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "ramon-ocasio",
+  "judge": "Ramon Ocasio",
+  "name_as_rated": "Ramon Ocasio III",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "robert-kuzas",
+  "judge": "Robert Kuzas",
+  "name_as_rated": "Robert D. Kuzas",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "robert-kuzas",
@@ -657,6 +1439,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
  },
  {
@@ -669,7 +1452,21 @@
   "kind": "candidate",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
+ },
+ {
+  "slug": "sandra-ramos",
+  "judge": "Sandra Ramos",
+  "name_as_rated": "Sandra Gisela Ramos",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "sandra-ramos",
@@ -681,7 +1478,21 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
+ },
+ {
+  "slug": "sheree-d-henry",
+  "judge": "Sheree D Henry",
+  "name_as_rated": "Sheree D. Henry",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "sheree-d-henry",
@@ -693,7 +1504,21 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "steven-g-watkins",
+  "judge": "Steven G Watkins",
+  "name_as_rated": "Steven G. Watkins",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "steven-g-watkins",
@@ -705,7 +1530,21 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "susan-sullivan",
+  "judge": "Susan Sullivan",
+  "name_as_rated": "Susan Kennedy Sullivan",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "susan-sullivan",
@@ -717,7 +1556,21 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
+ },
+ {
+  "slug": "susana-l-ortiz",
+  "judge": "Susana L Ortiz",
+  "name_as_rated": "Susana L. Ortiz",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "susana-l-ortiz",
@@ -729,6 +1582,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
  },
  {
@@ -741,7 +1595,34 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "terry-gallagher",
+  "judge": "Terry Gallagher",
+  "name_as_rated": "Terry Gallagher",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "thaddeus-l-wilson",
+  "judge": "Thaddeus L Wilson",
+  "name_as_rated": "Thaddeus L. Wilson",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "thaddeus-l-wilson",
@@ -753,7 +1634,21 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
+ },
+ {
+  "slug": "thomas-byrne",
+  "judge": "Thomas Byrne",
+  "name_as_rated": "Thomas J. Byrne",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "thomas-byrne",
@@ -765,6 +1660,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
  },
  {
@@ -777,7 +1673,34 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "thomas-f-mcguire",
+  "judge": "Thomas F McGuire",
+  "name_as_rated": "Thomas F. McGuire",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "thomas-j-carroll",
+  "judge": "Thomas J Carroll",
+  "name_as_rated": "Thomas J. Carroll",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "thomas-j-carroll",
@@ -789,7 +1712,21 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "thomas-j-kelley",
+  "judge": "Thomas J Kelley",
+  "name_as_rated": "Thomas J. Kelley",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "thomas-j-kelley",
@@ -801,6 +1738,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
  },
  {
@@ -813,7 +1751,21 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "tiana-blakely",
+  "judge": "Tiana Blakely",
+  "name_as_rated": "Tiana S. Blakely",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
  },
  {
   "slug": "tommy-brewer",
@@ -825,7 +1777,34 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "tommy-brewer",
+  "judge": "Tommy Brewer",
+  "name_as_rated": "Tommy Brewer",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "tyria-b-walton",
+  "judge": "Tyria B Walton",
+  "name_as_rated": "Tyria B. Walton",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "tyria-b-walton",
@@ -837,7 +1816,21 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "ursula-walowski",
+  "judge": "Ursula Walowski",
+  "name_as_rated": "Ursula Walowski",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2026 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2026GeneralElectionSmartGuide.pdf"
  },
  {
   "slug": "ursula-walowski",
@@ -849,6 +1842,7 @@
   "kind": "retention",
   "rating": "Yes",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.isba.org/judicial-elections/counties/cook"
  },
  {
@@ -861,7 +1855,34 @@
   "kind": "retention",
   "rating": "Qualified",
   "verdict": "positive",
+  "note": "",
   "source_url": "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/2024%20General%20Election%20Smart%20Guide%20FINAL.pdf"
+ },
+ {
+  "slug": "william-g-gamboney",
+  "judge": "William G Gamboney",
+  "name_as_rated": "William G. Gamboney",
+  "organization": "ISBA",
+  "organization_name": "Illinois State Bar Association",
+  "election": "2024 General",
+  "kind": "retention",
+  "rating": "Yes",
+  "verdict": "positive",
+  "note": "",
+  "source_url": "https://web.archive.org/web/20241102041636/https://www.isba.org/judicial-elections/counties/cook"
+ },
+ {
+  "slug": "william-h-hooks",
+  "judge": "William H Hooks",
+  "name_as_rated": "William H. Hooks",
+  "organization": "CBA",
+  "organization_name": "Chicago Bar Association",
+  "election": "2022 General",
+  "kind": "retention",
+  "rating": "Qualified",
+  "verdict": "positive",
+  "note": "The CBA's release recommended 62 of 64 judges on the ballot and named the two it did not",
+  "source_url": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"
  },
  {
   "slug": "william-h-hooks",
@@ -873,6 +1894,7 @@
   "kind": "retention",
   "rating": "No",
   "verdict": "negative",
+  "note": "",
   "source_url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"
  }
 ]

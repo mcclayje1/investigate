@@ -1,29 +1,45 @@
 ---
 import type { Rating } from "../lib/data";
 import { ratingLabel } from "../lib/data";
-interface Props { ratings: Rating[]; judge: string }
-const { ratings, judge } = Astro.props;
+interface Props { groups: { election: string; ratings: Rating[] }[]; judge: string }
+const { groups, judge } = Astro.props;
+const mark = (r: Rating) => (r.verdict === "positive" ? "✓" : r.verdict === "negative" ? "✕" : "–");
 ---
-{ratings.length > 0 ? (
-  <div class="ratings">
-    {ratings.map((r) => (
-      <div class="rating card">
-        <span class={`mark ${r.verdict}`} aria-hidden="true">{r.verdict === "positive" ? "✓" : r.verdict === "negative" ? "✕" : "–"}</span>
-        <div>
-          <div class="what">{ratingLabel(r)}</div>
-          <div class="who small muted">{r.organization_name} · {r.election} election · <a href={r.source_url} rel="nofollow noopener" target="_blank">Source</a></div>
+{groups.length > 0 ? (
+  <div class="elections">
+    {groups.map((g) => (
+      <section class="card election">
+        <h3>{g.election} election</h3>
+        <div class="ratings">
+          {g.ratings.map((r) => (
+            <div class="rating">
+              <span class={`mark ${r.verdict}`} aria-hidden="true">{mark(r)}</span>
+              <div>
+                <div class="what">{ratingLabel(r)}</div>
+                <div class="who small muted">{r.organization_name} · <a href={r.source_url} rel="nofollow noopener" target="_blank">Source</a></div>
+                {r.note && <div class="note small muted">{r.note}</div>}
+              </div>
+            </div>
+          ))}
         </div>
-      </div>
+        {g.ratings.length > 1 && new Set(g.ratings.map((r) => r.verdict)).size > 1 && (
+          <p class="split small">The bar associations disagreed about this judge in {g.election.slice(0, 4)}.</p>
+        )}
+      </section>
     ))}
   </div>
 ) : (
   <p class="muted small">We haven't found a bar association rating for Judge {judge} in the elections we cover (2022, 2024 and 2026).</p>
 )}
 <style>
-  .ratings { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
-  .rating { display: flex; gap: 14px; align-items: center; padding: 16px 18px; }
-  .mark { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 0.9rem; color: #fff; background: #8a8a86; }
+  .elections { display: grid; gap: 12px; }
+  .election h3 { margin: 0 0 12px; font-size: 0.9375rem; }
+  .ratings { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  .rating { display: flex; gap: 12px; align-items: flex-start; }
+  .mark { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 0.875rem; color: #fff; background: #8a8a86; }
   .mark.positive { background: #0aac23; }
   .mark.negative { background: #dc3c3d; }
   .what { font-weight: 600; }
+  .note { margin-top: 2px; }
+  .split { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid var(--grid); color: var(--text-secondary); }
 </style>

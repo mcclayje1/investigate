@@ -1,6 +1,6 @@
 ---
 import type { Judge } from "../lib/data";
-import { courthouse, prisonVerdict, DATA_END_YEAR, allCourthouses, ratingsFor, ratingLabel } from "../lib/data";
+import { courthouse, prisonVerdict, DATA_END_YEAR, allCourthouses, ratingsByElection, ratingLabel } from "../lib/data";
 import { pct, pp, num } from "../lib/format";
 interface Props { judges: Judge[]; controls?: boolean }
 const { judges, controls = true } = Astro.props;
@@ -36,7 +36,7 @@ const rows = [...judges].sort((a, b) => a.judge.split(" ").at(-1)!.localeCompare
         {rows.map((j) => {
           const c = courthouse(j.main_courthouse);
           const v = prisonVerdict(j);
-          const br = ratingsFor(j.slug)[0];
+          const br = ratingsByElection(j.slug)[0];
           return (
             <tr data-name={j.judge.toLowerCase()} data-ch={c?.slug ?? ""} data-cases={j.cases} data-last={j.last_year}
                 data-prison={j.prison_rate} data-diff={j.prison_diff_pp ?? ""} data-acq={j.bench_acquittal_rate ?? ""}>
@@ -47,7 +47,7 @@ const rows = [...judges].sort((a, b) => a.judge.split(" ").at(-1)!.localeCompare
               <td class="n">{pct(j.prison_rate)}</td>
               <td class="n"><span class={`pill ${v.tone}`} title={v.label}>{pp(j.prison_diff_pp)}</span></td>
               <td class="n">{pct(j.bench_acquittal_rate)}</td>
-              <td class="small nowrap">{br ? <span title={`${ratingLabel(br)} (${br.organization_name}, ${br.election})`}><span class={`bm ${br.verdict}`}>{br.verdict === "positive" ? "✓" : br.verdict === "negative" ? "✕" : "–"}</span>{br.organization} {br.election.slice(0, 4)}</span> : <span class="muted">—</span>}</td>
+              <td class="small nowrap">{br ? <span title={br.ratings.map((r) => `${r.organization_name}: ${ratingLabel(r)}`).join("; ") + ` (${br.election})`}>{br.ratings.map((r) => <span class="br"><span class={`bm ${r.verdict}`}>{r.verdict === "positive" ? "✓" : r.verdict === "negative" ? "✕" : "–"}</span>{r.organization}</span>)}<span class="muted">{br.election.slice(0, 4)}</span></span> : <span class="muted">—</span>}</td>
             </tr>
           );
         })}
@@ -69,6 +69,7 @@ const rows = [...judges].sort((a, b) => a.judge.split(" ").at(-1)!.localeCompare
   .bm { display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 50%; font-size: 10px; font-weight: 700; color: #fff; background: #8a8a86; margin-right: 6px; vertical-align: -3px; }
   .bm.positive { background: #0aac23; }
   .bm.negative { background: #dc3c3d; }
+  .br { margin-right: 8px; }
 </style>
 
 <script>

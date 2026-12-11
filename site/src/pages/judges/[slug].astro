@@ -7,7 +7,7 @@ import SentenceMix from "../../components/SentenceMix.astro";
 import ClassTerms from "../../components/ClassTerms.astro";
 import CaseExplorer from "../../components/CaseExplorer.astro";
 import BarRatings from "../../components/BarRatings.astro";
-import { publishedJudges, judgeDetail, courthouse, prisonVerdict, DATA_END_YEAR, ratingsFor } from "../../lib/data";
+import { publishedJudges, judgeDetail, courthouse, prisonVerdict, DATA_END_YEAR, ratingsByElection } from "../../lib/data";
 import { pct, pp, num, months, ratioPct } from "../../lib/format";
 
 export function getStaticPaths() {
@@ -18,7 +18,7 @@ const j = judgeDetail(slug!);
 const peers = publishedJudges();
 const c = courthouse(j.main_courthouse);
 const v = prisonVerdict(j);
-const ratings = ratingsFor(j.slug);
+const ratingGroups = ratingsByElection(j.slug);
 const recent = j.last_year >= DATA_END_YEAR;
 const diffAbs = j.prison_diff_pp == null ? null : Math.abs(j.prison_diff_pp).toFixed(1);
 const offenses = j.by_offense.filter((o) => o.cases >= 20);
@@ -74,8 +74,8 @@ const jsonLd = {
   </div>
 
   <h2 class="section-title"><Icon name="scales" size={22} />Bar association ratings</h2>
-  <BarRatings ratings={ratings} judge={j.judge} />
-  <p class="muted small">Bar associations evaluate judges before each retention election and rate candidates for open seats, based on questionnaires, interviews and lawyers' feedback. We show the ratings only; follow each source link for the full evaluation.</p>
+  <BarRatings groups={ratingGroups} judge={j.judge} />
+  <p class="muted small">Bar associations evaluate judges before each retention election and rate candidates for open seats, based on questionnaires, interviews and lawyers' feedback. A retention rating is a recommendation to voters, not the election result. We show the ratings only; follow each source link for the full evaluation.</p>
 
   <h2>Compared with every Cook County felony judge</h2>
   <div class="card"><PeerStrip judges={peers} highlight={j.slug} /></div>
