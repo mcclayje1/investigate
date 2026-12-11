@@ -63,15 +63,15 @@ export function judgeDetail(slug: string): JudgeDetail {
 /** Data ends in 2024; a judge with sentences that year is treated as recently active. */
 export const DATA_END_YEAR = 2024;
 
-export interface Courthouse { key: string; slug: string; name: string; short: string; address: string }
+export interface Courthouse { key: string; slug: string; name: string; short: string; address: string; url: string }
 
 const COURTHOUSES: Record<string, Omit<Courthouse, "key">> = {
-  "26TH Street": { slug: "leighton-criminal-court", name: "Leighton Criminal Court Building", short: "26th Street (Chicago)", address: "2650 S. California Ave., Chicago" },
-  "Skokie Courthouse": { slug: "skokie", name: "Skokie Courthouse (2nd District)", short: "Skokie", address: "5600 Old Orchard Rd., Skokie" },
-  "Rolling Meadows Courthouse": { slug: "rolling-meadows", name: "Rolling Meadows Courthouse (3rd District)", short: "Rolling Meadows", address: "2121 Euclid Ave., Rolling Meadows" },
-  "Maywood Courthouse": { slug: "maywood", name: "Maywood Courthouse (4th District)", short: "Maywood", address: "1500 Maybrook Dr., Maywood" },
-  "Bridgeview Courthouse": { slug: "bridgeview", name: "Bridgeview Courthouse (5th District)", short: "Bridgeview", address: "10220 S. 76th Ave., Bridgeview" },
-  "Markham Courthouse": { slug: "markham", name: "Markham Courthouse (6th District)", short: "Markham", address: "16501 S. Kedzie Pkwy., Markham" },
+  "26TH Street": { slug: "leighton-criminal-court", name: "George N. Leighton Criminal Courthouse", short: "26th Street (Chicago)", address: "2600 S. California Ave., Chicago", url: "https://www.cookcountycourtil.gov/location/george-n-leighton-criminal-courthouse" },
+  "Skokie Courthouse": { slug: "skokie", name: "Skokie Courthouse (2nd District)", short: "Skokie", address: "5600 Old Orchard Rd., Skokie", url: "https://www.cookcountycourtil.gov/location/skokie-courthouse" },
+  "Rolling Meadows Courthouse": { slug: "rolling-meadows", name: "Rolling Meadows Courthouse (3rd District)", short: "Rolling Meadows", address: "2121 Euclid Ave., Rolling Meadows", url: "https://www.cookcountycourtil.gov/location/rolling-meadows-courthouse" },
+  "Maywood Courthouse": { slug: "maywood", name: "Maywood Courthouse (4th District)", short: "Maywood", address: "1500 Maybrook Dr., Maywood", url: "https://www.cookcountycourtil.gov/location/maywood-courthouse" },
+  "Bridgeview Courthouse": { slug: "bridgeview", name: "Bridgeview Courthouse (5th District)", short: "Bridgeview", address: "10220 S. 76th Ave., Bridgeview", url: "https://www.cookcountycourtil.gov/location/bridgeview-courthouse" },
+  "Markham Courthouse": { slug: "markham", name: "Markham Courthouse (6th District)", short: "Markham", address: "16501 S. Kedzie Pkwy., Markham", url: "https://www.cookcountycourtil.gov/location/markham-courthouse" },
 };
 
 export function courthouse(key: string | null): Courthouse | null {

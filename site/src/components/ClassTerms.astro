@@ -11,6 +11,7 @@ function geom(r: ClassRow) {
   return { x, lo: r.statutory_years[0] * 12, hi: r.statutory_years[1] * 12 };
 }
 const yrs = (m: number) => `${+(m / 12).toFixed(1)}`;
+import { statuteFor } from "../lib/sources";
 ---
 <div class="table-wrap">
   <table>
@@ -23,7 +24,7 @@ const yrs = (m: number) => `${+(m / 12).toFixed(1)}`;
         const g = geom(r);
         return (
           <tr>
-            <td>Class {r.cls}<div class="muted small">{r.statutory_years[0]}–{r.statutory_years[1]} years by law</div></td>
+            <td>Class {r.cls}<div class="muted small">{r.statutory_years[0]}–{r.statutory_years[1]} years by law (<a href={statuteFor(r.cls).url} rel="nofollow noopener" target="_blank">{statuteFor(r.cls).label}</a>)</div></td>
             <td class="n">{num(r.n)}</td>
             <td class="n">{pct(r.prison_rate)}</td>
             <td class="n">{months(r.med)}</td>

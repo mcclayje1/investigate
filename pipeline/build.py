@@ -14,6 +14,7 @@ Peer comparison ("adjusted" metrics)
 
 Outputs (output/): judges.csv, judges.json, judges/<slug>.json
 """
+import datetime
 import json
 import math
 import re
@@ -274,8 +275,29 @@ def clean(v):
     return v
 
 
+def write_sources():
+    """Citation details for each dataset the site's figures are computed from."""
+    from fetch import DATASETS, RAW
+    stamps_file = RAW / "fetched.json"
+    stamps = json.loads(stamps_file.read_text()) if stamps_file.exists() else {}
+    titles = {"sentencing.csv": "Sentencing", "dispositions.csv": "Dispositions"}
+    out = {}
+    for name, ident in DATASETS.items():
+        downloaded = stamps.get(name) or datetime.date.fromtimestamp((RAW / name).stat().st_mtime).isoformat()
+        out[name.removesuffix(".csv")] = {
+            "title": f"{titles[name]} dataset",
+            "publisher": "Cook County State's Attorney's Office",
+            "portal": "Cook County Open Data",
+            "id": ident,
+            "url": f"https://datacatalog.cookcountyil.gov/d/{ident}",
+            "downloaded": downloaded,
+        }
+    (OUT / "sources.json").write_text(json.dumps(out, indent=1))
+
+
 def main():
     OUT.mkdir(exist_ok=True)
+    write_sources()
     (OUT / "judges").mkdir(exist_ok=True)
     (OUT / "cases").mkdir(exist_ok=True)
     c = connect()

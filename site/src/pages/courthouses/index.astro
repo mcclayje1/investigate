@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import { allCourthouses, publishedJudges } from "../../lib/data";
 import Icon from "../../components/Icon.astro";
+import SourceNote from "../../components/SourceNote.astro";
 import { num, pct } from "../../lib/format";
 const judges = publishedJudges();
 const rows = allCourthouses().map((c) => {
@@ -12,7 +13,7 @@ const rows = allCourthouses().map((c) => {
 ---
 <Base title="Cook County criminal courthouses" description="Felony judges and sentencing statistics for each Cook County criminal courthouse: 26th Street, Skokie, Rolling Meadows, Maywood, Bridgeview and Markham.">
   <h1>Courthouses</h1>
-  <p class="muted">Cook County hears felony cases at the Leighton Criminal Court Building at 26th and California in Chicago and at five suburban district courthouses.</p>
+  <p class="muted">Cook County hears felony cases at the George N. Leighton Criminal Courthouse at 26th and California in Chicago and at five suburban district courthouses.</p>
   <div class="table-wrap">
     <table>
       <thead><tr><th>Courthouse</th><th>Address</th><th class="n">Judges</th><th class="n">Felony sentences</th><th class="n">To prison</th></tr></thead>
@@ -22,6 +23,7 @@ const rows = allCourthouses().map((c) => {
       ))}</tbody>
     </table>
   </div>
+  <SourceNote use={["sentencing", "courtLocations"]} computed />
 </Base>
 
 <style>

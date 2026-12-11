@@ -7,8 +7,10 @@ import SentenceMix from "../../components/SentenceMix.astro";
 import ClassTerms from "../../components/ClassTerms.astro";
 import CaseExplorer from "../../components/CaseExplorer.astro";
 import BarRatings from "../../components/BarRatings.astro";
+import SourceNote from "../../components/SourceNote.astro";
 import { publishedJudges, judgeDetail, courthouse, prisonVerdict, DATA_END_YEAR, ratingsByElection, correctionsFor } from "../../lib/data";
 import { reportErrorHref } from "../../lib/site";
+import { statuteFor } from "../../lib/sources";
 import { pct, pp, num, months, ratioPct } from "../../lib/format";
 
 export function getStaticPaths() {
@@ -82,6 +84,7 @@ const jsonLd = {
         : <>Fewer than 30 bench verdicts</>}</div>
     </div>
   </div>
+  <SourceNote use={["sentencing", "dispositions"]} computed />
 
   <h2 class="section-title"><Icon name="scales" size={22} />Bar association ratings</h2>
   <BarRatings groups={ratingGroups} judge={j.judge} />
@@ -89,13 +92,16 @@ const jsonLd = {
 
   <h2>Compared with every Cook County felony judge</h2>
   <div class="card"><PeerStrip judges={peers} highlight={j.slug} /></div>
+  <SourceNote use={["sentencing"]} computed />
 
   <h2>What the sentences were</h2>
   <div class="card"><SentenceMix rows={j.sentence_mix} /></div>
   <p class="muted small">Peers' figures are for cases like this judge's: the same offenses and felony classes, at the same courthouse, in the same years.</p>
+  <SourceNote use={["sentencing"]} computed />
 
   <h2>Prison terms by felony class</h2>
   <ClassTerms rows={j.by_class} />
+  <SourceNote use={["sentencing"]} extra={j.by_class.map((r) => statuteFor(r.cls))} computed />
 
   <h2>Year by year</h2>
   <div class="card"><YearChart rows={j.by_year} judge={j.judge} /></div>
@@ -108,6 +114,7 @@ const jsonLd = {
       </table>
     </div>
   </details>
+  <SourceNote use={["sentencing"]} computed />
 
   <h2>By type of offense</h2>
   <div class="table-wrap">
@@ -128,16 +135,19 @@ const jsonLd = {
     </table>
   </div>
   <p class="muted small">Offenses with at least 20 sentences. Small groups can swing widely by chance.</p>
+  <SourceNote use={["sentencing"]} computed />
 
   <h2 id="sentences">Every sentence</h2>
   <p class="muted small">Each felony sentence Judge {j.judge} imposed from {j.first_year} to {j.last_year}, using the most serious charge in each case. Defendants' names and personal details are not shown.</p>
   <CaseExplorer slug={j.slug} judge={j.judge} total={j.cases} />
+  <SourceNote use={["sentencing"]} />
 
   <h2>Other details</h2>
   <ul class="facts">
     <li><strong>{pct(j.trial_share, 1)}</strong> of sentences followed a trial; the rest followed guilty pleas.</li>
     <li><strong>{pct(j.specialty_court_share, 1)}</strong> of sentences were drug court, mental health, veterans or 2nd Chance probation.</li>
   </ul>
+  <SourceNote use={["sentencing"]} computed />
 
   <p class="callout">Most felony cases in Cook County end in plea agreements that prosecutors negotiate, so these figures describe outcomes in Judge {j.judge}'s courtroom, not only the judge's own choices. The data does not include defendants' criminal history, which strongly affects sentencing under Illinois law. <a href="/methodology/">Methodology and limitations</a>.</p>
 
@@ -147,6 +157,7 @@ const jsonLd = {
     <>
       <h2>Other judges at {c.short}</h2>
       <ul class="others">{sameCourt.map((p) => <li><a href={`/judges/${p.slug}/`}>{p.judge}</a> <span class="muted small">{pp(p.prison_diff_pp)}</span></li>)}</ul>
+      <SourceNote use={["sentencing"]} computed />
     </>
   )}
 </Base>

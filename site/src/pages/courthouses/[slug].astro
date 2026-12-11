@@ -4,6 +4,7 @@ import JudgeTable from "../../components/JudgeTable.astro";
 import { allCourthouses, publishedJudges } from "../../lib/data";
 import { num, pct } from "../../lib/format";
 import Icon from "../../components/Icon.astro";
+import SourceNote from "../../components/SourceNote.astro";
 
 export function getStaticPaths() {
   return allCourthouses().map((c) => ({ params: { slug: c.slug }, props: { c } }));
@@ -16,7 +17,9 @@ const prison = judges.reduce((s, j) => s + j.prison_rate * j.cases, 0) / cases;
 <Base title={`${c.name} judges`} description={`Felony sentencing statistics for the ${judges.length} judges based at the ${c.name}, Cook County: prison rates compared with peers, prison terms and bench-trial acquittals.`}>
   <p class="small muted"><a href="/courthouses/">Courthouses</a></p>
   <h1 class="section-title"><Icon name="columns" size={30} />{c.name}</h1>
-  <p class="muted">{c.address}</p>
+  <p class="muted">{c.address} · <a href={c.url} rel="nofollow noopener" target="_blank">Court information</a></p>
   <p>{judges.length} judges with 200 or more felony sentences were based here. Together they sentenced {num(cases)} felony defendants from 2011 to 2024, {pct(prison)} of them to prison. Prison rates differ between courthouses partly because their caseloads differ, so each judge is compared only with other judges at the same courthouse.</p>
   <JudgeTable judges={judges} controls={false} />
+  <SourceNote use={["sentencing", "dispositions"]} computed extra={[{ label: `Circuit Court of Cook County, ${c.name}`, url: c.url }]} />
+  <p class="small muted">Bar ratings in the table link to their sources on each judge's page.</p>
 </Base>

@@ -1,0 +1,18 @@
+---
+// A one-line citation placed under a figure, table or statement.
+import { SOURCES, type SourceKey, type Source } from "../lib/sources";
+interface Props { use?: SourceKey[]; extra?: Source[]; computed?: boolean }
+const { use = [], extra = [], computed = false } = Astro.props;
+const list: Source[] = [...use.map((k) => SOURCES[k]), ...extra];
+---
+<p class="source-note">
+  <span class="tag">Source{list.length > 1 ? "s" : ""}:</span>{" "}
+  {list.map((s, i) => (
+    <>{i > 0 && "; "}<a href={s.url} rel="nofollow noopener" target="_blank">{s.label}</a>{s.detail && ` (${s.detail})`}</>
+  ))}.
+  {computed && <> Calculated by us from those records; <a href="/methodology/">see how</a>.</>}
+</p>
+<style>
+  .source-note { font-size: 0.8125rem; color: var(--text-secondary); margin: 8px 0 0; }
+  .source-note .tag { font-weight: 600; }
+</style>

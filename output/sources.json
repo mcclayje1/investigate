@@ -1,0 +1,18 @@
+{
+ "sentencing": {
+  "title": "Sentencing dataset",
+  "publisher": "Cook County State's Attorney's Office",
+  "portal": "Cook County Open Data",
+  "id": "tg8v-tm6u",
+  "url": "https://datacatalog.cookcountyil.gov/d/tg8v-tm6u",
+  "downloaded": "2026-12-10"
+ },
+ "dispositions": {
+  "title": "Dispositions dataset",
+  "publisher": "Cook County State's Attorney's Office",
+  "portal": "Cook County Open Data",
+  "id": "apwk-dzx8",
+  "url": "https://datacatalog.cookcountyil.gov/d/apwk-dzx8",
+  "downloaded": "2026-12-10"
+ }
+}

@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import { SOURCES, statuteFor } from "../lib/sources";
 ---
 <Base title="Methodology" description="How the Cook County Judge Tracker calculates judges' prison rates, peer comparisons, prison term lengths and bench-trial acquittal rates, and the limits of the data.">
   <article class="prose">
@@ -8,6 +9,16 @@ import Base from "../layouts/Base.astro";
 
     <h2>Data source</h2>
     <p>All figures come from case-level felony data published by the Cook County State's Attorney's Office on the <a href="https://datacatalog.cookcountyil.gov/">Cook County Open Data portal</a>: the Sentencing dataset (<code>tg8v-tm6u</code>) and the Dispositions dataset (<code>apwk-dzx8</code>). Both name the judge in every case. We use cases from 2011 through 2024; the office stopped updating these datasets at the end of 2024.</p>
+    <h2>Every source we use</h2>
+    <p>Each figure on this site carries a source line linking to where it came from. In full:</p>
+    <ul>
+      <li><a href={SOURCES.sentencing.url}>{SOURCES.sentencing.label}</a> ({SOURCES.sentencing.detail}): every sentencing statistic, chart and case list.</li>
+      <li><a href={SOURCES.dispositions.url}>{SOURCES.dispositions.label}</a> ({SOURCES.dispositions.detail}): bench-trial verdicts and acquittal rates.</li>
+      <li>Illinois sentencing law, Unified Code of Corrections: {["X", "1", "2", "3", "4"].map((k, i) => <>{i > 0 && ", "}<a href={statuteFor(k).url}>{statuteFor(k).label}</a> (Class {k})</>)}. These set the prison ranges shown for each felony class.</li>
+      <li><a href={SOURCES.courtLocations.url}>{SOURCES.courtLocations.label}</a>: courthouse names and addresses.</li>
+      <li>Bar association evaluations: each rating links to the association's own document (see below).</li>
+    </ul>
+    <p>Our statistics are calculations from these records, not figures published by the State's Attorney or the court. The steps are described below, and the code that produces them is kept with the site.</p>
 
     <h2>What counts as a case</h2>
     <p>Each defendant in each case counts once, using the most serious (primary) charge and the original sentence. Resentencing after a probation violation isn't counted. Only felonies are included (Class X and Classes 1–4). Judges get a profile once they have sentenced at least 200 such cases.</p>

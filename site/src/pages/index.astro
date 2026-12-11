@@ -2,6 +2,7 @@
 import Base from "../layouts/Base.astro";
 import PeerStrip from "../components/PeerStrip.astro";
 import JudgeTable from "../components/JudgeTable.astro";
+import SourceNote from "../components/SourceNote.astro";
 import CourthouseArt from "../components/CourthouseArt.astro";
 import Icon from "../components/Icon.astro";
 import { publishedJudges } from "../lib/data";
@@ -27,10 +28,13 @@ const total = judges.reduce((s, j) => s + j.cases, 0);
   <section class="card">
     <h3 class="section-title"><Icon name="scales" size={18} />Prison sentences compared with peers</h3>
     <PeerStrip judges={judges} />
+    <SourceNote use={["sentencing"]} computed />
   </section>
 
   <h2 class="section-title"><Icon name="gavel" size={22} />All judges</h2>
   <JudgeTable judges={judges} />
+  <SourceNote use={["sentencing", "dispositions"]} computed />
+  <p class="small muted">Bar ratings in the table link to their sources on each judge's page.</p>
   <p class="callout">“vs. peers” compares a judge's prison rate with what other judges at the same courthouse imposed for the same charges, felony class and year. A filled dot means the judge sent people to prison more often than peers, a hollow dot less often, and a gray dot that the difference is within the margin of error. <a href="/methodology/">Read the methodology</a>.</p>
 </Base>
 <style>
