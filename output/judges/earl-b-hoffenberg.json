@@ -6,27 +6,27 @@
  "main_courthouse": "Skokie Courthouse",
  "prison_rate": 0.5383177570093458,
  "prison_rate_cmp": 0.5362318840579711,
- "expected_prison_rate": 0.5090213829735447,
- "prison_se": 0.013158570465325939,
+ "expected_prison_rate": 0.509021382973545,
+ "prison_se": 0.013158570465325928,
  "cmp_cases": 1035,
  "median_prison_months": 36.0,
  "length_ratio": 0.9665236343719378,
  "length_cases": 547,
  "trial_share": 0.01588785046728972,
  "specialty_court_share": 0.011214953271028037,
- "prison_diff_pp": 2.7210501084426353,
- "prison_diff_ci95_pp": 2.579079811203884,
+ "prison_diff_pp": 2.721050108442602,
+ "prison_diff_ci95_pp": 2.579079811203882,
  "n_black": 481.0,
  "n_white": 132.0,
  "n_hispanic": 399.0,
  "black_white_gap_pp": 16.135715833560884,
- "hispanic_white_gap_pp": -2.5944785240354484,
+ "hispanic_white_gap_pp": -2.594478524035462,
  "bench_decisions": 32.0,
  "bench_acquittal_rate": 0.71875,
- "expected_bench_acquittal_rate": 0.6279664254356292,
+ "expected_bench_acquittal_rate": 0.6279664254356291,
  "slug": "earl-b-hoffenberg",
  "published": true,
- "black_white_gap_vs_typical_pp": 3.073215087248549,
+ "black_white_gap_vs_typical_pp": 3.0732150872485313,
  "by_year": [
   {
    "year": 2011,
@@ -56,31 +56,31 @@
    "year": 2015,
    "cases": 147,
    "prison_rate": 0.5238095238095238,
-   "expected": 0.48736652750296866
+   "expected": 0.4873665275029686
   },
   {
    "year": 2016,
    "cases": 325,
    "prison_rate": 0.48,
-   "expected": 0.469913908261823
+   "expected": 0.46991390826182267
   },
   {
    "year": 2017,
    "cases": 179,
    "prison_rate": 0.6033519553072626,
-   "expected": 0.5444351994164983
+   "expected": 0.544435199416499
   },
   {
    "year": 2018,
    "cases": 174,
    "prison_rate": 0.5977011494252874,
-   "expected": 0.5443902049028996
+   "expected": 0.544390204902899
   },
   {
    "year": 2019,
    "cases": 196,
    "prison_rate": 0.5357142857142857,
-   "expected": 0.5231666642954093
+   "expected": 0.5231666642954095
   },
   {
    "year": 2020,
@@ -94,35 +94,35 @@
    "offense": "Aggravated DUI",
    "cases": 156,
    "prison_rate": 0.1794871794871795,
-   "expected": 0.17377476433139138,
+   "expected": 0.17377476433139144,
    "median_prison_months": 15.0
   },
   {
    "offense": "Retail Theft",
    "cases": 138,
    "prison_rate": 0.644927536231884,
-   "expected": 0.5467186895529964,
+   "expected": 0.5467186895529962,
    "median_prison_months": 12.0
   },
   {
    "offense": "Narcotics",
    "cases": 119,
    "prison_rate": 0.3949579831932773,
-   "expected": 0.40144778842833234,
+   "expected": 0.40144778842833245,
    "median_prison_months": 12.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 95,
    "prison_rate": 0.6210526315789474,
-   "expected": 0.5932618711366547,
+   "expected": 0.593261871136655,
    "median_prison_months": 36.0
   },
   {
    "offense": "Burglary",
    "cases": 94,
    "prison_rate": 0.6382978723404256,
-   "expected": 0.5766996572730185,
+   "expected": 0.5766996572730186,
    "median_prison_months": 57.0
   },
   {
@@ -136,35 +136,35 @@
    "offense": "Armed Robbery",
    "cases": 66,
    "prison_rate": 0.8484848484848485,
-   "expected": 0.9185397314089981,
+   "expected": 0.9185397314089979,
    "median_prison_months": 72.0
   },
   {
    "offense": "Residential Burglary",
    "cases": 56,
    "prison_rate": 0.6785714285714286,
-   "expected": 0.531108613011839,
+   "expected": 0.5311086130118391,
    "median_prison_months": 72.0
   },
   {
    "offense": "Theft",
    "cases": 36,
    "prison_rate": 0.4444444444444444,
-   "expected": 0.4053494623655914,
+   "expected": 0.40534946236559133,
    "median_prison_months": 24.0
   },
   {
    "offense": "Robbery",
    "cases": 30,
    "prison_rate": 0.6666666666666666,
-   "expected": 0.6139906629318393,
+   "expected": 0.6139906629318397,
    "median_prison_months": 54.0
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 21,
    "prison_rate": 0.47619047619047616,
-   "expected": 0.5255604186118891,
+   "expected": 0.5255604186118892,
    "median_prison_months": 36.0
   },
   {
@@ -175,18 +175,18 @@
    "median_prison_months": 36.0
   },
   {
-   "offense": "Criminal Damage to Property",
-   "cases": 16,
-   "prison_rate": 0.4375,
-   "expected": 0.3917567026810723,
-   "median_prison_months": 18.0
-  },
-  {
    "offense": "Escape - Failure to Return",
    "cases": 16,
    "prison_rate": 0.8125,
    "expected": 0.708819826007326,
    "median_prison_months": 24.0
+  },
+  {
+   "offense": "Criminal Damage to Property",
+   "cases": 16,
+   "prison_rate": 0.4375,
+   "expected": 0.3917567026810724,
+   "median_prison_months": 18.0
   },
   {
    "offense": "Identity Theft",

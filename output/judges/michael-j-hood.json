@@ -6,27 +6,27 @@
  "main_courthouse": "Skokie Courthouse",
  "prison_rate": 0.5375118708452041,
  "prison_rate_cmp": 0.5316205533596838,
- "expected_prison_rate": 0.5066073378084324,
- "prison_se": 0.013461367138900452,
+ "expected_prison_rate": 0.506607337808433,
+ "prison_se": 0.01346136713890045,
  "cmp_cases": 1012,
  "median_prison_months": 36.0,
- "length_ratio": 1.019313889328144,
+ "length_ratio": 1.0193138893281437,
  "length_cases": 527,
  "trial_share": 0.030389363722697058,
  "specialty_court_share": 0.03802281368821293,
- "prison_diff_pp": 2.5013215551251466,
+ "prison_diff_pp": 2.50132155512508,
  "prison_diff_ci95_pp": 2.6384279592244884,
  "n_black": 492.0,
  "n_white": 177.0,
  "n_hispanic": 313.0,
  "black_white_gap_pp": 12.986086086360638,
- "hispanic_white_gap_pp": 7.478184074081708,
+ "hispanic_white_gap_pp": 7.478184074081705,
  "bench_decisions": 16.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
  "slug": "michael-j-hood",
  "published": true,
- "black_white_gap_vs_typical_pp": -0.0764146599516966,
+ "black_white_gap_vs_typical_pp": -0.07641465995171437,
  "by_year": [
   {
    "year": 2015,
@@ -38,7 +38,7 @@
    "year": 2016,
    "cases": 10,
    "prison_rate": 0.2,
-   "expected": 0.36934453503204795
+   "expected": 0.3693445350320479
   },
   {
    "year": 2017,
@@ -50,19 +50,19 @@
    "year": 2018,
    "cases": 134,
    "prison_rate": 0.417910447761194,
-   "expected": 0.4911717612872632
+   "expected": 0.49117176128726336
   },
   {
    "year": 2019,
    "cases": 88,
    "prison_rate": 0.3068181818181818,
-   "expected": 0.46429233981527257
+   "expected": 0.4642923398152727
   },
   {
    "year": 2020,
    "cases": 20,
    "prison_rate": 0.75,
-   "expected": 0.5571893661985239
+   "expected": 0.557189366198524
   },
   {
    "year": 2021,
@@ -74,13 +74,13 @@
    "year": 2022,
    "cases": 219,
    "prison_rate": 0.5981735159817352,
-   "expected": 0.5773266252422392
+   "expected": 0.5773266252422399
   },
   {
    "year": 2023,
    "cases": 248,
    "prison_rate": 0.5887096774193549,
-   "expected": 0.44383546271628155
+   "expected": 0.4438354627162815
   },
   {
    "year": 2024,
@@ -94,35 +94,35 @@
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 233,
    "prison_rate": 0.6351931330472103,
-   "expected": 0.5571721879859013,
+   "expected": 0.5571721879859007,
    "median_prison_months": 24.0
   },
   {
    "offense": "Burglary",
    "cases": 119,
    "prison_rate": 0.6890756302521008,
-   "expected": 0.5127185412708963,
+   "expected": 0.5127185412708966,
    "median_prison_months": 48.0
   },
   {
    "offense": "Narcotics",
    "cases": 118,
    "prison_rate": 0.3559322033898305,
-   "expected": 0.36398169246445256,
+   "expected": 0.36398169246445267,
    "median_prison_months": 24.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 106,
    "prison_rate": 0.3018867924528302,
-   "expected": 0.29438894339594557,
+   "expected": 0.2943889433959457,
    "median_prison_months": 24.0
   },
   {
    "offense": "Aggravated Battery Police Officer",
    "cases": 66,
    "prison_rate": 0.48484848484848486,
-   "expected": 0.38912409350256927,
+   "expected": 0.3891240935025693,
    "median_prison_months": 36.0
   },
   {
@@ -136,7 +136,7 @@
    "offense": "Identity Theft",
    "cases": 36,
    "prison_rate": 0.3333333333333333,
-   "expected": 0.4510351966873706,
+   "expected": 0.4510351966873707,
    "median_prison_months": 24.0
   },
   {
@@ -157,14 +157,14 @@
    "offense": "Theft",
    "cases": 29,
    "prison_rate": 0.3793103448275862,
-   "expected": 0.4148530849289862,
+   "expected": 0.41485308492898626,
    "median_prison_months": 48.0
   },
   {
    "offense": "Robbery",
    "cases": 25,
    "prison_rate": 0.68,
-   "expected": 0.7225325917806735,
+   "expected": 0.7225325917806736,
    "median_prison_months": 48.0
   },
   {
@@ -185,14 +185,14 @@
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 22,
    "prison_rate": 0.6363636363636364,
-   "expected": 0.5940959678984735,
+   "expected": 0.5940959678984733,
    "median_prison_months": 12.0
   },
   {
    "offense": "Escape - Failure to Return",
    "cases": 17,
    "prison_rate": 1.0,
-   "expected": 0.7279014844804317,
+   "expected": 0.7279014844804318,
    "median_prison_months": 24.0
   }
  ]

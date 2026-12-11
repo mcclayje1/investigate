@@ -6,39 +6,39 @@
  "main_courthouse": "Rolling Meadows Courthouse",
  "prison_rate": 0.49563046192259674,
  "prison_rate_cmp": 0.48157894736842105,
- "expected_prison_rate": 0.3935116046391113,
- "prison_se": 0.015446230126827462,
+ "expected_prison_rate": 0.3935116046391115,
+ "prison_se": 0.015446230126827455,
  "cmp_cases": 760,
  "median_prison_months": 36.0,
- "length_ratio": 1.054522910711025,
+ "length_ratio": 1.0545229107110248,
  "length_cases": 353,
  "trial_share": 0.012484394506866416,
  "specialty_court_share": 0.008838383838383838,
- "prison_diff_pp": 8.806734272930978,
- "prison_diff_ci95_pp": 3.0274611048581828,
+ "prison_diff_pp": 8.806734272930955,
+ "prison_diff_ci95_pp": 3.0274611048581814,
  "n_black": 128.0,
  "n_white": 335.0,
  "n_hispanic": 267.0,
- "black_white_gap_pp": 17.249981160380887,
- "hispanic_white_gap_pp": 0.41759986104631663,
+ "black_white_gap_pp": 17.24998116038089,
+ "hispanic_white_gap_pp": 0.41759986104631247,
  "bench_decisions": 5.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
  "slug": "ellen-mandeltort",
  "published": true,
- "black_white_gap_vs_typical_pp": 4.187480414068553,
+ "black_white_gap_vs_typical_pp": 4.187480414068538,
  "by_year": [
   {
    "year": 2011,
    "cases": 39,
    "prison_rate": 0.6153846153846154,
-   "expected": 0.4977199666662224
+   "expected": 0.4977199666662223
   },
   {
    "year": 2012,
    "cases": 356,
    "prison_rate": 0.4747191011235955,
-   "expected": 0.4002183258881474
+   "expected": 0.4002183258881473
   },
   {
    "year": 2013,
@@ -50,7 +50,7 @@
    "year": 2014,
    "cases": 9,
    "prison_rate": 0.4444444444444444,
-   "expected": 0.39847516922424436
+   "expected": 0.3984751692242444
   },
   {
    "year": 2015,
@@ -68,7 +68,7 @@
    "year": 2018,
    "cases": 7,
    "prison_rate": 0.7142857142857143,
-   "expected": 0.4037923637923638
+   "expected": 0.4037923637923639
   },
   {
    "year": 2019,
@@ -100,42 +100,42 @@
    "offense": "Aggravated DUI",
    "cases": 157,
    "prison_rate": 0.4267515923566879,
-   "expected": 0.26107616154312485,
+   "expected": 0.2610761615431249,
    "median_prison_months": 24.0
   },
   {
    "offense": "Narcotics",
    "cases": 94,
    "prison_rate": 0.2765957446808511,
-   "expected": 0.21855035173360404,
+   "expected": 0.21855035173360396,
    "median_prison_months": 27.0
   },
   {
    "offense": "Retail Theft",
    "cases": 83,
    "prison_rate": 0.6506024096385542,
-   "expected": 0.40233371663672823,
+   "expected": 0.4023337166367284,
    "median_prison_months": 24.0
   },
   {
    "offense": "Burglary",
    "cases": 79,
    "prison_rate": 0.34177215189873417,
-   "expected": 0.5108532929468432,
+   "expected": 0.5108532929468431,
    "median_prison_months": 60.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 73,
    "prison_rate": 0.589041095890411,
-   "expected": 0.42080709623531015,
+   "expected": 0.4208070962353102,
    "median_prison_months": 12.0
   },
   {
    "offense": "Residential Burglary",
    "cases": 70,
    "prison_rate": 0.6285714285714286,
-   "expected": 0.5677029025326241,
+   "expected": 0.5677029025326239,
    "median_prison_months": 72.0
   },
   {
@@ -149,7 +149,7 @@
    "offense": "Theft",
    "cases": 31,
    "prison_rate": 0.45161290322580644,
-   "expected": 0.4228041641104658,
+   "expected": 0.4228041641104659,
    "median_prison_months": 24.0
   },
   {
@@ -177,7 +177,7 @@
    "offense": "Other Offense",
    "cases": 12,
    "prison_rate": 0.25,
-   "expected": 0.16000000000000006,
+   "expected": 0.16,
    "median_prison_months": 36.0
   },
   {

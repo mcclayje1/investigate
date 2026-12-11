@@ -1,0 +1,25 @@
+---
+import Base from "../layouts/Base.astro";
+import PeerStrip from "../components/PeerStrip.astro";
+import JudgeTable from "../components/JudgeTable.astro";
+import { publishedJudges } from "../lib/data";
+import { num } from "../lib/format";
+const judges = publishedJudges();
+const total = judges.reduce((s, j) => s + j.cases, 0);
+---
+<Base title="Cook County Judge Tracker" description={`How often each Cook County felony judge sentences defendants to prison, compared with other judges handling the same charges. Based on ${num(total)} felony sentences, 2011–2024.`}>
+  <h1>Cook County felony judges, by the numbers</h1>
+  <p class="muted lede">How often does each judge send people to prison, compared with other judges hearing the same kinds of cases? These figures cover {num(total)} felony sentences handed down by {judges.length} Circuit Court of Cook County judges from 2011 to 2024.</p>
+
+  <section class="card">
+    <h3>Prison sentences compared with peers</h3>
+    <PeerStrip judges={judges} />
+  </section>
+
+  <h2>All judges</h2>
+  <JudgeTable judges={judges} />
+  <p class="callout">“vs. peers” compares a judge's prison rate with what other judges at the same courthouse imposed for the same charges, felony class and year. A filled dot means the judge sent people to prison more often than peers, a hollow dot less often, and a gray dot that the difference is within the margin of error. <a href="/methodology/">Read the methodology</a>.</p>
+</Base>
+<style>
+  .lede { font-size: 1.0625rem; max-width: 720px; margin-bottom: 24px; }
+</style>

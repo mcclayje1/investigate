@@ -6,69 +6,69 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.6433439345751931,
  "prison_rate_cmp": 0.6429548563611491,
- "expected_prison_rate": 0.5953162663569197,
- "prison_se": 0.009597485279011171,
+ "expected_prison_rate": 0.5953162663569189,
+ "prison_se": 0.00959748527901116,
  "cmp_cases": 2193,
  "median_prison_months": 30.0,
- "length_ratio": 0.9925984643367753,
+ "length_ratio": 0.9925984643367767,
  "length_cases": 1408,
  "trial_share": 0.03498409813721036,
  "specialty_court_share": 0.006818181818181818,
- "prison_diff_pp": 4.7638590004229435,
- "prison_diff_ci95_pp": 1.8811071146861895,
+ "prison_diff_pp": 4.763859000423021,
+ "prison_diff_ci95_pp": 1.8811071146861875,
  "n_black": 1663.0,
  "n_white": 136.0,
  "n_hispanic": 383.0,
- "black_white_gap_pp": 11.644252379525579,
- "hispanic_white_gap_pp": -0.8439841304430595,
+ "black_white_gap_pp": 11.6442523795256,
+ "hispanic_white_gap_pp": -0.8439841304430582,
  "bench_decisions": 231.0,
  "bench_acquittal_rate": 0.70995670995671,
  "expected_bench_acquittal_rate": 0.6061343545644013,
  "slug": "william-g-lacy",
  "published": true,
- "black_white_gap_vs_typical_pp": -1.4182483667867558,
+ "black_white_gap_vs_typical_pp": -1.4182483667867523,
  "by_year": [
   {
    "year": 2011,
    "cases": 291,
    "prison_rate": 0.6494845360824743,
-   "expected": 0.5801946568994211
+   "expected": 0.5801946568994207
   },
   {
    "year": 2012,
    "cases": 330,
    "prison_rate": 0.6696969696969697,
-   "expected": 0.5827321089701556
+   "expected": 0.5827321089701553
   },
   {
    "year": 2013,
    "cases": 400,
    "prison_rate": 0.68,
-   "expected": 0.6108166163362909
+   "expected": 0.6108166163362905
   },
   {
    "year": 2014,
    "cases": 367,
    "prison_rate": 0.6485013623978202,
-   "expected": 0.5932559902764799
+   "expected": 0.5932559902764808
   },
   {
    "year": 2015,
    "cases": 300,
    "prison_rate": 0.62,
-   "expected": 0.5791426736174895
+   "expected": 0.5791426736174894
   },
   {
    "year": 2016,
    "cases": 235,
    "prison_rate": 0.5957446808510638,
-   "expected": 0.5842700058607653
+   "expected": 0.5842700058607652
   },
   {
    "year": 2017,
    "cases": 203,
    "prison_rate": 0.6798029556650246,
-   "expected": 0.6393778667949295
+   "expected": 0.639377866794929
   },
   {
    "year": 2018,
@@ -80,7 +80,7 @@
    "year": 2023,
    "cases": 1,
    "prison_rate": 1.0,
-   "expected": NaN
+   "expected": null
   }
  ],
  "by_offense": [
@@ -88,28 +88,28 @@
    "offense": "Narcotics",
    "cases": 673,
    "prison_rate": 0.6181277860326895,
-   "expected": 0.5402621189971516,
+   "expected": 0.5402621189971506,
    "median_prison_months": 24.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 231,
    "prison_rate": 0.7748917748917749,
-   "expected": 0.8115675712232084,
+   "expected": 0.8115675712232082,
    "median_prison_months": 36.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 195,
    "prison_rate": 0.4358974358974359,
-   "expected": 0.3013896373614941,
+   "expected": 0.3013896373614944,
    "median_prison_months": 12.0
   },
   {
    "offense": "Burglary",
    "cases": 125,
    "prison_rate": 0.568,
-   "expected": 0.6304574101737589,
+   "expected": 0.6304574101737596,
    "median_prison_months": 60.0
   },
   {
@@ -123,7 +123,7 @@
    "offense": "Retail Theft",
    "cases": 92,
    "prison_rate": 0.8260869565217391,
-   "expected": 0.6083551064188736,
+   "expected": 0.6083551064188739,
    "median_prison_months": 18.0
   },
   {
@@ -137,7 +137,7 @@
    "offense": "Robbery",
    "cases": 63,
    "prison_rate": 0.42857142857142855,
-   "expected": 0.5551129230330251,
+   "expected": 0.555112923033025,
    "median_prison_months": 60.0
   },
   {
@@ -151,35 +151,35 @@
    "offense": "Escape - Failure to Return",
    "cases": 61,
    "prison_rate": 0.7540983606557377,
-   "expected": 0.6771046493389858,
+   "expected": 0.677104649338986,
    "median_prison_months": 24.0
   },
   {
    "offense": "Residential Burglary",
    "cases": 59,
    "prison_rate": 0.7627118644067796,
-   "expected": 0.6523901344139431,
+   "expected": 0.652390134413943,
    "median_prison_months": 72.0
   },
   {
    "offense": "Armed Robbery",
    "cases": 53,
    "prison_rate": 0.8301886792452831,
-   "expected": 0.9037563657288756,
+   "expected": 0.903756365728876,
    "median_prison_months": 90.0
   },
   {
    "offense": "Theft",
    "cases": 50,
    "prison_rate": 0.5,
-   "expected": 0.49267095710988346,
+   "expected": 0.4926709571098835,
    "median_prison_months": 24.0
   },
   {
    "offense": "Aggravated Battery Police Officer",
    "cases": 46,
    "prison_rate": 0.6086956521739131,
-   "expected": 0.5722462625927399,
+   "expected": 0.5722462625927396,
    "median_prison_months": 36.0
   },
   {

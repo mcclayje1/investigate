@@ -6,39 +6,39 @@
  "main_courthouse": "Rolling Meadows Courthouse",
  "prison_rate": 0.5004081632653061,
  "prison_rate_cmp": 0.49530315969257044,
- "expected_prison_rate": 0.4040786380103839,
- "prison_se": 0.012112149701116588,
+ "expected_prison_rate": 0.4040786380103841,
+ "prison_se": 0.012112149701116586,
  "cmp_cases": 1171,
  "median_prison_months": 36.0,
  "length_ratio": 1.0117262637152975,
  "length_cases": 554,
  "trial_share": 0.011428571428571429,
  "specialty_court_share": 0.0016835016835016834,
- "prison_diff_pp": 9.122452168218654,
- "prison_diff_ci95_pp": 2.373981341418851,
+ "prison_diff_pp": 9.122452168218636,
+ "prison_diff_ci95_pp": 2.3739813414188506,
  "n_black": 235.0,
  "n_white": 543.0,
  "n_hispanic": 368.0,
  "black_white_gap_pp": 9.874317484382713,
- "hispanic_white_gap_pp": 8.36272382691796,
+ "hispanic_white_gap_pp": 8.362723826917957,
  "bench_decisions": 22.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
  "slug": "thomas-p-fecarotta",
  "published": true,
- "black_white_gap_vs_typical_pp": -3.1881832619296215,
+ "black_white_gap_vs_typical_pp": -3.1881832619296393,
  "by_year": [
   {
    "year": 2011,
    "cases": 248,
    "prison_rate": 0.5403225806451613,
-   "expected": 0.46201476119737955
+   "expected": 0.4620147611973793
   },
   {
    "year": 2012,
    "cases": 12,
    "prison_rate": 0.08333333333333333,
-   "expected": 0.3399607482213672
+   "expected": 0.3399607482213673
   },
   {
    "year": 2013,
@@ -50,13 +50,13 @@
    "year": 2014,
    "cases": 522,
    "prison_rate": 0.46360153256704983,
-   "expected": 0.385883220530416
+   "expected": 0.38588322053041624
   },
   {
    "year": 2015,
    "cases": 411,
    "prison_rate": 0.5206812652068127,
-   "expected": 0.3865878340782949
+   "expected": 0.386587834078295
   }
  ],
  "by_offense": [
@@ -64,49 +64,49 @@
    "offense": "Aggravated DUI",
    "cases": 221,
    "prison_rate": 0.4751131221719457,
-   "expected": 0.2823355746094794,
+   "expected": 0.28233557460947956,
    "median_prison_months": 36.0
   },
   {
    "offense": "Narcotics",
    "cases": 214,
    "prison_rate": 0.35046728971962615,
-   "expected": 0.36984437448698865,
+   "expected": 0.3698443744869892,
    "median_prison_months": 60.0
   },
   {
    "offense": "Retail Theft",
    "cases": 131,
    "prison_rate": 0.4580152671755725,
-   "expected": 0.41602132808665276,
+   "expected": 0.4160213280866522,
    "median_prison_months": 24.0
   },
   {
    "offense": "Burglary",
    "cases": 103,
    "prison_rate": 0.4563106796116505,
-   "expected": 0.38164104703528995,
+   "expected": 0.3816410470352899,
    "median_prison_months": 48.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 86,
    "prison_rate": 0.686046511627907,
-   "expected": 0.36274047889151667,
+   "expected": 0.3627404788915165,
    "median_prison_months": 12.0
   },
   {
    "offense": "Residential Burglary",
    "cases": 86,
    "prison_rate": 0.7906976744186046,
-   "expected": 0.6592682270648369,
+   "expected": 0.659268227064837,
    "median_prison_months": 60.0
   },
   {
    "offense": "Theft",
    "cases": 73,
    "prison_rate": 0.3150684931506849,
-   "expected": 0.3864889899372656,
+   "expected": 0.3864889899372657,
    "median_prison_months": 36.0
   },
   {
@@ -134,7 +134,7 @@
    "offense": "Aggravated Battery Police Officer",
    "cases": 20,
    "prison_rate": 0.5,
-   "expected": 0.4083333333333332,
+   "expected": 0.4083333333333333,
    "median_prison_months": 36.0
   },
   {
@@ -148,7 +148,7 @@
    "offense": "Identity Theft",
    "cases": 17,
    "prison_rate": 0.47058823529411764,
-   "expected": 0.3055555555555556,
+   "expected": 0.3055555555555555,
    "median_prison_months": 30.0
   },
   {

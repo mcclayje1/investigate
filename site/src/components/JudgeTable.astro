@@ -1,0 +1,116 @@
+---
+import type { Judge } from "../lib/data";
+import { courthouse, prisonVerdict, DATA_END_YEAR, allCourthouses } from "../lib/data";
+import { pct, pp, num } from "../lib/format";
+interface Props { judges: Judge[]; controls?: boolean }
+const { judges, controls = true } = Astro.props;
+const rows = [...judges].sort((a, b) => a.judge.split(" ").at(-1)!.localeCompare(b.judge.split(" ").at(-1)!));
+---
+<div class="judge-table">
+  {controls && (
+    <div class="controls">
+      <input type="search" placeholder="Search judges by name" aria-label="Search judges by name" class="q" />
+      <select class="ch" aria-label="Filter by courthouse">
+        <option value="">All courthouses</option>
+        {allCourthouses().map((c) => <option value={c.slug}>{c.short}</option>)}
+      </select>
+      <label class="small"><input type="checkbox" class="recent" /> Sentencing in {DATA_END_YEAR} only</label>
+      <span class="count small muted"></span>
+    </div>
+  )}
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th><button data-k="name">Judge</button></th>
+          <th><button data-k="ch">Main courthouse</button></th>
+          <th class="n"><button data-k="cases">Felony sentences</button></th>
+          <th class="n"><button data-k="last">Years</button></th>
+          <th class="n"><button data-k="prison">To prison</button></th>
+          <th class="n"><button data-k="diff">vs. peers</button></th>
+          <th class="n"><button data-k="acq">Bench-trial acquittals</button></th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((j) => {
+          const c = courthouse(j.main_courthouse);
+          const v = prisonVerdict(j);
+          return (
+            <tr data-name={j.judge.toLowerCase()} data-ch={c?.slug ?? ""} data-cases={j.cases} data-last={j.last_year}
+                data-prison={j.prison_rate} data-diff={j.prison_diff_pp ?? ""} data-acq={j.bench_acquittal_rate ?? ""}>
+              <td><a href={`/judges/${j.slug}/`}>{j.judge}</a></td>
+              <td class="muted">{c?.short ?? "—"}</td>
+              <td class="n">{num(j.cases)}</td>
+              <td class="n muted">{j.first_year}–{j.last_year}</td>
+              <td class="n">{pct(j.prison_rate)}</td>
+              <td class="n"><span class={`pill ${v.tone}`} title={v.label}>{pp(j.prison_diff_pp)}</span></td>
+              <td class="n">{pct(j.bench_acquittal_rate)}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<style>
+  .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 12px; }
+  .controls input[type="search"], .controls select { font: inherit; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-1); color: var(--text-primary); }
+  .controls input[type="search"] { flex: 1 1 260px; }
+  th button { all: unset; cursor: pointer; }
+  th button:hover, th button:focus-visible { color: var(--text-primary); text-decoration: underline; }
+  th button[aria-sort="ascending"]::after { content: " ↑"; }
+  th button[aria-sort="descending"]::after { content: " ↓"; }
+  tbody tr:hover { background: var(--accent-wash); }
+</style>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>(".judge-table")) {
+    const tbody = root.querySelector("tbody")!;
+    const rows = [...tbody.querySelectorAll<HTMLTableRowElement>("tr")];
+    const q = root.querySelector<HTMLInputElement>(".q");
+    const ch = root.querySelector<HTMLSelectElement>(".ch");
+    const recent = root.querySelector<HTMLInputElement>(".recent");
+    const count = root.querySelector<HTMLElement>(".count");
+    const maxYear = Math.max(...rows.map((r) => +r.dataset.last!));
+    const apply = () => {
+      const term = (q?.value ?? "").trim().toLowerCase();
+      let shown = 0;
+      for (const r of rows) {
+        const ok = (!term || r.dataset.name!.includes(term)) && (!ch?.value || r.dataset.ch === ch.value)
+          && (!recent?.checked || +r.dataset.last! >= maxYear);
+        r.hidden = !ok;
+        if (ok) shown++;
+      }
+      if (count) count.textContent = `${shown} judges`;
+    };
+    [q, ch, recent].forEach((c) => c?.addEventListener("input", apply));
+    apply();
+    let sortKey = "", dir = 1;
+    for (const b of root.querySelectorAll<HTMLButtonElement>("th button")) {
+      b.addEventListener("click", () => {
+        const k = b.dataset.k!;
+        dir = sortKey === k ? -dir : k === "name" || k === "ch" ? 1 : -1;
+        sortKey = k;
+        root.querySelectorAll("th button").forEach((x) => x.removeAttribute("aria-sort"));
+        b.setAttribute("aria-sort", dir > 0 ? "ascending" : "descending");
+        const val = (r: HTMLTableRowElement) => {
+          const v = r.dataset[k]!;
+          if (k === "name") return v.split(" ").at(-1)!;
+          if (k === "ch") return v;
+          return v === "" ? NaN : +v;
+        };
+        rows.sort((a, c) => {
+          const x = val(a), y = val(c);
+          if (typeof x === "number" && typeof y === "number") {
+            if (isNaN(x)) return 1;
+            if (isNaN(y)) return -1;
+            return (x - y) * dir;
+          }
+          return String(x).localeCompare(String(y)) * dir;
+        });
+        tbody.append(...rows);
+      });
+    }
+  }
+</script>

@@ -1,0 +1,84 @@
+import fs from "node:fs";
+import path from "node:path";
+
+// The analysis pipeline (../pipeline/build.py) writes here.
+const OUTPUT = path.resolve(process.cwd(), "..", "output");
+
+export interface Judge {
+  judge: string;
+  slug: string;
+  cases: number;
+  first_year: number;
+  last_year: number;
+  main_courthouse: string | null;
+  prison_rate: number;
+  expected_prison_rate: number | null;
+  prison_diff_pp: number | null;
+  prison_diff_ci95_pp: number | null;
+  cmp_cases: number;
+  median_prison_months: number | null;
+  length_ratio: number | null;
+  length_cases: number;
+  trial_share: number;
+  specialty_court_share: number;
+  n_black: number | null;
+  n_white: number | null;
+  n_hispanic: number | null;
+  black_white_gap_pp: number | null;
+  black_white_gap_vs_typical_pp: number | null;
+  bench_decisions: number | null;
+  bench_acquittal_rate: number | null;
+  expected_bench_acquittal_rate: number | null;
+  published: boolean;
+}
+
+export interface YearRow { year: number; cases: number; prison_rate: number; expected: number | null }
+export interface OffenseRow { offense: string; cases: number; prison_rate: number; expected: number | null; median_prison_months: number | null }
+export interface JudgeDetail extends Judge { by_year: YearRow[]; by_offense: OffenseRow[] }
+
+let cache: Judge[] | null = null;
+
+export function allJudges(): Judge[] {
+  cache ??= JSON.parse(fs.readFileSync(path.join(OUTPUT, "judges.json"), "utf8"));
+  return cache!;
+}
+
+export function publishedJudges(): Judge[] {
+  return allJudges().filter((j) => j.published);
+}
+
+export function judgeDetail(slug: string): JudgeDetail {
+  return JSON.parse(fs.readFileSync(path.join(OUTPUT, "judges", `${slug}.json`), "utf8"));
+}
+
+/** Data ends in 2024; a judge with sentences that year is treated as recently active. */
+export const DATA_END_YEAR = 2024;
+
+export interface Courthouse { key: string; slug: string; name: string; short: string; address: string }
+
+const COURTHOUSES: Record<string, Omit<Courthouse, "key">> = {
+  "26TH Street": { slug: "leighton-criminal-court", name: "Leighton Criminal Court Building", short: "26th Street (Chicago)", address: "2650 S. California Ave., Chicago" },
+  "Skokie Courthouse": { slug: "skokie", name: "Skokie Courthouse (2nd District)", short: "Skokie", address: "5600 Old Orchard Rd., Skokie" },
+  "Rolling Meadows Courthouse": { slug: "rolling-meadows", name: "Rolling Meadows Courthouse (3rd District)", short: "Rolling Meadows", address: "2121 Euclid Ave., Rolling Meadows" },
+  "Maywood Courthouse": { slug: "maywood", name: "Maywood Courthouse (4th District)", short: "Maywood", address: "1500 Maybrook Dr., Maywood" },
+  "Bridgeview Courthouse": { slug: "bridgeview", name: "Bridgeview Courthouse (5th District)", short: "Bridgeview", address: "10220 S. 76th Ave., Bridgeview" },
+  "Markham Courthouse": { slug: "markham", name: "Markham Courthouse (6th District)", short: "Markham", address: "16501 S. Kedzie Pkwy., Markham" },
+};
+
+export function courthouse(key: string | null): Courthouse | null {
+  if (!key || !COURTHOUSES[key]) return null;
+  return { key, ...COURTHOUSES[key] };
+}
+
+export function allCourthouses(): Courthouse[] {
+  return Object.keys(COURTHOUSES).map((k) => courthouse(k)!);
+}
+
+/** Plain-language read of the peer comparison. Differences inside the margin of error are "in line". */
+export function prisonVerdict(j: Judge): { label: string; tone: "more" | "less" | "same" | "na" } {
+  if (j.prison_diff_pp == null || j.prison_diff_ci95_pp == null) return { label: "Not enough comparable cases", tone: "na" };
+  if (Math.abs(j.prison_diff_pp) <= j.prison_diff_ci95_pp) return { label: "In line with peers", tone: "same" };
+  return j.prison_diff_pp > 0
+    ? { label: "Prison more often than peers", tone: "more" }
+    : { label: "Prison less often than peers", tone: "less" };
+}

@@ -6,111 +6,111 @@
  "main_courthouse": "Maywood Courthouse",
  "prison_rate": 0.39323010442924017,
  "prison_rate_cmp": 0.3894696089818041,
- "expected_prison_rate": 0.40978250139492434,
- "prison_se": 0.008159209800908314,
+ "expected_prison_rate": 0.4097825013949246,
+ "prison_se": 0.008159209800908309,
  "cmp_cases": 2583,
  "median_prison_months": 24.0,
- "length_ratio": 0.8908997882583798,
+ "length_ratio": 0.8908997882583796,
  "length_cases": 947,
  "trial_share": 0.014404033129276198,
  "specialty_court_share": 0.011163125675189053,
- "prison_diff_pp": -2.031289241312023,
- "prison_diff_ci95_pp": 1.5992051209780294,
+ "prison_diff_pp": -2.031289241312051,
+ "prison_diff_ci95_pp": 1.5992051209780287,
  "n_black": 1132.0,
  "n_white": 546.0,
  "n_hispanic": 844.0,
- "black_white_gap_pp": 8.315320495757367,
- "hispanic_white_gap_pp": -4.994161724564382,
+ "black_white_gap_pp": 8.315320495757375,
+ "hispanic_white_gap_pp": -4.994161724564384,
  "bench_decisions": 215.0,
  "bench_acquittal_rate": 0.8186046511627907,
  "expected_bench_acquittal_rate": 0.6083515618042312,
  "slug": "geary-w-kull",
  "published": true,
- "black_white_gap_vs_typical_pp": -4.747180250554967,
+ "black_white_gap_vs_typical_pp": -4.747180250554978,
  "by_year": [
   {
    "year": 2011,
    "cases": 5,
    "prison_rate": 0.2,
-   "expected": 0.37083248902397836
+   "expected": 0.3708324890239784
   },
   {
    "year": 2012,
    "cases": 80,
    "prison_rate": 0.4375,
-   "expected": 0.40760023954888125
+   "expected": 0.40760023954888097
   },
   {
    "year": 2013,
    "cases": 197,
    "prison_rate": 0.4873096446700508,
-   "expected": 0.4733746801812273
+   "expected": 0.47337468018122814
   },
   {
    "year": 2014,
    "cases": 258,
    "prison_rate": 0.5658914728682171,
-   "expected": 0.4919826883678066
+   "expected": 0.49198268836780656
   },
   {
    "year": 2015,
    "cases": 348,
    "prison_rate": 0.33045977011494254,
-   "expected": 0.42527500397596585
+   "expected": 0.4252750039759659
   },
   {
    "year": 2016,
    "cases": 307,
    "prison_rate": 0.3713355048859935,
-   "expected": 0.4240999041637147
+   "expected": 0.42409990416371496
   },
   {
    "year": 2017,
    "cases": 316,
    "prison_rate": 0.49683544303797467,
-   "expected": 0.5412198538115434
+   "expected": 0.5412198538115431
   },
   {
    "year": 2018,
    "cases": 245,
    "prison_rate": 0.4326530612244898,
-   "expected": 0.3963878336516662
+   "expected": 0.3963878336516665
   },
   {
    "year": 2019,
    "cases": 212,
    "prison_rate": 0.4811320754716981,
-   "expected": 0.44114762262420326
+   "expected": 0.44114762262420293
   },
   {
    "year": 2020,
    "cases": 94,
    "prison_rate": 0.39361702127659576,
-   "expected": 0.4510170940170941
+   "expected": 0.451017094017094
   },
   {
    "year": 2021,
    "cases": 181,
    "prison_rate": 0.35911602209944754,
-   "expected": 0.3696885291002938
+   "expected": 0.36968852910029376
   },
   {
    "year": 2022,
    "cases": 189,
    "prison_rate": 0.3333333333333333,
-   "expected": 0.2244398926458013
+   "expected": 0.22443989264580122
   },
   {
    "year": 2023,
    "cases": 204,
    "prison_rate": 0.1715686274509804,
-   "expected": 0.28324641805753714
+   "expected": 0.2832464180575371
   },
   {
    "year": 2024,
    "cases": 141,
    "prison_rate": 0.14184397163120568,
-   "expected": 0.2159985850430459
+   "expected": 0.21599858504304587
   }
  ],
  "by_offense": [
@@ -125,63 +125,63 @@
    "offense": "Aggravated DUI",
    "cases": 314,
    "prison_rate": 0.19745222929936307,
-   "expected": 0.23022074438678097,
+   "expected": 0.2302207443867811,
    "median_prison_months": 12.0
   },
   {
    "offense": "Burglary",
    "cases": 241,
    "prison_rate": 0.4315352697095436,
-   "expected": 0.44213779446577023,
+   "expected": 0.4421377944657705,
    "median_prison_months": 36.0
   },
   {
    "offense": "Narcotics",
    "cases": 233,
    "prison_rate": 0.3133047210300429,
-   "expected": 0.2941195246395166,
+   "expected": 0.29411952463951657,
    "median_prison_months": 36.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 221,
    "prison_rate": 0.38461538461538464,
-   "expected": 0.43511453222158175,
+   "expected": 0.4351145322215825,
    "median_prison_months": 12.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 217,
    "prison_rate": 0.45622119815668205,
-   "expected": 0.4775204330843856,
+   "expected": 0.4775204330843854,
    "median_prison_months": 36.0
   },
   {
    "offense": "Theft",
    "cases": 125,
    "prison_rate": 0.312,
-   "expected": 0.3478252801190862,
+   "expected": 0.34782528011908603,
    "median_prison_months": 24.0
   },
   {
    "offense": "Residential Burglary",
    "cases": 121,
    "prison_rate": 0.5371900826446281,
-   "expected": 0.61210450757542,
+   "expected": 0.6121045075754199,
    "median_prison_months": 72.0
   },
   {
    "offense": "Aggravated Battery",
    "cases": 99,
    "prison_rate": 0.23232323232323232,
-   "expected": 0.27125574255676294,
+   "expected": 0.271255742556763,
    "median_prison_months": 24.0
   },
   {
    "offense": "Aggravated Battery Police Officer",
    "cases": 87,
    "prison_rate": 0.1839080459770115,
-   "expected": 0.29818965238068545,
+   "expected": 0.29818965238068557,
    "median_prison_months": 36.0
   },
   {
@@ -202,7 +202,7 @@
    "offense": "Sex Crimes",
    "cases": 61,
    "prison_rate": 0.5573770491803278,
-   "expected": 0.5711538461538461,
+   "expected": 0.5711538461538462,
    "median_prison_months": 72.0
   },
   {

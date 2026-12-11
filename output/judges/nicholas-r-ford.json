@@ -6,63 +6,63 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.5688020683711578,
  "prison_rate_cmp": 0.5683723619543221,
- "expected_prison_rate": 0.600816194773064,
- "prison_se": 0.007565474036020038,
+ "expected_prison_rate": 0.6008161947730589,
+ "prison_se": 0.007565474036020011,
  "cmp_cases": 3459,
  "median_prison_months": 36.0,
- "length_ratio": 1.0115287318059314,
+ "length_ratio": 1.0115287318059327,
  "length_cases": 1953,
  "trial_share": 0.033611031312841134,
  "specialty_court_share": 0.007181844297615628,
- "prison_diff_pp": -3.244383281874197,
- "prison_diff_ci95_pp": 1.4828329110599274,
+ "prison_diff_pp": -3.244383281873686,
+ "prison_diff_ci95_pp": 1.482832911059922,
  "n_black": 2573.0,
  "n_white": 265.0,
  "n_hispanic": 603.0,
- "black_white_gap_pp": 17.876379315077827,
- "hispanic_white_gap_pp": 2.071466625834822,
+ "black_white_gap_pp": 17.876379315077802,
+ "hispanic_white_gap_pp": 2.071466625834828,
  "bench_decisions": 449.0,
  "bench_acquittal_rate": 0.7861915367483296,
- "expected_bench_acquittal_rate": 0.6409552633303842,
+ "expected_bench_acquittal_rate": 0.6409552633303844,
  "slug": "nicholas-r-ford",
  "published": true,
- "black_white_gap_vs_typical_pp": 4.813878568765492,
+ "black_white_gap_vs_typical_pp": 4.81387856876545,
  "by_year": [
   {
    "year": 2011,
    "cases": 454,
    "prison_rate": 0.5881057268722467,
-   "expected": 0.5927729511370512
+   "expected": 0.5927729511370513
   },
   {
    "year": 2012,
    "cases": 653,
    "prison_rate": 0.5068912710566615,
-   "expected": 0.5998379959813757
+   "expected": 0.5998379959813755
   },
   {
    "year": 2013,
    "cases": 586,
    "prison_rate": 0.5409556313993175,
-   "expected": 0.6401775061376046
+   "expected": 0.6401775061376042
   },
   {
    "year": 2014,
    "cases": 454,
    "prison_rate": 0.5726872246696035,
-   "expected": 0.575521618729996
+   "expected": 0.5755216187299947
   },
   {
    "year": 2015,
    "cases": 402,
    "prison_rate": 0.5497512437810945,
-   "expected": 0.5779400839440219
+   "expected": 0.5779400839440217
   },
   {
    "year": 2016,
    "cases": 280,
    "prison_rate": 0.6,
-   "expected": 0.5768398383246875
+   "expected": 0.5768398383246871
   },
   {
    "year": 2017,
@@ -80,7 +80,7 @@
    "year": 2019,
    "cases": 88,
    "prison_rate": 0.7045454545454546,
-   "expected": 0.6520007983183843
+   "expected": 0.6520007983183844
   }
  ],
  "by_offense": [
@@ -88,28 +88,28 @@
    "offense": "Narcotics",
    "cases": 959,
    "prison_rate": 0.4848800834202294,
-   "expected": 0.5293835295384359,
+   "expected": 0.5293835295384336,
    "median_prison_months": 36.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 392,
    "prison_rate": 0.8443877551020408,
-   "expected": 0.801082272482508,
+   "expected": 0.8010822724825081,
    "median_prison_months": 36.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 228,
    "prison_rate": 0.2850877192982456,
-   "expected": 0.30892675650955065,
+   "expected": 0.30892675650955076,
    "median_prison_months": 18.0
   },
   {
    "offense": "Burglary",
    "cases": 191,
    "prison_rate": 0.5706806282722513,
-   "expected": 0.6196088826261412,
+   "expected": 0.6196088826261408,
    "median_prison_months": 60.0
   },
   {
@@ -123,7 +123,7 @@
    "offense": "Residential Burglary",
    "cases": 136,
    "prison_rate": 0.5808823529411765,
-   "expected": 0.6710032607690747,
+   "expected": 0.6710032607690742,
    "median_prison_months": 48.0
   },
   {
@@ -137,22 +137,15 @@
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 130,
    "prison_rate": 0.6307692307692307,
-   "expected": 0.6186667994395924,
+   "expected": 0.6186667994395925,
    "median_prison_months": 12.0
   },
   {
    "offense": "Robbery",
    "cases": 121,
    "prison_rate": 0.5619834710743802,
-   "expected": 0.6084158210468623,
+   "expected": 0.6084158210468621,
    "median_prison_months": 60.0
-  },
-  {
-   "offense": "Theft",
-   "cases": 114,
-   "prison_rate": 0.38596491228070173,
-   "expected": 0.4445095537759014,
-   "median_prison_months": 24.0
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",
@@ -162,10 +155,17 @@
    "median_prison_months": 39.0
   },
   {
+   "offense": "Theft",
+   "cases": 114,
+   "prison_rate": 0.38596491228070173,
+   "expected": 0.44450955377590123,
+   "median_prison_months": 24.0
+  },
+  {
    "offense": "Identity Theft",
    "cases": 99,
    "prison_rate": 0.2828282828282828,
-   "expected": 0.4137518078923993,
+   "expected": 0.41375180789239935,
    "median_prison_months": 39.0
   },
   {
@@ -186,7 +186,7 @@
    "offense": "Aggravated Battery",
    "cases": 64,
    "prison_rate": 0.4375,
-   "expected": 0.5415410871822814,
+   "expected": 0.5415410871822816,
    "median_prison_months": 30.0
   }
  ]

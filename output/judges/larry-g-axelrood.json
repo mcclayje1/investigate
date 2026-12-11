@@ -6,33 +6,33 @@
  "main_courthouse": "Skokie Courthouse",
  "prison_rate": 0.5089567966280295,
  "prison_rate_cmp": 0.5069667738478028,
- "expected_prison_rate": 0.5574528813709202,
- "prison_se": 0.0138821723751015,
+ "expected_prison_rate": 0.5574528813709199,
+ "prison_se": 0.013882172375101491,
  "cmp_cases": 933,
  "median_prison_months": 36.0,
- "length_ratio": 0.9392843471220146,
+ "length_ratio": 0.9392843471220145,
  "length_cases": 470,
  "trial_share": 0.01791359325605901,
  "specialty_court_share": 0.0547945205479452,
- "prison_diff_pp": -5.048610752311744,
- "prison_diff_ci95_pp": 2.720905785519894,
+ "prison_diff_pp": -5.048610752311711,
+ "prison_diff_ci95_pp": 2.7209057855198924,
  "n_black": 440.0,
  "n_white": 169.0,
  "n_hispanic": 316.0,
- "black_white_gap_pp": 20.273892027101994,
- "hispanic_white_gap_pp": 11.357225983027599,
+ "black_white_gap_pp": 20.273892027101983,
+ "hispanic_white_gap_pp": 11.357225983027593,
  "bench_decisions": 14.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
  "slug": "larry-g-axelrood",
  "published": true,
- "black_white_gap_vs_typical_pp": 7.211391280789659,
+ "black_white_gap_vs_typical_pp": 7.2113912807896305,
  "by_year": [
   {
    "year": 2011,
    "cases": 159,
    "prison_rate": 0.4716981132075472,
-   "expected": 0.5686365600375741
+   "expected": 0.5686365600375742
   },
   {
    "year": 2012,
@@ -44,13 +44,13 @@
    "year": 2013,
    "cases": 443,
    "prison_rate": 0.5417607223476298,
-   "expected": 0.5653441659571087
+   "expected": 0.5653441659571086
   },
   {
    "year": 2014,
    "cases": 195,
    "prison_rate": 0.5076923076923077,
-   "expected": 0.5222591670688097
+   "expected": 0.5222591670688096
   }
  ],
  "by_offense": [
@@ -65,21 +65,21 @@
    "offense": "Aggravated DUI",
    "cases": 143,
    "prison_rate": 0.13286713286713286,
-   "expected": 0.1979942675586372,
+   "expected": 0.197994267558637,
    "median_prison_months": 12.0
   },
   {
    "offense": "Narcotics",
    "cases": 131,
    "prison_rate": 0.5038167938931297,
-   "expected": 0.4786727840787266,
+   "expected": 0.47867278407872654,
    "median_prison_months": 15.0
   },
   {
    "offense": "Burglary",
    "cases": 83,
    "prison_rate": 0.6385542168674698,
-   "expected": 0.609691909188699,
+   "expected": 0.6096919091886988,
    "median_prison_months": 60.0
   },
   {
@@ -93,7 +93,7 @@
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 47,
    "prison_rate": 0.6808510638297872,
-   "expected": 0.5434150660278365,
+   "expected": 0.5434150660278364,
    "median_prison_months": 12.0
   },
   {
@@ -107,21 +107,21 @@
    "offense": "Theft",
    "cases": 35,
    "prison_rate": 0.5142857142857142,
-   "expected": 0.5055106731074224,
+   "expected": 0.5055106731074223,
    "median_prison_months": 30.0
   },
   {
    "offense": "Residential Burglary",
    "cases": 35,
    "prison_rate": 0.6285714285714286,
-   "expected": 0.7386458745447059,
+   "expected": 0.7386458745447056,
    "median_prison_months": 72.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 34,
    "prison_rate": 0.9117647058823529,
-   "expected": 0.8399802019428151,
+   "expected": 0.8399802019428153,
    "median_prison_months": 36.0
   },
   {
@@ -135,7 +135,7 @@
    "offense": "Aggravated Battery Police Officer",
    "cases": 28,
    "prison_rate": 0.2857142857142857,
-   "expected": 0.47971567856542013,
+   "expected": 0.4797156785654201,
    "median_prison_months": 36.0
   },
   {
@@ -146,18 +146,18 @@
    "median_prison_months": 36.0
   },
   {
-   "offense": "Forgery",
-   "cases": 16,
-   "prison_rate": 0.0,
-   "expected": 0.46444165737644005,
-   "median_prison_months": NaN
-  },
-  {
    "offense": "Identity Theft",
    "cases": 16,
    "prison_rate": 0.0625,
-   "expected": 0.38038277511961727,
+   "expected": 0.3803827751196172,
    "median_prison_months": 72.0
+  },
+  {
+   "offense": "Forgery",
+   "cases": 16,
+   "prison_rate": 0.0,
+   "expected": 0.46444165737643994,
+   "median_prison_months": null
   }
  ]
 }

@@ -7,26 +7,26 @@
  "prison_rate": 0.45185185185185184,
  "prison_rate_cmp": 0.45108005082592123,
  "expected_prison_rate": 0.4815510505540659,
- "prison_se": 0.01500896249250386,
+ "prison_se": 0.015008962492503856,
  "cmp_cases": 787,
  "median_prison_months": 48.0,
- "length_ratio": 0.9692784170051265,
+ "length_ratio": 0.9692784170051266,
  "length_cases": 335,
  "trial_share": 0.21481481481481482,
  "specialty_court_share": 0.03975155279503106,
  "prison_diff_pp": -3.0470999728144657,
- "prison_diff_ci95_pp": 2.9417566485307565,
+ "prison_diff_ci95_pp": 2.9417566485307556,
  "n_black": 622.0,
  "n_white": 95.0,
  "n_hispanic": 55.0,
- "black_white_gap_pp": 5.192160915268785,
- "hispanic_white_gap_pp": -10.498555359921367,
+ "black_white_gap_pp": 5.192160915268779,
+ "hispanic_white_gap_pp": -10.498555359921372,
  "bench_decisions": 44.0,
  "bench_acquittal_rate": 0.7272727272727273,
  "expected_bench_acquittal_rate": 0.6654889749503096,
  "slug": "allen-f-murphy",
  "published": true,
- "black_white_gap_vs_typical_pp": -7.87033983104355,
+ "black_white_gap_vs_typical_pp": -7.870339831043573,
  "by_year": [
   {
    "year": 2011,
@@ -44,7 +44,7 @@
    "year": 2013,
    "cases": 42,
    "prison_rate": 0.42857142857142855,
-   "expected": 0.4126826193379665
+   "expected": 0.41268261933796657
   },
   {
    "year": 2014,
@@ -56,25 +56,25 @@
    "year": 2015,
    "cases": 41,
    "prison_rate": 0.6097560975609756,
-   "expected": 0.4633624191536906
+   "expected": 0.4633624191536905
   },
   {
    "year": 2016,
    "cases": 245,
    "prison_rate": 0.40816326530612246,
-   "expected": 0.49440235761640716
+   "expected": 0.4944023576164073
   },
   {
    "year": 2017,
    "cases": 254,
    "prison_rate": 0.4645669291338583,
-   "expected": 0.47343303844398527
+   "expected": 0.4734330384439856
   },
   {
    "year": 2018,
    "cases": 194,
    "prison_rate": 0.4793814432989691,
-   "expected": 0.5088464794141122
+   "expected": 0.5088464794141124
   },
   {
    "year": 2019,
@@ -109,35 +109,35 @@
    "offense": "Aggravated DUI",
    "cases": 53,
    "prison_rate": 0.4528301886792453,
-   "expected": 0.4482812970896472,
+   "expected": 0.44828129708964726,
    "median_prison_months": 36.0
   },
   {
    "offense": "Retail Theft",
    "cases": 51,
    "prison_rate": 0.3333333333333333,
-   "expected": 0.5343556485432671,
+   "expected": 0.534355648543267,
    "median_prison_months": 12.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 48,
    "prison_rate": 0.4166666666666667,
-   "expected": 0.4227741547246488,
+   "expected": 0.4227741547246491,
    "median_prison_months": 12.0
   },
   {
    "offense": "Residential Burglary",
    "cases": 44,
    "prison_rate": 0.5909090909090909,
-   "expected": 0.5731067083808681,
+   "expected": 0.573106708380868,
    "median_prison_months": 51.0
   },
   {
    "offense": "Armed Robbery",
    "cases": 42,
    "prison_rate": 0.9761904761904762,
-   "expected": 0.9306595556595555,
+   "expected": 0.9306595556595554,
    "median_prison_months": 108.0
   },
   {
@@ -151,28 +151,28 @@
    "offense": "Aggravated Fleeing and Eluding",
    "cases": 26,
    "prison_rate": 0.38461538461538464,
-   "expected": 0.3177051317137523,
+   "expected": 0.31770513171375236,
    "median_prison_months": 12.0
   },
   {
    "offense": "Identity Theft",
    "cases": 23,
    "prison_rate": 0.21739130434782608,
-   "expected": 0.1031292682362201,
+   "expected": 0.10312926823622011,
    "median_prison_months": 24.0
   },
   {
    "offense": "Aggravated Battery Police Officer",
    "cases": 21,
    "prison_rate": 0.5238095238095238,
-   "expected": 0.35379738940110467,
+   "expected": 0.3537973894011046,
    "median_prison_months": 36.0
   },
   {
    "offense": "Other Offense",
    "cases": 20,
    "prison_rate": 0.2,
-   "expected": 0.34761583445793975,
+   "expected": 0.3476158344579397,
    "median_prison_months": 24.0
   },
   {
@@ -183,11 +183,11 @@
    "median_prison_months": 18.0
   },
   {
-   "offense": "Possession of Stolen Motor Vehicle",
+   "offense": "Aggravated Battery",
    "cases": 16,
-   "prison_rate": 0.25,
-   "expected": 0.5938865821678323,
-   "median_prison_months": 54.0
+   "prison_rate": 0.3125,
+   "expected": 0.46543089263677495,
+   "median_prison_months": 36.0
   }
  ]
 }

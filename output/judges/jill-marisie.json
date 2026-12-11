@@ -6,27 +6,27 @@
  "main_courthouse": "Rolling Meadows Courthouse",
  "prison_rate": 0.16824644549763032,
  "prison_rate_cmp": 0.16545893719806765,
- "expected_prison_rate": 0.36161448938670465,
- "prison_se": 0.015590544165023156,
+ "expected_prison_rate": 0.3616144893867049,
+ "prison_se": 0.01559054416502315,
  "cmp_cases": 828,
  "median_prison_months": 18.0,
  "length_ratio": 0.972897431927137,
  "length_cases": 130,
  "trial_share": 0.037914691943127965,
  "specialty_court_share": 0.04156769596199525,
- "prison_diff_pp": -19.6155552188637,
- "prison_diff_ci95_pp": 3.055746656344539,
+ "prison_diff_pp": -19.615555218863722,
+ "prison_diff_ci95_pp": 3.055746656344537,
  "n_black": 121.0,
  "n_white": 367.0,
  "n_hispanic": 307.0,
- "black_white_gap_pp": 13.186767002016136,
- "hispanic_white_gap_pp": -0.7538734641497125,
+ "black_white_gap_pp": 13.186767002016147,
+ "hispanic_white_gap_pp": -0.7538734641497208,
  "bench_decisions": 9.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
  "slug": "jill-marisie",
  "published": true,
- "black_white_gap_vs_typical_pp": 0.12426625570380168,
+ "black_white_gap_vs_typical_pp": 0.12426625570379457,
  "by_year": [
   {
    "year": 2011,
@@ -44,13 +44,13 @@
    "year": 2013,
    "cases": 335,
    "prison_rate": 0.18208955223880596,
-   "expected": 0.3808550828037223
+   "expected": 0.3808550828037224
   },
   {
    "year": 2014,
    "cases": 173,
    "prison_rate": 0.14450867052023122,
-   "expected": 0.33908920889889116
+   "expected": 0.3390892088988912
   },
   {
    "year": 2015,
@@ -62,13 +62,13 @@
    "year": 2016,
    "cases": 14,
    "prison_rate": 0.21428571428571427,
-   "expected": 0.4685063056395245
+   "expected": 0.46850630563952445
   },
   {
    "year": 2017,
    "cases": 9,
    "prison_rate": 0.1111111111111111,
-   "expected": 0.44295511115657393
+   "expected": 0.442955111156574
   },
   {
    "year": 2018,
@@ -80,7 +80,7 @@
    "year": 2019,
    "cases": 5,
    "prison_rate": 0.0,
-   "expected": 0.2267276385586245
+   "expected": 0.22672763855862446
   },
   {
    "year": 2020,
@@ -118,28 +118,28 @@
    "offense": "Aggravated DUI",
    "cases": 244,
    "prison_rate": 0.13114754098360656,
-   "expected": 0.3146723763130338,
+   "expected": 0.31467237631303413,
    "median_prison_months": 24.0
   },
   {
    "offense": "Retail Theft",
    "cases": 180,
    "prison_rate": 0.3277777777777778,
-   "expected": 0.4319973893555245,
+   "expected": 0.4319973893555248,
    "median_prison_months": 24.0
   },
   {
    "offense": "Narcotics",
    "cases": 157,
    "prison_rate": 0.07006369426751592,
-   "expected": 0.22245781103207882,
+   "expected": 0.22245781103207887,
    "median_prison_months": 12.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 102,
    "prison_rate": 0.22549019607843138,
-   "expected": 0.5251721279576967,
+   "expected": 0.5251721279576977,
    "median_prison_months": 12.0
   },
   {
@@ -154,21 +154,21 @@
    "cases": 20,
    "prison_rate": 0.0,
    "expected": 0.2913174603174603,
-   "median_prison_months": NaN
+   "median_prison_months": null
   },
   {
    "offense": "Burglary",
    "cases": 19,
    "prison_rate": 0.0,
-   "expected": 0.5217037136669449,
-   "median_prison_months": NaN
+   "expected": 0.521703713666945,
+   "median_prison_months": null
   },
   {
    "offense": "Other Offense",
    "cases": 18,
    "prison_rate": 0.0,
-   "expected": 0.3405908905908905,
-   "median_prison_months": NaN
+   "expected": 0.34059089059089065,
+   "median_prison_months": null
   },
   {
    "offense": "Criminal Damage to Property",
@@ -185,18 +185,18 @@
    "median_prison_months": 30.0
   },
   {
-   "offense": "PROMIS Conversion",
-   "cases": 7,
-   "prison_rate": 0.14285714285714285,
-   "expected": 0.5666666666666667,
-   "median_prison_months": 18.0
-  },
-  {
    "offense": "Forgery",
    "cases": 7,
    "prison_rate": 0.14285714285714285,
    "expected": 0.328756157635468,
    "median_prison_months": 24.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 7,
+   "prison_rate": 0.14285714285714285,
+   "expected": 0.5666666666666667,
+   "median_prison_months": 18.0
   },
   {
    "offense": "Failure to Register as a Sex Offender",

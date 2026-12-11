@@ -6,15 +6,15 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.51,
  "prison_rate_cmp": 0.5051020408163265,
- "expected_prison_rate": 0.5900933805364965,
+ "expected_prison_rate": 0.5900933805364966,
  "prison_se": 0.03062181681838386,
  "cmp_cases": 196,
  "median_prison_months": 36.0,
- "length_ratio": 0.9340129719758994,
+ "length_ratio": 0.9340129719758989,
  "length_cases": 99,
  "trial_share": 0.02,
  "specialty_court_share": 0.01,
- "prison_diff_pp": -8.499133972017002,
+ "prison_diff_pp": -8.499133972017015,
  "prison_diff_ci95_pp": 6.001876096403237,
  "n_black": 159.0,
  "n_white": 5.0,
@@ -38,19 +38,19 @@
    "year": 2022,
    "cases": 40,
    "prison_rate": 0.425,
-   "expected": 0.6287835327883899
+   "expected": 0.6287835327883898
   },
   {
    "year": 2023,
    "cases": 104,
    "prison_rate": 0.5384615384615384,
-   "expected": 0.5857974377338606
+   "expected": 0.5857974377338605
   },
   {
    "year": 2024,
    "cases": 55,
    "prison_rate": 0.5272727272727272,
-   "expected": 0.5760964895263898
+   "expected": 0.5760964895263899
   }
  ],
  "by_offense": [
@@ -58,7 +58,7 @@
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 78,
    "prison_rate": 0.5256410256410257,
-   "expected": 0.6076982606625608,
+   "expected": 0.6076982606625609,
    "median_prison_months": 36.0
   },
   {
@@ -72,7 +72,7 @@
    "offense": "Sex Crimes",
    "cases": 14,
    "prison_rate": 0.6428571428571429,
-   "expected": 0.7998517772953864,
+   "expected": 0.7998517772953865,
    "median_prison_months": 72.0
   },
   {
@@ -83,18 +83,18 @@
    "median_prison_months": 24.0
   },
   {
-   "offense": "Aggravated DUI",
-   "cases": 7,
-   "prison_rate": 0.14285714285714285,
-   "expected": 0.40787001553612673,
-   "median_prison_months": 36.0
-  },
-  {
    "offense": "Failure to Register as a Sex Offender",
    "cases": 7,
    "prison_rate": 0.8571428571428571,
    "expected": 0.6326530612244898,
    "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 7,
+   "prison_rate": 0.14285714285714285,
+   "expected": 0.40787001553612673,
+   "median_prison_months": 36.0
   },
   {
    "offense": "Other Offense",
@@ -107,7 +107,7 @@
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 6,
    "prison_rate": 0.5,
-   "expected": 0.5528097308799063,
+   "expected": 0.5528097308799064,
    "median_prison_months": 36.0
   },
   {
@@ -132,13 +132,6 @@
    "median_prison_months": 96.0
   },
   {
-   "offense": "Retail Theft",
-   "cases": 3,
-   "prison_rate": 0.3333333333333333,
-   "expected": 0.42823814856289655,
-   "median_prison_months": 12.0
-  },
-  {
    "offense": "Domestic Battery",
    "cases": 3,
    "prison_rate": 0.6666666666666666,
@@ -153,11 +146,18 @@
    "median_prison_months": 48.0
   },
   {
-   "offense": "Reckless Discharge of Firearm",
+   "offense": "Retail Theft",
+   "cases": 3,
+   "prison_rate": 0.3333333333333333,
+   "expected": 0.42823814856289655,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Attempt Homicide",
    "cases": 2,
-   "prison_rate": 0.0,
-   "expected": 0.3333333333333333,
-   "median_prison_months": NaN
+   "prison_rate": 1.0,
+   "expected": 1.0,
+   "median_prison_months": 105.0
   }
  ]
 }

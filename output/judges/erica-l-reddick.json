@@ -6,27 +6,27 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.5480769230769231,
  "prison_rate_cmp": 0.5476575121163166,
- "expected_prison_rate": 0.5899239811217348,
- "prison_se": 0.01279957405347079,
+ "expected_prison_rate": 0.5899239811217362,
+ "prison_se": 0.012799574053470783,
  "cmp_cases": 1238,
  "median_prison_months": 36.0,
- "length_ratio": 1.032542991642601,
+ "length_ratio": 1.0325429916426008,
  "length_cases": 674,
  "trial_share": 0.041666666666666664,
  "specialty_court_share": 0.017628205128205128,
- "prison_diff_pp": -4.2266469005418195,
- "prison_diff_ci95_pp": 2.508716514480275,
+ "prison_diff_pp": -4.226646900541953,
+ "prison_diff_ci95_pp": 2.508716514480273,
  "n_black": 946.0,
  "n_white": 82.0,
  "n_hispanic": 201.0,
  "black_white_gap_pp": 17.7578186480566,
- "hispanic_white_gap_pp": 5.966427384427783,
+ "hispanic_white_gap_pp": 5.966427384427786,
  "bench_decisions": 103.0,
  "bench_acquittal_rate": 0.8155339805825242,
  "expected_bench_acquittal_rate": 0.6556259286427171,
  "slug": "erica-l-reddick",
  "published": true,
- "black_white_gap_vs_typical_pp": 4.695317901744264,
+ "black_white_gap_vs_typical_pp": 4.695317901744247,
  "by_year": [
   {
    "year": 2013,
@@ -38,7 +38,7 @@
    "year": 2014,
    "cases": 151,
    "prison_rate": 0.5960264900662252,
-   "expected": 0.6087198298449705
+   "expected": 0.6087198298449702
   },
   {
    "year": 2015,
@@ -50,19 +50,19 @@
    "year": 2016,
    "cases": 251,
    "prison_rate": 0.6533864541832669,
-   "expected": 0.5623303447087137
+   "expected": 0.5623303447087132
   },
   {
    "year": 2017,
    "cases": 228,
    "prison_rate": 0.5526315789473685,
-   "expected": 0.6378347847450613
+   "expected": 0.6378347847450614
   },
   {
    "year": 2018,
    "cases": 162,
    "prison_rate": 0.49382716049382713,
-   "expected": 0.6026650180975169
+   "expected": 0.6026650180975172
   },
   {
    "year": 2019,
@@ -74,7 +74,7 @@
    "year": 2020,
    "cases": 58,
    "prison_rate": 0.41379310344827586,
-   "expected": 0.5269340358948071
+   "expected": 0.5269340358948073
   },
   {
    "year": 2021,
@@ -100,21 +100,21 @@
    "offense": "Narcotics",
    "cases": 428,
    "prison_rate": 0.4883177570093458,
-   "expected": 0.5291685997988756,
+   "expected": 0.5291685997988752,
    "median_prison_months": 24.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 112,
    "prison_rate": 0.7589285714285714,
-   "expected": 0.8215639146345215,
+   "expected": 0.8215639146345218,
    "median_prison_months": 36.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 86,
    "prison_rate": 0.29069767441860467,
-   "expected": 0.33040302475242406,
+   "expected": 0.330403024752424,
    "median_prison_months": 24.0
   },
   {
@@ -135,14 +135,14 @@
    "offense": "Armed Robbery",
    "cases": 47,
    "prison_rate": 0.9148936170212766,
-   "expected": 0.9196044511590847,
+   "expected": 0.9196044511590845,
    "median_prison_months": 120.0
   },
   {
    "offense": "Retail Theft",
    "cases": 46,
    "prison_rate": 0.391304347826087,
-   "expected": 0.5610883057754348,
+   "expected": 0.5610883057754347,
    "median_prison_months": 18.0
   },
   {
@@ -156,21 +156,21 @@
    "offense": "Escape - Failure to Return",
    "cases": 37,
    "prison_rate": 0.5945945945945946,
-   "expected": 0.6932033936395307,
+   "expected": 0.6932033936395308,
    "median_prison_months": 24.0
   },
   {
    "offense": "Failure to Register as a Sex Offender",
    "cases": 34,
    "prison_rate": 0.5588235294117647,
-   "expected": 0.6415749821103671,
+   "expected": 0.6415749821103669,
    "median_prison_months": 36.0
   },
   {
    "offense": "Aggravated Battery Police Officer",
    "cases": 33,
    "prison_rate": 0.696969696969697,
-   "expected": 0.6102719891428925,
+   "expected": 0.6102719891428924,
    "median_prison_months": 36.0
   },
   {
@@ -184,14 +184,14 @@
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 23,
    "prison_rate": 0.391304347826087,
-   "expected": 0.5059616885462499,
+   "expected": 0.50596168854625,
    "median_prison_months": 36.0
   },
   {
    "offense": "Sex Crimes",
    "cases": 19,
    "prison_rate": 0.8947368421052632,
-   "expected": 0.7181289665270489,
+   "expected": 0.7181289665270488,
    "median_prison_months": 60.0
   },
   {

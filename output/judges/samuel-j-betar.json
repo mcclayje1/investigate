@@ -6,33 +6,33 @@
  "main_courthouse": "Rolling Meadows Courthouse",
  "prison_rate": 0.34782608695652173,
  "prison_rate_cmp": 0.3496932515337423,
- "expected_prison_rate": 0.28091278176550394,
- "prison_se": 0.020785036174851317,
+ "expected_prison_rate": 0.28091278176550377,
+ "prison_se": 0.02078503617485132,
  "cmp_cases": 326,
  "median_prison_months": 24.0,
- "length_ratio": 0.982938579381473,
+ "length_ratio": 0.9829385793814731,
  "length_cases": 101,
  "trial_share": 0.0463768115942029,
  "specialty_court_share": 0.028985507246376812,
- "prison_diff_pp": 6.878046976823837,
+ "prison_diff_pp": 6.878046976823854,
  "prison_diff_ci95_pp": 4.073867090270858,
  "n_black": 88.0,
  "n_white": 115.0,
  "n_hispanic": 111.0,
  "black_white_gap_pp": 10.32873855061528,
- "hispanic_white_gap_pp": -0.36300709416881916,
+ "hispanic_white_gap_pp": -0.3630070941688199,
  "bench_decisions": 11.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
  "slug": "samuel-j-betar",
  "published": true,
- "black_white_gap_vs_typical_pp": -2.7337621956970555,
+ "black_white_gap_vs_typical_pp": -2.7337621956970732,
  "by_year": [
   {
    "year": 2018,
    "cases": 10,
    "prison_rate": 0.5,
-   "expected": 0.23487654320987655
+   "expected": 0.2348765432098765
   },
   {
    "year": 2019,
@@ -50,13 +50,13 @@
    "year": 2021,
    "cases": 84,
    "prison_rate": 0.40476190476190477,
-   "expected": 0.31360054777776286
+   "expected": 0.3136005477777629
   },
   {
    "year": 2022,
    "cases": 211,
    "prison_rate": 0.3175355450236967,
-   "expected": 0.2760182132316056
+   "expected": 0.2760182132316057
   },
   {
    "year": 2023,
@@ -83,7 +83,7 @@
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 41,
    "prison_rate": 0.3902439024390244,
-   "expected": 0.2003378378378379,
+   "expected": 0.20033783783783782,
    "median_prison_months": 12.0
   },
   {
@@ -160,7 +160,7 @@
    "offense": "Other Offense",
    "cases": 8,
    "prison_rate": 0.125,
-   "expected": 0.3816326530612244,
+   "expected": 0.3816326530612245,
    "median_prison_months": 18.0
   },
   {

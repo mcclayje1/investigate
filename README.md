@@ -11,6 +11,19 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python pipeline/build.py   # writes output/ in a few seconds
 ```
 
+## Website (local)
+
+An Astro static site in `site/` reads `output/` at build time: one page per published judge,
+courthouse pages, a searchable judge table and a methodology page.
+
+```sh
+cd site && npm install
+npm run dev        # http://localhost:4321
+npm run build      # static HTML in site/dist/
+```
+
+Re-run `pipeline/build.py` and rebuild the site to refresh the numbers.
+
 ## Sources
 
 | Dataset | Portal id | Judge field | Coverage used |

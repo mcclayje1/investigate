@@ -19,14 +19,14 @@
  "n_black": 289.0,
  "n_white": 141.0,
  "n_hispanic": 105.0,
- "black_white_gap_pp": 10.904128227549794,
- "hispanic_white_gap_pp": -13.945820648540591,
+ "black_white_gap_pp": 10.904128227549798,
+ "hispanic_white_gap_pp": -13.945820648540593,
  "bench_decisions": null,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
  "slug": "anjana-hansen",
  "published": true,
- "black_white_gap_vs_typical_pp": -2.1583725187625404,
+ "black_white_gap_vs_typical_pp": -2.1583725187625546,
  "by_year": [
   {
    "year": 2018,
@@ -50,7 +50,7 @@
    "year": 2022,
    "cases": 189,
    "prison_rate": 0.6349206349206349,
-   "expected": 0.48405020739251836
+   "expected": 0.4840502073925185
   },
   {
    "year": 2023,
@@ -70,7 +70,7 @@
    "offense": "Burglary",
    "cases": 79,
    "prison_rate": 0.45569620253164556,
-   "expected": 0.6239042223916874,
+   "expected": 0.6239042223916875,
    "median_prison_months": 36.0
   },
   {
@@ -88,18 +88,18 @@
    "median_prison_months": 12.0
   },
   {
-   "offense": "UUW - Unlawful Use of Weapon",
-   "cases": 44,
-   "prison_rate": 0.5909090909090909,
-   "expected": 0.5864995036798467,
-   "median_prison_months": 24.0
-  },
-  {
    "offense": "Identity Theft",
    "cases": 44,
    "prison_rate": 0.5909090909090909,
    "expected": 0.33740046185698364,
    "median_prison_months": 42.0
+  },
+  {
+   "offense": "UUW - Unlawful Use of Weapon",
+   "cases": 44,
+   "prison_rate": 0.5909090909090909,
+   "expected": 0.5864995036798468,
+   "median_prison_months": 24.0
   },
   {
    "offense": "Narcotics",
@@ -112,7 +112,7 @@
    "offense": "Residential Burglary",
    "cases": 30,
    "prison_rate": 0.5,
-   "expected": 0.831244415386292,
+   "expected": 0.8312444153862919,
    "median_prison_months": 60.0
   },
   {
@@ -137,18 +137,18 @@
    "median_prison_months": 24.0
   },
   {
-   "offense": "Sex Crimes",
-   "cases": 19,
-   "prison_rate": 0.5789473684210527,
-   "expected": 0.7857142857142857,
-   "median_prison_months": 96.0
-  },
-  {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 19,
    "prison_rate": 0.7894736842105263,
    "expected": 0.6130952380952381,
    "median_prison_months": 12.0
+  },
+  {
+   "offense": "Sex Crimes",
+   "cases": 19,
+   "prison_rate": 0.5789473684210527,
+   "expected": 0.7857142857142857,
+   "median_prison_months": 96.0
   },
   {
    "offense": "Other Offense",

@@ -6,27 +6,27 @@
  "main_courthouse": "Skokie Courthouse",
  "prison_rate": 0.5680256527714155,
  "prison_rate_cmp": 0.5695611577964519,
- "expected_prison_rate": 0.53924103984108,
- "prison_se": 0.009441268893789309,
+ "expected_prison_rate": 0.5392410398410801,
+ "prison_se": 0.009441268893789297,
  "cmp_cases": 2142,
  "median_prison_months": 36.0,
- "length_ratio": 1.014161479260589,
+ "length_ratio": 1.0141614792605889,
  "length_cases": 1206,
  "trial_share": 0.013284470911589555,
  "specialty_court_share": 0.020211299954065228,
- "prison_diff_pp": 3.032011795537193,
- "prison_diff_ci95_pp": 1.8504887031827046,
+ "prison_diff_pp": 3.0320117955371817,
+ "prison_diff_ci95_pp": 1.8504887031827022,
  "n_black": 970.0,
  "n_white": 304.0,
  "n_hispanic": 846.0,
- "black_white_gap_pp": 10.919414609579697,
- "hispanic_white_gap_pp": 3.2543994462046686,
+ "black_white_gap_pp": 10.919414609579704,
+ "hispanic_white_gap_pp": 3.254399446204674,
  "bench_decisions": 129.0,
  "bench_acquittal_rate": 0.627906976744186,
  "expected_bench_acquittal_rate": 0.5917532829414656,
  "slug": "catherine-marie-haberkorn",
  "published": true,
- "black_white_gap_vs_typical_pp": -2.143086136732638,
+ "black_white_gap_vs_typical_pp": -2.1430861367326486,
  "by_year": [
   {
    "year": 2011,
@@ -38,7 +38,7 @@
    "year": 2012,
    "cases": 322,
    "prison_rate": 0.5869565217391305,
-   "expected": 0.5851382494223074
+   "expected": 0.5851382494223079
   },
   {
    "year": 2013,
@@ -50,7 +50,7 @@
    "year": 2014,
    "cases": 215,
    "prison_rate": 0.5441860465116279,
-   "expected": 0.4730823353339214
+   "expected": 0.47308233533392124
   },
   {
    "year": 2015,
@@ -68,7 +68,7 @@
    "year": 2017,
    "cases": 138,
    "prison_rate": 0.5072463768115942,
-   "expected": 0.4879214080884746
+   "expected": 0.4879214080884743
   },
   {
    "year": 2018,
@@ -80,13 +80,13 @@
    "year": 2019,
    "cases": 174,
    "prison_rate": 0.6494252873563219,
-   "expected": 0.5479028407503872
+   "expected": 0.5479028407503871
   },
   {
    "year": 2020,
    "cases": 117,
    "prison_rate": 0.6666666666666666,
-   "expected": 0.5110393631136665
+   "expected": 0.5110393631136666
   },
   {
    "year": 2021,
@@ -98,7 +98,7 @@
    "year": 2022,
    "cases": 156,
    "prison_rate": 0.5064102564102564,
-   "expected": 0.6502944981067409
+   "expected": 0.6502944981067411
   },
   {
    "year": 2023,
@@ -118,35 +118,35 @@
    "offense": "Aggravated DUI",
    "cases": 315,
    "prison_rate": 0.2698412698412698,
-   "expected": 0.22120462948333897,
+   "expected": 0.2212046294833388,
    "median_prison_months": 24.0
   },
   {
    "offense": "Narcotics",
    "cases": 290,
    "prison_rate": 0.4379310344827586,
-   "expected": 0.4494677670669291,
+   "expected": 0.4494677670669287,
    "median_prison_months": 24.0
   },
   {
    "offense": "Retail Theft",
    "cases": 237,
    "prison_rate": 0.7383966244725738,
-   "expected": 0.6435510538669519,
+   "expected": 0.6435510538669517,
    "median_prison_months": 12.0
   },
   {
    "offense": "Burglary",
    "cases": 204,
    "prison_rate": 0.6078431372549019,
-   "expected": 0.6146351534213613,
+   "expected": 0.6146351534213611,
    "median_prison_months": 51.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 168,
    "prison_rate": 0.5952380952380952,
-   "expected": 0.678779122528717,
+   "expected": 0.6787791225287171,
    "median_prison_months": 36.0
   },
   {
@@ -167,21 +167,21 @@
    "offense": "Robbery",
    "cases": 93,
    "prison_rate": 0.7204301075268817,
-   "expected": 0.6563342311689726,
+   "expected": 0.6563342311689724,
    "median_prison_months": 48.0
   },
   {
    "offense": "Theft",
    "cases": 90,
    "prison_rate": 0.6111111111111112,
-   "expected": 0.5307579288678096,
+   "expected": 0.5307579288678097,
    "median_prison_months": 24.0
   },
   {
    "offense": "Armed Robbery",
    "cases": 76,
    "prison_rate": 0.9736842105263158,
-   "expected": 0.9023359825337032,
+   "expected": 0.9023359825337031,
    "median_prison_months": 84.0
   },
   {
@@ -195,28 +195,28 @@
    "offense": "Aggravated Battery Police Officer",
    "cases": 64,
    "prison_rate": 0.5625,
-   "expected": 0.510746562332324,
+   "expected": 0.5107465623323241,
    "median_prison_months": 36.0
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 54,
    "prison_rate": 0.5185185185185185,
-   "expected": 0.5758517699398201,
+   "expected": 0.5758517699398202,
    "median_prison_months": 48.0
   },
   {
    "offense": "Escape - Failure to Return",
    "cases": 44,
    "prison_rate": 0.6818181818181818,
-   "expected": 0.6446055236752911,
+   "expected": 0.644605523675291,
    "median_prison_months": 24.0
   },
   {
    "offense": "Aggravated Robbery",
    "cases": 37,
    "prison_rate": 0.8648648648648649,
-   "expected": 0.7108310040128224,
+   "expected": 0.7108310040128222,
    "median_prison_months": 78.0
   }
  ]

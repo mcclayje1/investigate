@@ -6,27 +6,27 @@
  "main_courthouse": "Rolling Meadows Courthouse",
  "prison_rate": 0.4367436743674367,
  "prison_rate_cmp": 0.4295612009237875,
- "expected_prison_rate": 0.37653114291190015,
- "prison_se": 0.01403648727116265,
+ "expected_prison_rate": 0.37653114291190004,
+ "prison_se": 0.014036487271162643,
  "cmp_cases": 866,
  "median_prison_months": 36.0,
- "length_ratio": 0.9175560783821645,
+ "length_ratio": 0.9175560783821642,
  "length_cases": 352,
  "trial_share": 0.022002200220022004,
  "specialty_court_share": 0.0022123893805309734,
- "prison_diff_pp": 5.303005801188737,
- "prison_diff_ci95_pp": 2.751151505147879,
+ "prison_diff_pp": 5.303005801188748,
+ "prison_diff_ci95_pp": 2.751151505147878,
  "n_black": 134.0,
  "n_white": 425.0,
  "n_hispanic": 271.0,
- "black_white_gap_pp": 17.29722466926271,
- "hispanic_white_gap_pp": -0.87229701598894,
+ "black_white_gap_pp": 17.297224669262693,
+ "hispanic_white_gap_pp": -0.8722970159889453,
  "bench_decisions": 26.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
  "slug": "kay-m-hanlon",
  "published": true,
- "black_white_gap_vs_typical_pp": 4.234723922950376,
+ "black_white_gap_vs_typical_pp": 4.234723922950341,
  "by_year": [
   {
    "year": 2011,
@@ -38,13 +38,13 @@
    "year": 2012,
    "cases": 407,
    "prison_rate": 0.43734643734643736,
-   "expected": 0.352411209803539
+   "expected": 0.3524112098035389
   },
   {
    "year": 2013,
    "cases": 390,
    "prison_rate": 0.4307692307692308,
-   "expected": 0.3715058334346825
+   "expected": 0.37150583343468174
   },
   {
    "year": 2014,
@@ -64,14 +64,14 @@
    "offense": "Aggravated DUI",
    "cases": 175,
    "prison_rate": 0.32,
-   "expected": 0.33452139608421283,
+   "expected": 0.33452139608421233,
    "median_prison_months": 18.0
   },
   {
    "offense": "Narcotics",
    "cases": 136,
    "prison_rate": 0.3602941176470588,
-   "expected": 0.1973396297819598,
+   "expected": 0.19733962978195982,
    "median_prison_months": 48.0
   },
   {
@@ -85,28 +85,28 @@
    "offense": "Burglary",
    "cases": 100,
    "prison_rate": 0.59,
-   "expected": 0.29305535616176337,
+   "expected": 0.2930553561617635,
    "median_prison_months": 48.0
   },
   {
    "offense": "Residential Burglary",
    "cases": 58,
    "prison_rate": 0.5172413793103449,
-   "expected": 0.6137477313974596,
+   "expected": 0.6137477313974595,
    "median_prison_months": 48.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 52,
    "prison_rate": 0.5576923076923077,
-   "expected": 0.4346412846412846,
+   "expected": 0.43464128464128443,
    "median_prison_months": 12.0
   },
   {
    "offense": "Theft",
    "cases": 38,
    "prison_rate": 0.47368421052631576,
-   "expected": 0.36589446589446584,
+   "expected": 0.3658944658944659,
    "median_prison_months": 30.0
   },
   {
@@ -127,22 +127,22 @@
    "offense": "Forgery",
    "cases": 25,
    "prison_rate": 0.24,
-   "expected": 0.3305322128851539,
+   "expected": 0.33053221288515394,
    "median_prison_months": 24.0
-  },
-  {
-   "offense": "Identity Theft",
-   "cases": 15,
-   "prison_rate": 0.13333333333333333,
-   "expected": 0.5952380952380952,
-   "median_prison_months": 72.0
   },
   {
    "offense": "Criminal Damage to Property",
    "cases": 15,
    "prison_rate": 0.6,
-   "expected": 0.23809523809523805,
+   "expected": 0.23809523809523808,
    "median_prison_months": 12.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 15,
+   "prison_rate": 0.13333333333333333,
+   "expected": 0.5952380952380951,
+   "median_prison_months": 72.0
   },
   {
    "offense": "Aggravated Fleeing and Eluding",

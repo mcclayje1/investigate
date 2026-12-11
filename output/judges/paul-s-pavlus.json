@@ -6,27 +6,27 @@
  "main_courthouse": "Skokie Courthouse",
  "prison_rate": 0.4758961681087763,
  "prison_rate_cmp": 0.4723684210526316,
- "expected_prison_rate": 0.5119003929897661,
- "prison_se": 0.015580011138096164,
+ "expected_prison_rate": 0.5119003929897662,
+ "prison_se": 0.015580011138096152,
  "cmp_cases": 760,
  "median_prison_months": 36.0,
- "length_ratio": 0.942867992196981,
+ "length_ratio": 0.9428679921969811,
  "length_cases": 347,
  "trial_share": 0.009888751545117428,
  "specialty_court_share": 0.014906832298136646,
- "prison_diff_pp": -3.9531971937134482,
- "prison_diff_ci95_pp": 3.053682183066848,
+ "prison_diff_pp": -3.953197193713459,
+ "prison_diff_ci95_pp": 3.0536821830668455,
  "n_black": 349.0,
  "n_white": 192.0,
  "n_hispanic": 190.0,
  "black_white_gap_pp": 9.465096067613803,
- "hispanic_white_gap_pp": -1.9189385662837997,
+ "hispanic_white_gap_pp": -1.9189385662838023,
  "bench_decisions": 25.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
  "slug": "paul-s-pavlus",
  "published": true,
- "black_white_gap_vs_typical_pp": -3.597404678698531,
+ "black_white_gap_vs_typical_pp": -3.597404678698549,
  "by_year": [
   {
    "year": 2014,
@@ -44,13 +44,13 @@
    "year": 2016,
    "cases": 46,
    "prison_rate": 0.5869565217391305,
-   "expected": 0.46314827411691956
+   "expected": 0.4631482741169197
   },
   {
    "year": 2017,
    "cases": 195,
    "prison_rate": 0.48205128205128206,
-   "expected": 0.49447835889044617
+   "expected": 0.49447835889044567
   },
   {
    "year": 2018,
@@ -62,7 +62,7 @@
    "year": 2019,
    "cases": 22,
    "prison_rate": 0.4090909090909091,
-   "expected": 0.5999098772178636
+   "expected": 0.5999098772178637
   },
   {
    "year": 2020,
@@ -80,7 +80,7 @@
    "year": 2022,
    "cases": 199,
    "prison_rate": 0.5125628140703518,
-   "expected": 0.5763148688783988
+   "expected": 0.576314868878399
   },
   {
    "year": 2023,
@@ -100,7 +100,7 @@
    "offense": "Retail Theft",
    "cases": 89,
    "prison_rate": 0.5730337078651685,
-   "expected": 0.5437636668493542,
+   "expected": 0.5437636668493538,
    "median_prison_months": 24.0
   },
   {
@@ -114,7 +114,7 @@
    "offense": "Narcotics",
    "cases": 81,
    "prison_rate": 0.37037037037037035,
-   "expected": 0.41149187161261547,
+   "expected": 0.4114918716126155,
    "median_prison_months": 36.0
   },
   {
@@ -142,7 +142,7 @@
    "offense": "Theft",
    "cases": 37,
    "prison_rate": 0.40540540540540543,
-   "expected": 0.4229986930479542,
+   "expected": 0.42299869304795407,
    "median_prison_months": 36.0
   },
   {
@@ -184,21 +184,21 @@
    "offense": "Forgery",
    "cases": 19,
    "prison_rate": 0.42105263157894735,
-   "expected": 0.34890309343434334,
+   "expected": 0.34890309343434345,
    "median_prison_months": 24.0
   },
   {
    "offense": "Aggravated Battery",
    "cases": 17,
    "prison_rate": 0.47058823529411764,
-   "expected": 0.5069155832622904,
+   "expected": 0.5069155832622905,
    "median_prison_months": 33.0
   },
   {
    "offense": "Armed Robbery",
    "cases": 16,
    "prison_rate": 0.9375,
-   "expected": 0.9286449784592199,
+   "expected": 0.92864497845922,
    "median_prison_months": 120.0
   }
  ]

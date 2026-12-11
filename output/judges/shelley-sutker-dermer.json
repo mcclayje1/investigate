@@ -6,57 +6,57 @@
  "main_courthouse": "Skokie Courthouse",
  "prison_rate": 0.5372670807453416,
  "prison_rate_cmp": 0.5356009070294785,
- "expected_prison_rate": 0.5232690062795458,
- "prison_se": 0.009283455178442776,
+ "expected_prison_rate": 0.5232690062795454,
+ "prison_se": 0.009283455178442774,
  "cmp_cases": 2205,
  "median_prison_months": 36.0,
- "length_ratio": 0.9786364522199762,
+ "length_ratio": 0.9786364522199761,
  "length_cases": 1172,
  "trial_share": 0.011978704525288377,
  "specialty_court_share": 0.015090989791389259,
- "prison_diff_pp": 1.2331900749932734,
- "prison_diff_ci95_pp": 1.8195572149747838,
+ "prison_diff_pp": 1.2331900749933067,
+ "prison_diff_ci95_pp": 1.8195572149747836,
  "n_black": 985.0,
  "n_white": 335.0,
  "n_hispanic": 853.0,
- "black_white_gap_pp": 12.474662772231666,
- "hispanic_white_gap_pp": -0.17485143455002322,
+ "black_white_gap_pp": 12.474662772231671,
+ "hispanic_white_gap_pp": -0.17485143455002045,
  "bench_decisions": 182.0,
  "bench_acquittal_rate": 0.6043956043956044,
  "expected_bench_acquittal_rate": 0.6307118549885278,
  "slug": "shelley-sutker-dermer",
  "published": true,
- "black_white_gap_vs_typical_pp": -0.587837974080669,
+ "black_white_gap_vs_typical_pp": -0.5878379740806814,
  "by_year": [
   {
    "year": 2011,
    "cases": 397,
    "prison_rate": 0.5793450881612091,
-   "expected": 0.5668917042228518
+   "expected": 0.5668917042228517
   },
   {
    "year": 2012,
    "cases": 152,
    "prison_rate": 0.5657894736842105,
-   "expected": 0.5216779077827203
+   "expected": 0.5216779077827199
   },
   {
    "year": 2013,
    "cases": 308,
    "prison_rate": 0.5422077922077922,
-   "expected": 0.5365104162423492
+   "expected": 0.5365104162423497
   },
   {
    "year": 2014,
    "cases": 167,
    "prison_rate": 0.48502994011976047,
-   "expected": 0.47908736570982047
+   "expected": 0.4790873657098207
   },
   {
    "year": 2015,
    "cases": 137,
    "prison_rate": 0.5693430656934306,
-   "expected": 0.40593434708795884
+   "expected": 0.4059343470879586
   },
   {
    "year": 2016,
@@ -68,13 +68,13 @@
    "year": 2017,
    "cases": 79,
    "prison_rate": 0.5063291139240507,
-   "expected": 0.4903667070454227
+   "expected": 0.4903667070454225
   },
   {
    "year": 2018,
    "cases": 42,
    "prison_rate": 0.6428571428571429,
-   "expected": 0.47203087320564063
+   "expected": 0.47203087320564074
   },
   {
    "year": 2019,
@@ -86,13 +86,13 @@
    "year": 2020,
    "cases": 121,
    "prison_rate": 0.4380165289256198,
-   "expected": 0.5754151760941119
+   "expected": 0.5754151760941117
   },
   {
    "year": 2021,
    "cases": 116,
    "prison_rate": 0.6206896551724138,
-   "expected": 0.5408176476051164
+   "expected": 0.5408176476051163
   },
   {
    "year": 2022,
@@ -110,7 +110,7 @@
    "year": 2024,
    "cases": 87,
    "prison_rate": 0.5287356321839081,
-   "expected": 0.4981530583311738
+   "expected": 0.49815305833117385
   }
  ],
  "by_offense": [
@@ -118,35 +118,35 @@
    "offense": "Aggravated DUI",
    "cases": 334,
    "prison_rate": 0.19461077844311378,
-   "expected": 0.2225336217125958,
+   "expected": 0.22253362171259577,
    "median_prison_months": 12.0
   },
   {
    "offense": "Narcotics",
    "cases": 311,
    "prison_rate": 0.5337620578778135,
-   "expected": 0.4297144483623374,
+   "expected": 0.42971444836233713,
    "median_prison_months": 12.0
   },
   {
    "offense": "Retail Theft",
    "cases": 260,
    "prison_rate": 0.6153846153846154,
-   "expected": 0.6181805952302001,
+   "expected": 0.6181805952301994,
    "median_prison_months": 12.0
   },
   {
    "offense": "Burglary",
    "cases": 235,
    "prison_rate": 0.6127659574468085,
-   "expected": 0.6122443849285982,
+   "expected": 0.6122443849285978,
    "median_prison_months": 48.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 235,
    "prison_rate": 0.7021276595744681,
-   "expected": 0.6586934224732327,
+   "expected": 0.6586934224732324,
    "median_prison_months": 36.0
   },
   {
@@ -160,7 +160,7 @@
    "offense": "Residential Burglary",
    "cases": 86,
    "prison_rate": 0.6976744186046512,
-   "expected": 0.7202547244612088,
+   "expected": 0.7202547244612092,
    "median_prison_months": 60.0
   },
   {
@@ -174,14 +174,14 @@
    "offense": "Robbery",
    "cases": 72,
    "prison_rate": 0.6805555555555556,
-   "expected": 0.7133379772100529,
+   "expected": 0.7133379772100531,
    "median_prison_months": 48.0
   },
   {
    "offense": "Theft",
    "cases": 72,
    "prison_rate": 0.4861111111111111,
-   "expected": 0.5556717437271042,
+   "expected": 0.555671743727104,
    "median_prison_months": 24.0
   },
   {
@@ -202,7 +202,7 @@
    "offense": "Aggravated Battery",
    "cases": 48,
    "prison_rate": 0.5,
-   "expected": 0.5500704048968326,
+   "expected": 0.5500704048968327,
    "median_prison_months": 36.0
   },
   {
@@ -216,7 +216,7 @@
    "offense": "Aggravated Robbery",
    "cases": 36,
    "prison_rate": 0.7777777777777778,
-   "expected": 0.7597552183266468,
+   "expected": 0.7597552183266467,
    "median_prison_months": 60.0
   }
  ]

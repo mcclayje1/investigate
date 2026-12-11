@@ -6,16 +6,16 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.5090715048025614,
  "prison_rate_cmp": 0.5085470085470085,
- "expected_prison_rate": 0.504302170193375,
- "prison_se": 0.014994573667371336,
+ "expected_prison_rate": 0.5043021701933749,
+ "prison_se": 0.014994573667371322,
  "cmp_cases": 936,
  "median_prison_months": 24.0,
- "length_ratio": 0.9527810537838359,
+ "length_ratio": 0.9527810537838354,
  "length_cases": 469,
  "trial_share": 0.010672358591248666,
  "specialty_court_share": 0.006423982869379015,
- "prison_diff_pp": 0.424483835363354,
- "prison_diff_ci95_pp": 2.938936438804782,
+ "prison_diff_pp": 0.4244838353633651,
+ "prison_diff_ci95_pp": 2.938936438804779,
  "n_black": 788.0,
  "n_white": 31.0,
  "n_hispanic": 113.0,
@@ -38,31 +38,31 @@
    "year": 2017,
    "cases": 21,
    "prison_rate": 0.7142857142857143,
-   "expected": 0.6302715881434944
+   "expected": 0.6302715881434945
   },
   {
    "year": 2018,
    "cases": 98,
    "prison_rate": 0.42857142857142855,
-   "expected": 0.5252853879839883
+   "expected": 0.5252853879839886
   },
   {
    "year": 2019,
    "cases": 166,
    "prison_rate": 0.536144578313253,
-   "expected": 0.5260482531332816
+   "expected": 0.5260482531332813
   },
   {
    "year": 2020,
    "cases": 71,
    "prison_rate": 0.4225352112676056,
-   "expected": 0.384798730789728
+   "expected": 0.38479873078972804
   },
   {
    "year": 2021,
    "cases": 183,
    "prison_rate": 0.6120218579234973,
-   "expected": 0.48107178116378857
+   "expected": 0.4810717811637885
   },
   {
    "year": 2022,
@@ -80,7 +80,7 @@
    "year": 2024,
    "cases": 82,
    "prison_rate": 0.4268292682926829,
-   "expected": 0.5635266836426293
+   "expected": 0.5635266836426294
   }
  ],
  "by_offense": [
@@ -88,21 +88,21 @@
    "offense": "Narcotics",
    "cases": 598,
    "prison_rate": 0.44481605351170567,
-   "expected": 0.4247297175142802,
+   "expected": 0.42472971751428024,
    "median_prison_months": 18.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 135,
    "prison_rate": 0.7111111111111111,
-   "expected": 0.7060856027263867,
+   "expected": 0.7060856027263863,
    "median_prison_months": 36.0
   },
   {
    "offense": "Aggravated Battery Police Officer",
    "cases": 25,
    "prison_rate": 0.56,
-   "expected": 0.5382375793810786,
+   "expected": 0.5382375793810784,
    "median_prison_months": 36.0
   },
   {
@@ -134,13 +134,6 @@
    "median_prison_months": 36.0
   },
   {
-   "offense": "Armed Robbery",
-   "cases": 8,
-   "prison_rate": 1.0,
-   "expected": 0.9235143215918533,
-   "median_prison_months": 96.0
-  },
-  {
    "offense": "Attempt Homicide",
    "cases": 8,
    "prison_rate": 1.0,
@@ -162,10 +155,17 @@
    "median_prison_months": 12.0
   },
   {
+   "offense": "Armed Robbery",
+   "cases": 8,
+   "prison_rate": 1.0,
+   "expected": 0.9235143215918532,
+   "median_prison_months": 96.0
+  },
+  {
    "offense": "Sex Crimes",
    "cases": 7,
    "prison_rate": 0.8571428571428571,
-   "expected": 0.735696834475109,
+   "expected": 0.7356968344751091,
    "median_prison_months": 42.0
   },
   {
@@ -180,14 +180,14 @@
    "cases": 5,
    "prison_rate": 0.0,
    "expected": 0.32121212121212117,
-   "median_prison_months": NaN
+   "median_prison_months": null
   },
   {
    "offense": "Identity Theft",
    "cases": 5,
    "prison_rate": 0.0,
    "expected": 0.46785714285714286,
-   "median_prison_months": NaN
+   "median_prison_months": null
   }
  ]
 }

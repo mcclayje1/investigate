@@ -10,7 +10,7 @@
  "prison_se": 0.016298200774279896,
  "cmp_cases": 727,
  "median_prison_months": 36.0,
- "length_ratio": 1.0064901305207543,
+ "length_ratio": 1.0064901305207539,
  "length_cases": 432,
  "trial_share": 0.036193029490616625,
  "specialty_court_share": 0.005376344086021506,
@@ -44,13 +44,13 @@
    "year": 2017,
    "cases": 158,
    "prison_rate": 0.5822784810126582,
-   "expected": 0.636933937180896
+   "expected": 0.6369339371808963
   },
   {
    "year": 2018,
    "cases": 186,
    "prison_rate": 0.6236559139784946,
-   "expected": 0.6287773845148784
+   "expected": 0.6287773845148789
   },
   {
    "year": 2019,
@@ -88,28 +88,28 @@
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 190,
    "prison_rate": 0.7421052631578947,
-   "expected": 0.7493300720298108,
+   "expected": 0.7493300720298106,
    "median_prison_months": 36.0
   },
   {
    "offense": "Narcotics",
    "cases": 129,
    "prison_rate": 0.4728682170542636,
-   "expected": 0.42344286470708664,
+   "expected": 0.4234428647070866,
    "median_prison_months": 24.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 64,
    "prison_rate": 0.546875,
-   "expected": 0.5943458979180931,
+   "expected": 0.594345897918093,
    "median_prison_months": 12.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 58,
    "prison_rate": 0.3448275862068966,
-   "expected": 0.45750881407978977,
+   "expected": 0.4575088140797897,
    "median_prison_months": 36.0
   },
   {
@@ -130,15 +130,8 @@
    "offense": "Residential Burglary",
    "cases": 19,
    "prison_rate": 0.6842105263157895,
-   "expected": 0.7394145488610018,
+   "expected": 0.7394145488610017,
    "median_prison_months": 72.0
-  },
-  {
-   "offense": "Other Offense",
-   "cases": 19,
-   "prison_rate": 0.6842105263157895,
-   "expected": 0.6237834329705915,
-   "median_prison_months": 42.0
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",
@@ -148,10 +141,24 @@
    "median_prison_months": 36.0
   },
   {
+   "offense": "Other Offense",
+   "cases": 19,
+   "prison_rate": 0.6842105263157895,
+   "expected": 0.6237834329705914,
+   "median_prison_months": 42.0
+  },
+  {
    "offense": "Failure to Register as a Sex Offender",
    "cases": 17,
    "prison_rate": 0.23529411764705882,
    "expected": 0.5761317375435022,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 16,
+   "prison_rate": 0.4375,
+   "expected": 0.4684785646714826,
    "median_prison_months": 24.0
   },
   {
@@ -162,17 +169,10 @@
    "median_prison_months": 24.0
   },
   {
-   "offense": "Aggravated Battery",
-   "cases": 16,
-   "prison_rate": 0.4375,
-   "expected": 0.4684785646714827,
-   "median_prison_months": 24.0
-  },
-  {
    "offense": "Sex Crimes",
    "cases": 15,
    "prison_rate": 0.8,
-   "expected": 0.7671029229168764,
+   "expected": 0.7671029229168763,
    "median_prison_months": 72.0
   },
   {

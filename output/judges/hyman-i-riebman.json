@@ -6,21 +6,21 @@
  "main_courthouse": "Rolling Meadows Courthouse",
  "prison_rate": 0.42063492063492064,
  "prison_rate_cmp": 0.4025423728813559,
- "expected_prison_rate": 0.46229707305076556,
- "prison_se": 0.027582128404086845,
+ "expected_prison_rate": 0.4622970730507652,
+ "prison_se": 0.02758212840408685,
  "cmp_cases": 236,
  "median_prison_months": 36.0,
- "length_ratio": 1.0918907901104793,
+ "length_ratio": 1.0918907901104795,
  "length_cases": 94,
  "trial_share": 0.023809523809523808,
  "specialty_court_share": 0.0,
- "prison_diff_pp": -5.975470016940965,
- "prison_diff_ci95_pp": 5.406097167201022,
+ "prison_diff_pp": -5.975470016940926,
+ "prison_diff_ci95_pp": 5.406097167201023,
  "n_black": 44.0,
  "n_white": 110.0,
  "n_hispanic": 74.0,
  "black_white_gap_pp": null,
- "hispanic_white_gap_pp": -8.089702168380125,
+ "hispanic_white_gap_pp": -8.08970216838012,
  "bench_decisions": 6.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
@@ -32,7 +32,7 @@
    "year": 2011,
    "cases": 252,
    "prison_rate": 0.42063492063492064,
-   "expected": 0.46229707305076556
+   "expected": 0.4622970730507652
   }
  ],
  "by_offense": [
@@ -54,7 +54,7 @@
    "offense": "Aggravated DUI",
    "cases": 38,
    "prison_rate": 0.34210526315789475,
-   "expected": 0.3926618314393205,
+   "expected": 0.39266183143932054,
    "median_prison_months": 12.0
   },
   {
@@ -82,7 +82,7 @@
    "offense": "Retail Theft",
    "cases": 12,
    "prison_rate": 0.5833333333333334,
-   "expected": 0.638888888888889,
+   "expected": 0.6388888888888888,
    "median_prison_months": 18.0
   },
   {
@@ -110,20 +110,13 @@
    "offense": "Aggravated Fleeing and Eluding",
    "cases": 5,
    "prison_rate": 0.6,
-   "expected": NaN,
+   "expected": null,
    "median_prison_months": 36.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 5,
    "prison_rate": 0.8,
-   "expected": 1.0,
-   "median_prison_months": 24.0
-  },
-  {
-   "offense": "Credit Card Cases",
-   "cases": 4,
-   "prison_rate": 0.25,
    "expected": 1.0,
    "median_prison_months": 24.0
   },
@@ -135,11 +128,18 @@
    "median_prison_months": 12.0
   },
   {
+   "offense": "Credit Card Cases",
+   "cases": 4,
+   "prison_rate": 0.25,
+   "expected": 1.0,
+   "median_prison_months": 24.0
+  },
+  {
    "offense": "Other Offense",
    "cases": 3,
    "prison_rate": 0.0,
    "expected": 0.25,
-   "median_prison_months": NaN
+   "median_prison_months": null
   }
  ]
 }

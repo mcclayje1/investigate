@@ -6,7 +6,7 @@
  "main_courthouse": "Maywood Courthouse",
  "prison_rate": 0.29777777777777775,
  "prison_rate_cmp": 0.2972972972972973,
- "expected_prison_rate": 0.3150310615160157,
+ "expected_prison_rate": 0.31503106151601534,
  "prison_se": 0.029257588926903458,
  "cmp_cases": 222,
  "median_prison_months": 18.0,
@@ -14,25 +14,25 @@
  "length_cases": 66,
  "trial_share": 0.008888888888888889,
  "specialty_court_share": 0.0,
- "prison_diff_pp": -1.7733764218718362,
+ "prison_diff_pp": -1.7733764218718029,
  "prison_diff_ci95_pp": 5.734487429673077,
  "n_black": 71.0,
  "n_white": 76.0,
  "n_hispanic": 50.0,
- "black_white_gap_pp": 13.225050345158767,
+ "black_white_gap_pp": 13.22505034515877,
  "hispanic_white_gap_pp": -15.435492608602392,
  "bench_decisions": 24.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
  "slug": "gilbert-j-grossi",
  "published": true,
- "black_white_gap_vs_typical_pp": 0.16254959884643227,
+ "black_white_gap_vs_typical_pp": 0.16254959884641806,
  "by_year": [
   {
    "year": 2011,
    "cases": 224,
    "prison_rate": 0.29910714285714285,
-   "expected": 0.31582959927460635
+   "expected": 0.3158295992746061
   },
   {
    "year": 2012,
@@ -46,21 +46,28 @@
    "offense": "Narcotics",
    "cases": 60,
    "prison_rate": 0.08333333333333333,
-   "expected": 0.21560890024745422,
+   "expected": 0.2156089002474542,
    "median_prison_months": 12.0
   },
   {
    "offense": "Retail Theft",
    "cases": 58,
    "prison_rate": 0.5862068965517241,
-   "expected": 0.4645011040195097,
+   "expected": 0.46450110401950967,
    "median_prison_months": 18.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 20,
    "prison_rate": 0.45,
-   "expected": 0.3771164021164023,
+   "expected": 0.37711640211640224,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 16,
+   "prison_rate": 0.0625,
+   "expected": 0.11016949152542371,
    "median_prison_months": 12.0
   },
   {
@@ -71,24 +78,10 @@
    "median_prison_months": 60.0
   },
   {
-   "offense": "Aggravated DUI",
-   "cases": 16,
-   "prison_rate": 0.0625,
-   "expected": 0.11016949152542371,
-   "median_prison_months": 12.0
-  },
-  {
    "offense": "Other Offense",
    "cases": 9,
    "prison_rate": 0.2222222222222222,
    "expected": 0.287037037037037,
-   "median_prison_months": 18.0
-  },
-  {
-   "offense": "Criminal Damage to Property",
-   "cases": 9,
-   "prison_rate": 0.1111111111111111,
-   "expected": 0.22839506172839508,
    "median_prison_months": 18.0
   },
   {
@@ -99,11 +92,11 @@
    "median_prison_months": 36.0
   },
   {
-   "offense": "PROMIS Conversion",
-   "cases": 4,
-   "prison_rate": 0.5,
-   "expected": 0.4055059523809524,
-   "median_prison_months": 78.0
+   "offense": "Criminal Damage to Property",
+   "cases": 9,
+   "prison_rate": 0.1111111111111111,
+   "expected": 0.22839506172839508,
+   "median_prison_months": 18.0
   },
   {
    "offense": "Failure to Register as a Sex Offender",
@@ -111,6 +104,13 @@
    "prison_rate": 0.75,
    "expected": 0.6785714285714286,
    "median_prison_months": 24.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 4,
+   "prison_rate": 0.5,
+   "expected": 0.4055059523809524,
+   "median_prison_months": 78.0
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",
@@ -124,14 +124,7 @@
    "cases": 3,
    "prison_rate": 0.0,
    "expected": 0.16666666666666666,
-   "median_prison_months": NaN
-  },
-  {
-   "offense": "Forgery",
-   "cases": 2,
-   "prison_rate": 0.0,
-   "expected": 0.2631578947368421,
-   "median_prison_months": NaN
+   "median_prison_months": null
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
@@ -141,11 +134,18 @@
    "median_prison_months": 30.0
   },
   {
+   "offense": "Forgery",
+   "cases": 2,
+   "prison_rate": 0.0,
+   "expected": 0.2631578947368421,
+   "median_prison_months": null
+  },
+  {
    "offense": "Prostitution",
    "cases": 2,
    "prison_rate": 0.0,
    "expected": 0.0,
-   "median_prison_months": NaN
+   "median_prison_months": null
   }
  ]
 }

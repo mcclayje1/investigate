@@ -6,16 +6,16 @@
  "main_courthouse": "Bridgeview Courthouse",
  "prison_rate": 0.6389228886168911,
  "prison_rate_cmp": 0.6357868020304569,
- "expected_prison_rate": 0.6121761355110642,
- "prison_se": 0.01465804201974976,
+ "expected_prison_rate": 0.6121761355110636,
+ "prison_se": 0.014658042019749754,
  "cmp_cases": 788,
  "median_prison_months": 36.0,
- "length_ratio": 1.0374144054357464,
+ "length_ratio": 1.0374144054357461,
  "length_cases": 485,
  "trial_share": 0.0208078335373317,
  "specialty_court_share": 0.006119951040391677,
- "prison_diff_pp": 2.36106665193927,
- "prison_diff_ci95_pp": 2.872976235870953,
+ "prison_diff_pp": 2.3610666519393253,
+ "prison_diff_ci95_pp": 2.8729762358709516,
  "n_black": 689.0,
  "n_white": 41.0,
  "n_hispanic": 57.0,
@@ -56,19 +56,19 @@
    "year": 2017,
    "cases": 24,
    "prison_rate": 0.6666666666666666,
-   "expected": 0.6014043327344378
+   "expected": 0.6014043327344377
   },
   {
    "year": 2018,
    "cases": 76,
    "prison_rate": 0.6710526315789473,
-   "expected": 0.6592158046819884
+   "expected": 0.6592158046819887
   },
   {
    "year": 2019,
    "cases": 206,
    "prison_rate": 0.6116504854368932,
-   "expected": 0.6574152652144906
+   "expected": 0.6574152652144908
   },
   {
    "year": 2020,
@@ -80,7 +80,7 @@
    "year": 2021,
    "cases": 150,
    "prison_rate": 0.6866666666666666,
-   "expected": 0.6126728215612002
+   "expected": 0.6126728215612004
   },
   {
    "year": 2022,
@@ -106,28 +106,28 @@
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 310,
    "prison_rate": 0.7419354838709677,
-   "expected": 0.7081556346532322,
+   "expected": 0.7081556346532316,
    "median_prison_months": 24.0
   },
   {
    "offense": "Narcotics",
    "cases": 93,
    "prison_rate": 0.4838709677419355,
-   "expected": 0.34261080474437927,
+   "expected": 0.3426108047443792,
    "median_prison_months": 36.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 80,
    "prison_rate": 0.65,
-   "expected": 0.6747459109818211,
+   "expected": 0.6747459109818209,
    "median_prison_months": 12.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 44,
    "prison_rate": 0.5,
-   "expected": 0.48133888631004773,
+   "expected": 0.48133888631004784,
    "median_prison_months": 15.0
   },
   {
@@ -141,14 +141,14 @@
    "offense": "Burglary",
    "cases": 37,
    "prison_rate": 0.6486486486486487,
-   "expected": 0.6115949741467871,
+   "expected": 0.611594974146787,
    "median_prison_months": 54.0
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 25,
    "prison_rate": 0.52,
-   "expected": 0.5346488486442454,
+   "expected": 0.5346488486442453,
    "median_prison_months": 48.0
   },
   {
@@ -162,15 +162,8 @@
    "offense": "Retail Theft",
    "cases": 17,
    "prison_rate": 0.7058823529411765,
-   "expected": 0.6447042318686905,
+   "expected": 0.6447042318686906,
    "median_prison_months": 15.0
-  },
-  {
-   "offense": "Aggravated Fleeing and Eluding",
-   "cases": 14,
-   "prison_rate": 0.7142857142857143,
-   "expected": 0.7107142857142856,
-   "median_prison_months": 12.0
   },
   {
    "offense": "Residential Burglary",
@@ -178,6 +171,13 @@
    "prison_rate": 0.5,
    "expected": 0.6959391183529114,
    "median_prison_months": 48.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 14,
+   "prison_rate": 0.7142857142857143,
+   "expected": 0.7107142857142856,
+   "median_prison_months": 12.0
   },
   {
    "offense": "Other Offense",

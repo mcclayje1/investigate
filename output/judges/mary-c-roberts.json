@@ -6,51 +6,51 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.5223613595706619,
  "prison_rate_cmp": 0.5228290062667861,
- "expected_prison_rate": 0.5577654662716157,
- "prison_se": 0.014370628526432842,
+ "expected_prison_rate": 0.557765466271615,
+ "prison_se": 0.014370628526432876,
  "cmp_cases": 1117,
  "median_prison_months": 24.0,
- "length_ratio": 0.9565437139732734,
+ "length_ratio": 0.9565437139732752,
  "length_cases": 584,
  "trial_share": 0.08407871198568873,
  "specialty_court_share": 0.044722719141323794,
- "prison_diff_pp": -3.493646000482964,
- "prison_diff_ci95_pp": 2.816643191180837,
+ "prison_diff_pp": -3.4936460004828973,
+ "prison_diff_ci95_pp": 2.8166431911808436,
  "n_black": 915.0,
  "n_white": 84.0,
  "n_hispanic": 115.0,
- "black_white_gap_pp": 25.458903530107786,
- "hispanic_white_gap_pp": 6.0840681407623025,
+ "black_white_gap_pp": 25.458903530107772,
+ "hispanic_white_gap_pp": 6.0840681407622945,
  "bench_decisions": 172.0,
  "bench_acquittal_rate": 0.563953488372093,
  "expected_bench_acquittal_rate": 0.5908007683977193,
  "slug": "mary-c-roberts",
  "published": true,
- "black_white_gap_vs_typical_pp": 12.396402783795452,
+ "black_white_gap_vs_typical_pp": 12.39640278379542,
  "by_year": [
   {
    "year": 2011,
    "cases": 118,
    "prison_rate": 0.5508474576271186,
-   "expected": 0.502504015846748
+   "expected": 0.5025040158467482
   },
   {
    "year": 2012,
    "cases": 116,
    "prison_rate": 0.5431034482758621,
-   "expected": 0.5486972900187047
+   "expected": 0.5486972900187044
   },
   {
    "year": 2013,
    "cases": 209,
    "prison_rate": 0.5358851674641149,
-   "expected": 0.5815239564691697
+   "expected": 0.5815239564691693
   },
   {
    "year": 2014,
    "cases": 273,
    "prison_rate": 0.4908424908424908,
-   "expected": 0.5721360123946432
+   "expected": 0.5721360123946434
   },
   {
    "year": 2015,
@@ -74,7 +74,7 @@
    "year": 2021,
    "cases": 1,
    "prison_rate": 0.0,
-   "expected": NaN
+   "expected": null
   }
  ],
  "by_offense": [
@@ -82,21 +82,21 @@
    "offense": "Narcotics",
    "cases": 689,
    "prison_rate": 0.49056603773584906,
-   "expected": 0.5404883241290298,
+   "expected": 0.54048832412903,
    "median_prison_months": 24.0
   },
   {
    "offense": "Retail Theft",
    "cases": 103,
    "prison_rate": 0.4174757281553398,
-   "expected": 0.6044194919450192,
+   "expected": 0.6044194919450196,
    "median_prison_months": 12.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 61,
    "prison_rate": 0.8688524590163934,
-   "expected": 0.7569187997720095,
+   "expected": 0.7569187997720093,
    "median_prison_months": 36.0
   },
   {
@@ -124,7 +124,7 @@
    "offense": "Burglary",
    "cases": 29,
    "prison_rate": 0.6206896551724138,
-   "expected": 0.6209044763462008,
+   "expected": 0.6209044763462006,
    "median_prison_months": 51.0
   },
   {
@@ -166,14 +166,14 @@
    "offense": "Aggravated Battery Police Officer",
    "cases": 6,
    "prison_rate": 0.5,
-   "expected": 0.5840626059340933,
+   "expected": 0.5840626059340934,
    "median_prison_months": 36.0
   },
   {
    "offense": "Criminal Damage to Property",
    "cases": 6,
    "prison_rate": 0.16666666666666666,
-   "expected": 0.37193789534215066,
+   "expected": 0.3719378953421506,
    "median_prison_months": 24.0
   },
   {

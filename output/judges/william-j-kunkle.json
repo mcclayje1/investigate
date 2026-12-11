@@ -6,16 +6,16 @@
  "main_courthouse": "Bridgeview Courthouse",
  "prison_rate": 0.6575221238938053,
  "prison_rate_cmp": 0.6542649727767695,
- "expected_prison_rate": 0.5495884804535413,
- "prison_se": 0.013455247046939664,
+ "expected_prison_rate": 0.5495884804535408,
+ "prison_se": 0.013455247046939667,
  "cmp_cases": 1102,
  "median_prison_months": 36.0,
- "length_ratio": 0.9768618137627806,
+ "length_ratio": 0.9768618137627805,
  "length_cases": 720,
  "trial_share": 0.02743362831858407,
  "specialty_court_share": 0.004440497335701598,
- "prison_diff_pp": 10.46764923232283,
- "prison_diff_ci95_pp": 2.637228421200174,
+ "prison_diff_pp": 10.467649232322874,
+ "prison_diff_ci95_pp": 2.637228421200175,
  "n_black": 1011.0,
  "n_white": 25.0,
  "n_hispanic": 61.0,
@@ -23,7 +23,7 @@
  "hispanic_white_gap_pp": null,
  "bench_decisions": 65.0,
  "bench_acquittal_rate": 0.5384615384615384,
- "expected_bench_acquittal_rate": 0.5586647085758749,
+ "expected_bench_acquittal_rate": 0.558664708575875,
  "slug": "william-j-kunkle",
  "published": true,
  "black_white_gap_vs_typical_pp": null,
@@ -32,19 +32,19 @@
    "year": 2011,
    "cases": 343,
    "prison_rate": 0.6880466472303207,
-   "expected": 0.6055709942655202
+   "expected": 0.6055709942655203
   },
   {
    "year": 2012,
    "cases": 425,
    "prison_rate": 0.6611764705882353,
-   "expected": 0.5066681478541484
+   "expected": 0.5066681478541488
   },
   {
    "year": 2013,
    "cases": 326,
    "prison_rate": 0.6196319018404908,
-   "expected": 0.5381180385338086
+   "expected": 0.5381180385338087
   },
   {
    "year": 2014,
@@ -72,14 +72,14 @@
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 165,
    "prison_rate": 0.6848484848484848,
-   "expected": 0.7336102253476292,
+   "expected": 0.7336102253476294,
    "median_prison_months": 36.0
   },
   {
    "offense": "Residential Burglary",
    "cases": 66,
    "prison_rate": 0.4696969696969697,
-   "expected": 0.5785112707444022,
+   "expected": 0.5785112707444019,
    "median_prison_months": 48.0
   },
   {
@@ -93,21 +93,21 @@
    "offense": "Burglary",
    "cases": 57,
    "prison_rate": 0.5614035087719298,
-   "expected": 0.5753841310412231,
+   "expected": 0.5753841310412229,
    "median_prison_months": 48.0
   },
   {
    "offense": "Retail Theft",
    "cases": 52,
    "prison_rate": 0.8846153846153846,
-   "expected": 0.6886270048279552,
+   "expected": 0.6886270048279551,
    "median_prison_months": 18.0
   },
   {
    "offense": "Robbery",
    "cases": 49,
    "prison_rate": 0.6122448979591837,
-   "expected": 0.3708115009200162,
+   "expected": 0.3708115009200161,
    "median_prison_months": 36.0
   },
   {
@@ -135,7 +135,7 @@
    "offense": "Aggravated Battery Police Officer",
    "cases": 22,
    "prison_rate": 0.6363636363636364,
-   "expected": 0.2790765879001173,
+   "expected": 0.27907658790011736,
    "median_prison_months": 36.0
   },
   {
@@ -146,18 +146,18 @@
    "median_prison_months": 120.0
   },
   {
-   "offense": "Aggravated Fleeing and Eluding",
-   "cases": 11,
-   "prison_rate": 0.8181818181818182,
-   "expected": 0.5555555555555556,
-   "median_prison_months": 24.0
-  },
-  {
    "offense": "Aggravated Robbery",
    "cases": 11,
    "prison_rate": 0.5454545454545454,
    "expected": 0.52,
    "median_prison_months": 51.0
+  },
+  {
+   "offense": "Aggravated Fleeing and Eluding",
+   "cases": 11,
+   "prison_rate": 0.8181818181818182,
+   "expected": 0.5555555555555556,
+   "median_prison_months": 24.0
   }
  ]
 }

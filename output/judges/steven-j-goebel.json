@@ -7,56 +7,56 @@
  "prison_rate": 0.49835255354200986,
  "prison_rate_cmp": 0.4956597222222222,
  "expected_prison_rate": 0.4229396972210464,
- "prison_se": 0.011872430814618827,
+ "prison_se": 0.011872430814618829,
  "cmp_cases": 1152,
  "median_prison_months": 36.0,
- "length_ratio": 0.9952939892198968,
+ "length_ratio": 0.9952939892198981,
  "length_cases": 533,
  "trial_share": 0.032948929159802305,
  "specialty_court_share": 0.03212520593080725,
  "prison_diff_pp": 7.27200250011758,
- "prison_diff_ci95_pp": 2.3269964396652902,
+ "prison_diff_ci95_pp": 2.3269964396652907,
  "n_black": 465.0,
  "n_white": 304.0,
  "n_hispanic": 341.0,
- "black_white_gap_pp": -0.6833058380253665,
- "hispanic_white_gap_pp": -7.8830774659886025,
+ "black_white_gap_pp": -0.6833058380253734,
+ "hispanic_white_gap_pp": -7.883077465988605,
  "bench_decisions": 41.0,
  "bench_acquittal_rate": 0.7317073170731707,
  "expected_bench_acquittal_rate": 0.629147270417206,
  "slug": "steven-j-goebel",
  "published": true,
- "black_white_gap_vs_typical_pp": -13.745806584337702,
+ "black_white_gap_vs_typical_pp": -13.745806584337725,
  "by_year": [
   {
    "year": 2011,
    "cases": 48,
    "prison_rate": 0.6666666666666666,
-   "expected": 0.5779545002033128
+   "expected": 0.5779545002033127
   },
   {
    "year": 2012,
    "cases": 88,
    "prison_rate": 0.6363636363636364,
-   "expected": 0.6162049281196225
+   "expected": 0.6162049281196222
   },
   {
    "year": 2013,
    "cases": 124,
    "prison_rate": 0.6209677419354839,
-   "expected": 0.6007328947726448
+   "expected": 0.6007328947726449
   },
   {
    "year": 2014,
    "cases": 65,
    "prison_rate": 0.7076923076923077,
-   "expected": 0.6432615220052421
+   "expected": 0.6432615220052422
   },
   {
    "year": 2015,
    "cases": 67,
    "prison_rate": 0.5970149253731343,
-   "expected": 0.5693181747929746
+   "expected": 0.5693181747929745
   },
   {
    "year": 2016,
@@ -74,7 +74,7 @@
    "year": 2018,
    "cases": 226,
    "prison_rate": 0.4424778761061947,
-   "expected": 0.3772557779202485
+   "expected": 0.37725577792024867
   },
   {
    "year": 2019,
@@ -119,14 +119,14 @@
    "offense": "Aggravated DUI",
    "cases": 143,
    "prison_rate": 0.4125874125874126,
-   "expected": 0.23651180887052717,
+   "expected": 0.2365118088705272,
    "median_prison_months": 18.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 102,
    "prison_rate": 0.46078431372549017,
-   "expected": 0.37387656119341756,
+   "expected": 0.37387656119341767,
    "median_prison_months": 12.0
   },
   {
@@ -154,28 +154,28 @@
    "offense": "Retail Theft",
    "cases": 46,
    "prison_rate": 0.6304347826086957,
-   "expected": 0.4966384037507339,
+   "expected": 0.496638403750734,
    "median_prison_months": 24.0
   },
   {
    "offense": "Burglary",
    "cases": 44,
    "prison_rate": 0.5681818181818182,
-   "expected": 0.4778498898444619,
+   "expected": 0.4778498898444621,
    "median_prison_months": 48.0
   },
   {
    "offense": "Identity Theft",
    "cases": 38,
    "prison_rate": 0.47368421052631576,
-   "expected": 0.3267165814463112,
+   "expected": 0.3267165814463111,
    "median_prison_months": 54.0
   },
   {
    "offense": "Residential Burglary",
    "cases": 31,
    "prison_rate": 0.7096774193548387,
-   "expected": 0.32853539955714484,
+   "expected": 0.3285353995571448,
    "median_prison_months": 72.0
   },
   {
@@ -189,7 +189,7 @@
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 29,
    "prison_rate": 0.6551724137931034,
-   "expected": 0.565280602003949,
+   "expected": 0.5652806020039488,
    "median_prison_months": 48.0
   },
   {
@@ -203,7 +203,7 @@
    "offense": "Forgery",
    "cases": 23,
    "prison_rate": 0.2608695652173913,
-   "expected": 0.2867258936347582,
+   "expected": 0.2867258936347583,
    "median_prison_months": 24.0
   },
   {

@@ -6,27 +6,27 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.6131718395155186,
  "prison_rate_cmp": 0.6172839506172839,
- "expected_prison_rate": 0.6109010453793596,
- "prison_se": 0.012006370016853259,
+ "expected_prison_rate": 0.6109010453793609,
+ "prison_se": 0.012006370016853249,
  "cmp_cases": 1296,
  "median_prison_months": 36.0,
- "length_ratio": 1.0261997762364516,
+ "length_ratio": 1.0261997762364512,
  "length_cases": 796,
  "trial_share": 0.03709311127933384,
  "specialty_court_share": 0.010630220197418374,
- "prison_diff_pp": 0.6382905237924286,
- "prison_diff_ci95_pp": 2.3532485233032387,
+ "prison_diff_pp": 0.6382905237923064,
+ "prison_diff_ci95_pp": 2.3532485233032365,
  "n_black": 1008.0,
  "n_white": 85.0,
  "n_hispanic": 200.0,
- "black_white_gap_pp": 10.408426180358454,
+ "black_white_gap_pp": 10.40842618035846,
  "hispanic_white_gap_pp": 8.373153572636658,
  "bench_decisions": 91.0,
  "bench_acquittal_rate": 0.8131868131868132,
- "expected_bench_acquittal_rate": 0.6554124657451613,
+ "expected_bench_acquittal_rate": 0.6554124657451612,
  "slug": "ursula-walowski",
  "published": true,
- "black_white_gap_vs_typical_pp": -2.6540745659538807,
+ "black_white_gap_vs_typical_pp": -2.654074565953893,
  "by_year": [
   {
    "year": 2011,
@@ -56,13 +56,13 @@
    "year": 2016,
    "cases": 33,
    "prison_rate": 0.42424242424242425,
-   "expected": 0.566108269909001
+   "expected": 0.5661082699090008
   },
   {
    "year": 2017,
    "cases": 182,
    "prison_rate": 0.6648351648351648,
-   "expected": 0.6318756971321461
+   "expected": 0.6318756971321465
   },
   {
    "year": 2018,
@@ -74,13 +74,13 @@
    "year": 2019,
    "cases": 254,
    "prison_rate": 0.6614173228346457,
-   "expected": 0.6082575239782686
+   "expected": 0.6082575239782688
   },
   {
    "year": 2020,
    "cases": 122,
    "prison_rate": 0.36065573770491804,
-   "expected": 0.5323865990031816
+   "expected": 0.5323865990031815
   },
   {
    "year": 2021,
@@ -92,7 +92,7 @@
    "year": 2022,
    "cases": 134,
    "prison_rate": 0.7089552238805971,
-   "expected": 0.6176224250340806
+   "expected": 0.6176224250340807
   },
   {
    "year": 2023,
@@ -104,7 +104,7 @@
    "year": 2024,
    "cases": 122,
    "prison_rate": 0.5819672131147541,
-   "expected": 0.6032176998545755
+   "expected": 0.6032176998545754
   }
  ],
  "by_offense": [
@@ -112,35 +112,35 @@
    "offense": "Narcotics",
    "cases": 262,
    "prison_rate": 0.46946564885496184,
-   "expected": 0.4586155845720108,
+   "expected": 0.45861558457201096,
    "median_prison_months": 24.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 244,
    "prison_rate": 0.7581967213114754,
-   "expected": 0.7403858101823937,
+   "expected": 0.7403858101823939,
    "median_prison_months": 36.0
   },
   {
    "offense": "Burglary",
    "cases": 75,
    "prison_rate": 0.64,
-   "expected": 0.6344419577719813,
+   "expected": 0.6344419577719814,
    "median_prison_months": 60.0
   },
   {
    "offense": "Aggravated Battery Police Officer",
    "cases": 64,
    "prison_rate": 0.546875,
-   "expected": 0.5950447242803402,
+   "expected": 0.5950447242803403,
    "median_prison_months": 36.0
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 61,
    "prison_rate": 0.45901639344262296,
-   "expected": 0.5363424428199542,
+   "expected": 0.5363424428199544,
    "median_prison_months": 36.0
   },
   {
@@ -161,14 +161,14 @@
    "offense": "Sex Crimes",
    "cases": 42,
    "prison_rate": 0.6904761904761905,
-   "expected": 0.773917705504679,
+   "expected": 0.7739177055046792,
    "median_prison_months": 72.0
   },
   {
    "offense": "Residential Burglary",
    "cases": 40,
    "prison_rate": 0.8,
-   "expected": 0.7241463990026904,
+   "expected": 0.7241463990026905,
    "median_prison_months": 78.0
   },
   {
@@ -196,7 +196,7 @@
    "offense": "Armed Robbery",
    "cases": 33,
    "prison_rate": 0.9393939393939394,
-   "expected": 0.9342201335021201,
+   "expected": 0.9342201335021197,
    "median_prison_months": 120.0
   },
   {
@@ -210,7 +210,7 @@
    "offense": "Other Offense",
    "cases": 27,
    "prison_rate": 0.4074074074074074,
-   "expected": 0.47264810806477475,
+   "expected": 0.4726481080647747,
    "median_prison_months": 36.0
   }
  ]

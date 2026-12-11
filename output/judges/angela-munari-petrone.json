@@ -6,27 +6,27 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.6160420775805391,
  "prison_rate_cmp": 0.6149273447820344,
- "expected_prison_rate": 0.5780882161984328,
- "prison_se": 0.011492991408974066,
+ "expected_prison_rate": 0.5780882161984338,
+ "prison_se": 0.011492991408974055,
  "cmp_cases": 1514,
  "median_prison_months": 36.0,
- "length_ratio": 1.0186209985251486,
+ "length_ratio": 1.0186209985251489,
  "length_cases": 927,
  "trial_share": 0.03944773175542406,
  "specialty_court_share": 0.009861932938856016,
- "prison_diff_pp": 3.683912858360161,
- "prison_diff_ci95_pp": 2.2526263161589166,
+ "prison_diff_pp": 3.683912858360061,
+ "prison_diff_ci95_pp": 2.252626316158915,
  "n_black": 1142.0,
  "n_white": 97.0,
  "n_hispanic": 266.0,
  "black_white_gap_pp": 15.145684845415882,
- "hispanic_white_gap_pp": 3.960451593941187,
+ "hispanic_white_gap_pp": 3.960451593941188,
  "bench_decisions": 38.0,
  "bench_acquittal_rate": 0.6052631578947368,
  "expected_bench_acquittal_rate": 0.6656767921508374,
  "slug": "angela-munari-petrone",
  "published": true,
- "black_white_gap_vs_typical_pp": 2.0831840991035477,
+ "black_white_gap_vs_typical_pp": 2.08318409910353,
  "by_year": [
   {
    "year": 2011,
@@ -38,25 +38,25 @@
    "year": 2012,
    "cases": 95,
    "prison_rate": 0.631578947368421,
-   "expected": 0.5253272178308642
+   "expected": 0.525327217830864
   },
   {
    "year": 2013,
    "cases": 92,
    "prison_rate": 0.6521739130434783,
-   "expected": 0.5747298218651364
+   "expected": 0.5747298218651362
   },
   {
    "year": 2014,
    "cases": 97,
    "prison_rate": 0.5670103092783505,
-   "expected": 0.624371959144868
+   "expected": 0.6243719591448679
   },
   {
    "year": 2015,
    "cases": 94,
    "prison_rate": 0.5,
-   "expected": 0.5630152800706176
+   "expected": 0.5630152800706177
   },
   {
    "year": 2016,
@@ -68,25 +68,25 @@
    "year": 2017,
    "cases": 143,
    "prison_rate": 0.5804195804195804,
-   "expected": 0.5979233268759498
+   "expected": 0.5979233268759496
   },
   {
    "year": 2018,
    "cases": 158,
    "prison_rate": 0.6329113924050633,
-   "expected": 0.5847161093274821
+   "expected": 0.5847161093274817
   },
   {
    "year": 2019,
    "cases": 181,
    "prison_rate": 0.6353591160220995,
-   "expected": 0.5779220404678146
+   "expected": 0.5779220404678147
   },
   {
    "year": 2020,
    "cases": 78,
    "prison_rate": 0.6282051282051282,
-   "expected": 0.551423610445248
+   "expected": 0.5514236104452479
   },
   {
    "year": 2021,
@@ -98,19 +98,19 @@
    "year": 2022,
    "cases": 124,
    "prison_rate": 0.6370967741935484,
-   "expected": 0.5750647597000301
+   "expected": 0.57506475970003
   },
   {
    "year": 2023,
    "cases": 136,
    "prison_rate": 0.6838235294117647,
-   "expected": 0.5756390397661342
+   "expected": 0.5756390397661341
   },
   {
    "year": 2024,
    "cases": 60,
    "prison_rate": 0.5333333333333333,
-   "expected": 0.5453526545330308
+   "expected": 0.545352654533031
   }
  ],
  "by_offense": [
@@ -118,35 +118,35 @@
    "offense": "Narcotics",
    "cases": 504,
    "prison_rate": 0.5575396825396826,
-   "expected": 0.49622125543490886,
+   "expected": 0.4962212554349091,
    "median_prison_months": 24.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 250,
    "prison_rate": 0.676,
-   "expected": 0.6994474469900549,
+   "expected": 0.6994474469900548,
    "median_prison_months": 36.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 91,
    "prison_rate": 0.2967032967032967,
-   "expected": 0.3485926249221083,
+   "expected": 0.34859262492210835,
    "median_prison_months": 12.0
   },
   {
    "offense": "Burglary",
    "cases": 68,
    "prison_rate": 0.6764705882352942,
-   "expected": 0.6175408980385534,
+   "expected": 0.6175408980385532,
    "median_prison_months": 48.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 52,
    "prison_rate": 0.6538461538461539,
-   "expected": 0.624383657431436,
+   "expected": 0.6243836574314361,
    "median_prison_months": 12.0
   },
   {
@@ -181,7 +181,7 @@
    "offense": "Retail Theft",
    "cases": 40,
    "prison_rate": 0.7,
-   "expected": 0.5131146857471108,
+   "expected": 0.513114685747111,
    "median_prison_months": 21.0
   },
   {

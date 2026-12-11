@@ -6,27 +6,27 @@
  "main_courthouse": "Markham Courthouse",
  "prison_rate": 0.27245508982035926,
  "prison_rate_cmp": 0.2691131498470948,
- "expected_prison_rate": 0.42653746120313357,
- "prison_se": 0.02393898369715994,
+ "expected_prison_rate": 0.42653746120313324,
+ "prison_se": 0.02393898369715995,
  "cmp_cases": 327,
  "median_prison_months": 36.0,
  "length_ratio": 0.9426753176509113,
  "length_cases": 82,
  "trial_share": 0.36227544910179643,
  "specialty_court_share": 0.15015015015015015,
- "prison_diff_pp": -15.74243113560388,
- "prison_diff_ci95_pp": 4.692040804643349,
+ "prison_diff_pp": -15.742431135603846,
+ "prison_diff_ci95_pp": 4.69204080464335,
  "n_black": 243.0,
  "n_white": 66.0,
  "n_hispanic": 13.0,
- "black_white_gap_pp": -0.6006528395748223,
+ "black_white_gap_pp": -0.600652839574814,
  "hispanic_white_gap_pp": null,
  "bench_decisions": 171.0,
  "bench_acquittal_rate": 0.10526315789473684,
- "expected_bench_acquittal_rate": 0.34066818105013097,
+ "expected_bench_acquittal_rate": 0.340668181050131,
  "slug": "darron-edward-bowden",
  "published": true,
- "black_white_gap_vs_typical_pp": -13.663153585887157,
+ "black_white_gap_vs_typical_pp": -13.663153585887166,
  "by_year": [
   {
    "year": 2011,
@@ -44,31 +44,31 @@
    "year": 2013,
    "cases": 30,
    "prison_rate": 0.06666666666666667,
-   "expected": 0.4756079634423035
+   "expected": 0.4756079634423033
   },
   {
    "year": 2014,
    "cases": 32,
    "prison_rate": 0.15625,
-   "expected": 0.4994974201324729
+   "expected": 0.49949742013247284
   },
   {
    "year": 2015,
    "cases": 27,
    "prison_rate": 0.1111111111111111,
-   "expected": 0.39698805260247244
+   "expected": 0.39698805260247255
   },
   {
    "year": 2016,
    "cases": 23,
    "prison_rate": 0.08695652173913043,
-   "expected": 0.42623465022594514
+   "expected": 0.4262346502259451
   },
   {
    "year": 2017,
    "cases": 175,
    "prison_rate": 0.4342857142857143,
-   "expected": 0.424015878125973
+   "expected": 0.4240158781259732
   },
   {
    "year": 2018,
@@ -82,21 +82,21 @@
    "offense": "Narcotics",
    "cases": 96,
    "prison_rate": 0.16666666666666666,
-   "expected": 0.27944413958645914,
+   "expected": 0.2794441395864591,
    "median_prison_months": 12.0
   },
   {
    "offense": "Retail Theft",
    "cases": 76,
    "prison_rate": 0.14473684210526316,
-   "expected": 0.5753140138650403,
+   "expected": 0.5753140138650402,
    "median_prison_months": 12.0
   },
   {
    "offense": "Burglary",
    "cases": 22,
    "prison_rate": 0.4090909090909091,
-   "expected": 0.44424017771444235,
+   "expected": 0.4442401777144424,
    "median_prison_months": 36.0
   },
   {
@@ -117,7 +117,7 @@
    "offense": "Theft",
    "cases": 12,
    "prison_rate": 0.25,
-   "expected": 0.2951714155607599,
+   "expected": 0.2951714155607598,
    "median_prison_months": 48.0
   },
   {
@@ -131,14 +131,14 @@
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 10,
    "prison_rate": 0.3,
-   "expected": 0.29001518218623484,
+   "expected": 0.2900151821862348,
    "median_prison_months": 60.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 10,
    "prison_rate": 0.2,
-   "expected": 0.3627619047619048,
+   "expected": 0.36276190476190473,
    "median_prison_months": 12.0
   },
   {
@@ -149,25 +149,18 @@
    "median_prison_months": 24.0
   },
   {
-   "offense": "Identity Theft",
-   "cases": 8,
-   "prison_rate": 0.125,
-   "expected": 0.20158063225290115,
-   "median_prison_months": 12.0
-  },
-  {
    "offense": "Criminal Damage to Property",
    "cases": 8,
    "prison_rate": 0.125,
-   "expected": 0.31236263736263736,
+   "expected": 0.3123626373626373,
    "median_prison_months": 12.0
   },
   {
-   "offense": "Aggravated Battery Police Officer",
-   "cases": 4,
-   "prison_rate": 0.0,
-   "expected": 0.5087719298245613,
-   "median_prison_months": NaN
+   "offense": "Identity Theft",
+   "cases": 8,
+   "prison_rate": 0.125,
+   "expected": 0.20158063225290118,
+   "median_prison_months": 12.0
   },
   {
    "offense": "Aggravated Fleeing and Eluding",
@@ -175,6 +168,13 @@
    "prison_rate": 0.25,
    "expected": 0.2926829268292683,
    "median_prison_months": 12.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 4,
+   "prison_rate": 0.0,
+   "expected": 0.5087719298245613,
+   "median_prison_months": null
   },
   {
    "offense": "Sex Crimes",

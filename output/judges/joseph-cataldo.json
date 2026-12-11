@@ -6,39 +6,39 @@
  "main_courthouse": "Rolling Meadows Courthouse",
  "prison_rate": 0.2981709910676308,
  "prison_rate_cmp": 0.27394724664507175,
- "expected_prison_rate": 0.34977870212174916,
- "prison_se": 0.008724048352944777,
+ "expected_prison_rate": 0.349778702121749,
+ "prison_se": 0.008724048352944776,
  "cmp_cases": 2161,
  "median_prison_months": 24.0,
- "length_ratio": 0.9450965132944498,
+ "length_ratio": 0.9450965132944497,
  "length_cases": 543,
  "trial_share": 0.015737983836665248,
  "specialty_court_share": 0.04258943781942078,
- "prison_diff_pp": -7.583145547667741,
- "prison_diff_ci95_pp": 1.7099134771771762,
+ "prison_diff_pp": -7.5831455476677245,
+ "prison_diff_ci95_pp": 1.709913477177176,
  "n_black": 486.0,
  "n_white": 867.0,
  "n_hispanic": 706.0,
- "black_white_gap_pp": 12.154609928604806,
- "hispanic_white_gap_pp": -4.510091282027622,
+ "black_white_gap_pp": 12.154609928604817,
+ "hispanic_white_gap_pp": -4.510091282027613,
  "bench_decisions": 59.0,
  "bench_acquittal_rate": 0.6271186440677966,
- "expected_bench_acquittal_rate": 0.587104350835926,
+ "expected_bench_acquittal_rate": 0.5871043508359259,
  "slug": "joseph-cataldo",
  "published": true,
- "black_white_gap_vs_typical_pp": -0.9078908177075284,
+ "black_white_gap_vs_typical_pp": -0.9078908177075355,
  "by_year": [
   {
    "year": 2013,
    "cases": 18,
    "prison_rate": 0.3888888888888889,
-   "expected": 0.32860443389473426
+   "expected": 0.3286044338947343
   },
   {
    "year": 2014,
    "cases": 84,
    "prison_rate": 0.23809523809523808,
-   "expected": 0.35656529512102125
+   "expected": 0.3565652951210212
   },
   {
    "year": 2015,
@@ -50,7 +50,7 @@
    "year": 2016,
    "cases": 159,
    "prison_rate": 0.2641509433962264,
-   "expected": 0.4146835254164073
+   "expected": 0.41468352541640713
   },
   {
    "year": 2017,
@@ -62,19 +62,19 @@
    "year": 2018,
    "cases": 291,
    "prison_rate": 0.3127147766323024,
-   "expected": 0.4301275076128561
+   "expected": 0.4301275076128559
   },
   {
    "year": 2019,
    "cases": 307,
    "prison_rate": 0.30293159609120524,
-   "expected": 0.37071646033582106
+   "expected": 0.3707164603358211
   },
   {
    "year": 2020,
    "cases": 209,
    "prison_rate": 0.3349282296650718,
-   "expected": 0.2951874606175173
+   "expected": 0.29518746061751744
   },
   {
    "year": 2021,
@@ -86,7 +86,7 @@
    "year": 2022,
    "cases": 250,
    "prison_rate": 0.364,
-   "expected": 0.3058723489415649
+   "expected": 0.30587234894156456
   },
   {
    "year": 2023,
@@ -98,7 +98,7 @@
    "year": 2024,
    "cases": 213,
    "prison_rate": 0.2112676056338028,
-   "expected": 0.3117921421601817
+   "expected": 0.31179214216018164
   }
  ],
  "by_offense": [
@@ -106,7 +106,7 @@
    "offense": "Narcotics",
    "cases": 388,
    "prison_rate": 0.17010309278350516,
-   "expected": 0.220214334464507,
+   "expected": 0.2202143344645069,
    "median_prison_months": 12.0
   },
   {
@@ -120,14 +120,14 @@
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 324,
    "prison_rate": 0.30246913580246915,
-   "expected": 0.3681594716716266,
+   "expected": 0.3681594716716264,
    "median_prison_months": 12.0
   },
   {
    "offense": "Retail Theft",
    "cases": 247,
    "prison_rate": 0.3441295546558704,
-   "expected": 0.4205258270607228,
+   "expected": 0.42052582706072267,
    "median_prison_months": 24.0
   },
   {
@@ -141,7 +141,7 @@
    "offense": "Theft",
    "cases": 121,
    "prison_rate": 0.23140495867768596,
-   "expected": 0.18114360628728435,
+   "expected": 0.18114360628728446,
    "median_prison_months": 24.0
   },
   {
@@ -155,14 +155,14 @@
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 71,
    "prison_rate": 0.5492957746478874,
-   "expected": 0.44656792482879437,
+   "expected": 0.4465679248287944,
    "median_prison_months": 24.0
   },
   {
    "offense": "Identity Theft",
    "cases": 66,
    "prison_rate": 0.2878787878787879,
-   "expected": 0.415079365079365,
+   "expected": 0.41507936507936516,
    "median_prison_months": 36.0
   },
   {

@@ -6,16 +6,16 @@
  "main_courthouse": "Markham Courthouse",
  "prison_rate": 0.4472573839662447,
  "prison_rate_cmp": 0.45021645021645024,
- "expected_prison_rate": 0.4725996905453864,
- "prison_se": 0.02821525420062381,
+ "expected_prison_rate": 0.4725996905453867,
+ "prison_se": 0.028215254200623825,
  "cmp_cases": 231,
  "median_prison_months": 36.0,
  "length_ratio": 0.9598670696728517,
  "length_cases": 102,
  "trial_share": 0.13924050632911392,
  "specialty_court_share": 0.00425531914893617,
- "prison_diff_pp": -2.238324032893618,
- "prison_diff_ci95_pp": 5.530189823322267,
+ "prison_diff_pp": -2.238324032893646,
+ "prison_diff_ci95_pp": 5.530189823322269,
  "n_black": 170.0,
  "n_white": 36.0,
  "n_hispanic": 21.0,
@@ -38,7 +38,7 @@
    "year": 2014,
    "cases": 62,
    "prison_rate": 0.3387096774193548,
-   "expected": 0.46473966652789467
+   "expected": 0.4647396665278946
   },
   {
    "year": 2015,
@@ -50,7 +50,7 @@
    "year": 2016,
    "cases": 40,
    "prison_rate": 0.65,
-   "expected": 0.5123896293498876
+   "expected": 0.5123896293498875
   },
   {
    "year": 2017,
@@ -68,7 +68,7 @@
    "year": 2019,
    "cases": 11,
    "prison_rate": 0.5454545454545454,
-   "expected": 0.762936083524319
+   "expected": 0.7629360835243189
   },
   {
    "year": 2020,
@@ -88,7 +88,7 @@
    "offense": "Narcotics",
    "cases": 56,
    "prison_rate": 0.2857142857142857,
-   "expected": 0.3260914743785314,
+   "expected": 0.3260914743785313,
    "median_prison_months": 30.0
   },
   {
@@ -116,7 +116,7 @@
    "offense": "Armed Robbery",
    "cases": 16,
    "prison_rate": 0.9375,
-   "expected": 0.948288287067158,
+   "expected": 0.9482882870671582,
    "median_prison_months": 120.0
   },
   {
@@ -141,13 +141,6 @@
    "median_prison_months": 36.0
   },
   {
-   "offense": "Retail Theft",
-   "cases": 7,
-   "prison_rate": 0.5714285714285714,
-   "expected": 0.3913370582199474,
-   "median_prison_months": 24.0
-  },
-  {
    "offense": "Other Offense",
    "cases": 7,
    "prison_rate": 0.2857142857142857,
@@ -155,11 +148,11 @@
    "median_prison_months": 12.0
   },
   {
-   "offense": "Aggravated DUI",
+   "offense": "Retail Theft",
    "cases": 7,
-   "prison_rate": 0.0,
-   "expected": 0.3450310559006211,
-   "median_prison_months": NaN
+   "prison_rate": 0.5714285714285714,
+   "expected": 0.3913370582199474,
+   "median_prison_months": 24.0
   },
   {
    "offense": "Aggravated Fleeing and Eluding",
@@ -167,6 +160,13 @@
    "prison_rate": 0.5714285714285714,
    "expected": 0.3218142128144839,
    "median_prison_months": 20.0
+  },
+  {
+   "offense": "Aggravated DUI",
+   "cases": 7,
+   "prison_rate": 0.0,
+   "expected": 0.3450310559006211,
+   "median_prison_months": null
   },
   {
    "offense": "Aggravated Battery Police Officer",
@@ -179,15 +179,15 @@
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 6,
    "prison_rate": 0.16666666666666666,
-   "expected": 0.47815163519747567,
+   "expected": 0.47815163519747556,
    "median_prison_months": 72.0
   },
   {
-   "offense": "PROMIS Conversion",
+   "offense": "Identity Theft",
    "cases": 5,
-   "prison_rate": 0.6,
-   "expected": 0.5214285714285715,
-   "median_prison_months": 48.0
+   "prison_rate": 0.4,
+   "expected": 0.38202614379084965,
+   "median_prison_months": 42.0
   }
  ]
 }

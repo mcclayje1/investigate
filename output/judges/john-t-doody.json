@@ -6,16 +6,16 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.3996569468267582,
  "prison_rate_cmp": 0.3993115318416523,
- "expected_prison_rate": 0.5222134775705959,
- "prison_se": 0.02043399876559191,
+ "expected_prison_rate": 0.522213477570596,
+ "prison_se": 0.020433998765591935,
  "cmp_cases": 581,
  "median_prison_months": 36.0,
- "length_ratio": 1.0581956335071971,
+ "length_ratio": 1.0581956335071954,
  "length_cases": 231,
  "trial_share": 0.08576329331046312,
  "specialty_court_share": 0.010291595197255575,
- "prison_diff_pp": -12.29019457289436,
- "prison_diff_ci95_pp": 4.005063758056014,
+ "prison_diff_pp": -12.29019457289437,
+ "prison_diff_ci95_pp": 4.005063758056019,
  "n_black": 477.0,
  "n_white": 34.0,
  "n_hispanic": 68.0,
@@ -32,19 +32,19 @@
    "year": 2011,
    "cases": 317,
    "prison_rate": 0.4195583596214511,
-   "expected": 0.517909367842822
+   "expected": 0.5179093678428219
   },
   {
    "year": 2012,
    "cases": 257,
    "prison_rate": 0.38132295719844356,
-   "expected": 0.5259320627269795
+   "expected": 0.5259320627269787
   },
   {
    "year": 2013,
    "cases": 9,
    "prison_rate": 0.2222222222222222,
-   "expected": 0.5684538741068449
+   "expected": 0.5684538741068448
   }
  ],
  "by_offense": [
@@ -52,7 +52,7 @@
    "offense": "Narcotics",
    "cases": 536,
    "prison_rate": 0.3917910447761194,
-   "expected": 0.5101609739480617,
+   "expected": 0.510160973948062,
    "median_prison_months": 36.0
   },
   {
@@ -70,18 +70,18 @@
    "median_prison_months": 24.0
   },
   {
+   "offense": "Possession of Contraband in Penal Institution",
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": null,
+   "median_prison_months": null
+  },
+  {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 1,
    "prison_rate": 1.0,
    "expected": 0.7829457364341085,
    "median_prison_months": 78.0
-  },
-  {
-   "offense": "Possession of Contraband in Penal Institution",
-   "cases": 1,
-   "prison_rate": 0.0,
-   "expected": NaN,
-   "median_prison_months": NaN
   }
  ]
 }

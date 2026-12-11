@@ -6,16 +6,16 @@
  "main_courthouse": "Maywood Courthouse",
  "prison_rate": 0.319047619047619,
  "prison_rate_cmp": 0.32211538461538464,
- "expected_prison_rate": 0.34825371630242014,
- "prison_se": 0.029841916767580526,
+ "expected_prison_rate": 0.34825371630242025,
+ "prison_se": 0.02984191676758053,
  "cmp_cases": 208,
  "median_prison_months": 18.0,
- "length_ratio": 0.9193763011155359,
+ "length_ratio": 0.9193763011155357,
  "length_cases": 65,
  "trial_share": 0.0,
  "specialty_court_share": 0.01904761904761905,
- "prison_diff_pp": -2.61383316870355,
- "prison_diff_ci95_pp": 5.849015686445783,
+ "prison_diff_pp": -2.613833168703561,
+ "prison_diff_ci95_pp": 5.849015686445784,
  "n_black": 81.0,
  "n_white": 48.0,
  "n_hispanic": 58.0,
@@ -58,35 +58,35 @@
    "offense": "Retail Theft",
    "cases": 75,
    "prison_rate": 0.49333333333333335,
-   "expected": 0.5406002400960387,
+   "expected": 0.5406002400960386,
    "median_prison_months": 12.0
   },
   {
    "offense": "Narcotics",
    "cases": 37,
    "prison_rate": 0.10810810810810811,
-   "expected": 0.1484208718251271,
+   "expected": 0.14842087182512714,
    "median_prison_months": 18.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 24,
    "prison_rate": 0.20833333333333334,
-   "expected": 0.1907803683594166,
+   "expected": 0.19078036835941667,
    "median_prison_months": 15.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 22,
    "prison_rate": 0.2727272727272727,
-   "expected": 0.31452184179456905,
+   "expected": 0.3145218417945691,
    "median_prison_months": 15.0
   },
   {
    "offense": "Theft",
    "cases": 13,
    "prison_rate": 0.38461538461538464,
-   "expected": 0.2062588904694168,
+   "expected": 0.20625889046941676,
    "median_prison_months": 24.0
   },
   {
@@ -115,35 +115,21 @@
    "cases": 4,
    "prison_rate": 0.0,
    "expected": 0.25,
-   "median_prison_months": NaN
+   "median_prison_months": null
   },
   {
    "offense": "Robbery",
    "cases": 3,
    "prison_rate": 0.0,
    "expected": 0.4615384615384615,
-   "median_prison_months": NaN
+   "median_prison_months": null
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 2,
    "prison_rate": 0.0,
    "expected": 0.5921052631578947,
-   "median_prison_months": NaN
-  },
-  {
-   "offense": "Fraudulent ID",
-   "cases": 2,
-   "prison_rate": 0.0,
-   "expected": NaN,
-   "median_prison_months": NaN
-  },
-  {
-   "offense": "Violation Order Of Protection",
-   "cases": 2,
-   "prison_rate": 0.5,
-   "expected": 0.0,
-   "median_prison_months": 24.0
+   "median_prison_months": null
   },
   {
    "offense": "Other Offense",
@@ -153,11 +139,25 @@
    "median_prison_months": 24.0
   },
   {
-   "offense": "UUW - Unlawful Use of Weapon",
+   "offense": "Fraudulent ID",
+   "cases": 2,
+   "prison_rate": 0.0,
+   "expected": null,
+   "median_prison_months": null
+  },
+  {
+   "offense": "Violation Order Of Protection",
+   "cases": 2,
+   "prison_rate": 0.5,
+   "expected": 0.0,
+   "median_prison_months": 24.0
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
    "cases": 1,
-   "prison_rate": 1.0,
-   "expected": 0.8823529411764706,
-   "median_prison_months": 36.0
+   "prison_rate": 0.0,
+   "expected": 0.09090909090909091,
+   "median_prison_months": null
   }
  ]
 }

@@ -6,39 +6,39 @@
  "main_courthouse": "Skokie Courthouse",
  "prison_rate": 0.5035128805620609,
  "prison_rate_cmp": 0.5035460992907801,
- "expected_prison_rate": 0.5630752393134983,
- "prison_se": 0.021517171974723557,
+ "expected_prison_rate": 0.5630752393134981,
+ "prison_se": 0.021517171974723564,
  "cmp_cases": 423,
  "median_prison_months": 36.0,
- "length_ratio": 0.9373356570915109,
+ "length_ratio": 0.9373356570915102,
  "length_cases": 211,
  "trial_share": 0.01639344262295082,
  "specialty_court_share": 0.00702576112412178,
- "prison_diff_pp": -5.952914002271825,
- "prison_diff_ci95_pp": 4.217365707045817,
+ "prison_diff_pp": -5.952914002271803,
+ "prison_diff_ci95_pp": 4.217365707045818,
  "n_black": 183.0,
  "n_white": 76.0,
  "n_hispanic": 157.0,
- "black_white_gap_pp": 12.570428044211598,
- "hispanic_white_gap_pp": -9.063606009140956,
+ "black_white_gap_pp": 12.570428044211601,
+ "hispanic_white_gap_pp": -9.06360600914096,
  "bench_decisions": 53.0,
  "bench_acquittal_rate": 0.5094339622641509,
  "expected_bench_acquittal_rate": 0.5275509027860129,
  "slug": "michael-j-howlett",
  "published": true,
- "black_white_gap_vs_typical_pp": -0.49207270210073695,
+ "black_white_gap_vs_typical_pp": -0.49207270210075116,
  "by_year": [
   {
    "year": 2011,
    "cases": 84,
    "prison_rate": 0.5238095238095238,
-   "expected": 0.5834194143374084
+   "expected": 0.583419414337408
   },
   {
    "year": 2012,
    "cases": 311,
    "prison_rate": 0.49517684887459806,
-   "expected": 0.5691737472196581
+   "expected": 0.5691737472196573
   },
   {
    "year": 2013,
@@ -58,7 +58,7 @@
    "offense": "Narcotics",
    "cases": 102,
    "prison_rate": 0.43137254901960786,
-   "expected": 0.48264393124868094,
+   "expected": 0.4826439312486809,
    "median_prison_months": 12.0
   },
   {
@@ -72,7 +72,7 @@
    "offense": "Retail Theft",
    "cases": 53,
    "prison_rate": 0.6037735849056604,
-   "expected": 0.685399299892023,
+   "expected": 0.6853992998920229,
    "median_prison_months": 12.0
   },
   {
@@ -93,7 +93,7 @@
    "offense": "Residential Burglary",
    "cases": 25,
    "prison_rate": 0.8,
-   "expected": 0.735432698038094,
+   "expected": 0.7354326980380939,
    "median_prison_months": 48.0
   },
   {
@@ -128,7 +128,7 @@
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 10,
    "prison_rate": 0.8,
-   "expected": 0.5960626453971419,
+   "expected": 0.5960626453971418,
    "median_prison_months": 60.0
   },
   {
@@ -149,7 +149,7 @@
    "offense": "Aggravated Robbery",
    "cases": 6,
    "prison_rate": 0.5,
-   "expected": 0.7141779788838614,
+   "expected": 0.7141779788838613,
    "median_prison_months": 72.0
   },
   {

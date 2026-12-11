@@ -1,0 +1,39 @@
+---
+import "../styles/global.css";
+interface Props { title: string; description: string; jsonLd?: object }
+const { title, description, jsonLd } = Astro.props;
+const SITE = "Cook County Judge Tracker";
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title === SITE ? SITE : `${title} | ${SITE}`}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/">{SITE}</a>
+        <nav>
+          <a href="/">Judges</a>
+          <a href="/courthouses/">Courthouses</a>
+          <a href="/methodology/">Methodology</a>
+        </nav>
+      </div>
+    </header>
+    <main><div class="wrap"><slot /></div></main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>Statistics are computed from felony case data published by the Cook County State's Attorney's Office (2011–2024). They describe outcomes in each judge's courtroom, which prosecutors, plea agreements and case assignment also shape. They are not a measure of any judge's fairness or legal ability. Not legal advice. <a href="/methodology/">How we calculate this</a>.</p>
+      </div>
+    </footer>
+    <div class="tooltip" id="tooltip" role="status" aria-live="polite"></div>
+  </body>
+</html>

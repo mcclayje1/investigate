@@ -6,27 +6,27 @@
  "main_courthouse": "Skokie Courthouse",
  "prison_rate": 0.4450373532550694,
  "prison_rate_cmp": 0.4402234636871508,
- "expected_prison_rate": 0.5233730956666588,
- "prison_se": 0.014503923245318164,
+ "expected_prison_rate": 0.5233730956666591,
+ "prison_se": 0.014503923245318165,
  "cmp_cases": 895,
  "median_prison_months": 36.0,
- "length_ratio": 0.9850866863379786,
+ "length_ratio": 0.9850866863379785,
  "length_cases": 382,
  "trial_share": 0.05869797225186766,
  "specialty_court_share": 0.09711846318036287,
- "prison_diff_pp": -8.314963197950798,
- "prison_diff_ci95_pp": 2.84276895608236,
+ "prison_diff_pp": -8.314963197950831,
+ "prison_diff_ci95_pp": 2.8427689560823604,
  "n_black": 456.0,
  "n_white": 158.0,
  "n_hispanic": 266.0,
- "black_white_gap_pp": 13.315351487350075,
- "hispanic_white_gap_pp": 14.623674535534443,
+ "black_white_gap_pp": 13.315351487350064,
+ "hispanic_white_gap_pp": 14.62367453553443,
  "bench_decisions": 4.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
  "slug": "aleksandra-gillespie",
  "published": true,
- "black_white_gap_vs_typical_pp": 0.2528507410377401,
+ "black_white_gap_vs_typical_pp": 0.25285074103771166,
  "by_year": [
   {
    "year": 2016,
@@ -44,7 +44,7 @@
    "year": 2018,
    "cases": 41,
    "prison_rate": 0.12195121951219512,
-   "expected": 0.6128927496147663
+   "expected": 0.6128927496147659
   },
   {
    "year": 2019,
@@ -68,13 +68,13 @@
    "year": 2022,
    "cases": 156,
    "prison_rate": 0.5448717948717948,
-   "expected": 0.5893080800192678
+   "expected": 0.5893080800192679
   },
   {
    "year": 2023,
    "cases": 282,
    "prison_rate": 0.44680851063829785,
-   "expected": 0.4913561488386853
+   "expected": 0.49135614883868517
   },
   {
    "year": 2024,
@@ -95,28 +95,28 @@
    "offense": "Narcotics",
    "cases": 128,
    "prison_rate": 0.2890625,
-   "expected": 0.39368449956828794,
+   "expected": 0.3936844995682881,
    "median_prison_months": 24.0
   },
   {
    "offense": "Retail Theft",
    "cases": 101,
    "prison_rate": 0.38613861386138615,
-   "expected": 0.6505847902281897,
+   "expected": 0.6505847902281898,
    "median_prison_months": 12.0
   },
   {
    "offense": "Burglary",
    "cases": 99,
    "prison_rate": 0.48484848484848486,
-   "expected": 0.6087769057260479,
+   "expected": 0.608776905726048,
    "median_prison_months": 48.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 67,
    "prison_rate": 0.34328358208955223,
-   "expected": 0.250298686341525,
+   "expected": 0.25029868634152497,
    "median_prison_months": 18.0
   },
   {
@@ -144,7 +144,7 @@
    "offense": "Theft",
    "cases": 34,
    "prison_rate": 0.29411764705882354,
-   "expected": 0.4423873041366926,
+   "expected": 0.4423873041366925,
    "median_prison_months": 24.0
   },
   {
@@ -169,17 +169,17 @@
    "median_prison_months": 60.0
   },
   {
+   "offense": "Robbery",
+   "cases": 16,
+   "prison_rate": 0.625,
+   "expected": 0.6540608404099454,
+   "median_prison_months": 36.0
+  },
+  {
    "offense": "Other Offense",
    "cases": 16,
    "prison_rate": 0.4375,
    "expected": 0.46235902255639094,
-   "median_prison_months": 36.0
-  },
-  {
-   "offense": "Robbery",
-   "cases": 16,
-   "prison_rate": 0.625,
-   "expected": 0.6540608404099453,
    "median_prison_months": 36.0
   },
   {

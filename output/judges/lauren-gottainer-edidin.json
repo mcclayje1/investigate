@@ -6,27 +6,27 @@
  "main_courthouse": "Skokie Courthouse",
  "prison_rate": 0.485006518904824,
  "prison_rate_cmp": 0.4824007220216607,
- "expected_prison_rate": 0.5338300175836883,
- "prison_se": 0.009199442496919936,
+ "expected_prison_rate": 0.5338300175836886,
+ "prison_se": 0.009199442496919927,
  "cmp_cases": 2216,
  "median_prison_months": 36.0,
- "length_ratio": 0.9461808481589029,
+ "length_ratio": 0.946180848158903,
  "length_cases": 1041,
  "trial_share": 0.05084745762711865,
  "specialty_court_share": 0.026956521739130435,
- "prison_diff_pp": -5.1429295562027635,
- "prison_diff_ci95_pp": 1.8030907293963074,
+ "prison_diff_pp": -5.142929556202796,
+ "prison_diff_ci95_pp": 1.8030907293963057,
  "n_black": 957.0,
  "n_white": 631.0,
  "n_hispanic": 549.0,
- "black_white_gap_pp": 14.443593179449662,
- "hispanic_white_gap_pp": 9.175436213441825,
+ "black_white_gap_pp": 14.443593179449648,
+ "hispanic_white_gap_pp": 9.175436213441818,
  "bench_decisions": 76.0,
  "bench_acquittal_rate": 0.7763157894736842,
  "expected_bench_acquittal_rate": 0.5788056169248759,
  "slug": "lauren-gottainer-edidin",
  "published": true,
- "black_white_gap_vs_typical_pp": 1.3810924331373275,
+ "black_white_gap_vs_typical_pp": 1.3810924331372956,
  "by_year": [
   {
    "year": 2011,
@@ -38,43 +38,43 @@
    "year": 2012,
    "cases": 217,
    "prison_rate": 0.5622119815668203,
-   "expected": 0.563505667747881
+   "expected": 0.5635056677478809
   },
   {
    "year": 2013,
    "cases": 224,
    "prison_rate": 0.5223214285714286,
-   "expected": 0.5554559576317147
+   "expected": 0.555455957631715
   },
   {
    "year": 2014,
    "cases": 246,
    "prison_rate": 0.483739837398374,
-   "expected": 0.5442496144394888
+   "expected": 0.544249614439489
   },
   {
    "year": 2015,
    "cases": 269,
    "prison_rate": 0.37174721189591076,
-   "expected": 0.5160237161859244
+   "expected": 0.5160237161859241
   },
   {
    "year": 2016,
    "cases": 245,
    "prison_rate": 0.42857142857142855,
-   "expected": 0.4851480836385895
+   "expected": 0.48514808363858963
   },
   {
    "year": 2017,
    "cases": 244,
    "prison_rate": 0.36885245901639346,
-   "expected": 0.5183748536258966
+   "expected": 0.5183748536258964
   },
   {
    "year": 2018,
    "cases": 146,
    "prison_rate": 0.410958904109589,
-   "expected": 0.49532989246275794
+   "expected": 0.49532989246275816
   },
   {
    "year": 2019,
@@ -92,19 +92,19 @@
    "year": 2021,
    "cases": 137,
    "prison_rate": 0.5693430656934306,
-   "expected": 0.5425885382137899
+   "expected": 0.54258853821379
   },
   {
    "year": 2022,
    "cases": 133,
    "prison_rate": 0.6842105263157895,
-   "expected": 0.592680252550085
+   "expected": 0.5926802525500852
   },
   {
    "year": 2023,
    "cases": 148,
    "prison_rate": 0.5,
-   "expected": 0.5142062918586289
+   "expected": 0.5142062918586288
   },
   {
    "year": 2024,
@@ -118,7 +118,7 @@
    "offense": "Retail Theft",
    "cases": 327,
    "prison_rate": 0.4740061162079511,
-   "expected": 0.6242945471226923,
+   "expected": 0.6242945471226929,
    "median_prison_months": 18.0
   },
   {
@@ -132,49 +132,49 @@
    "offense": "Aggravated DUI",
    "cases": 248,
    "prison_rate": 0.27419354838709675,
-   "expected": 0.2704071772246683,
+   "expected": 0.2704071772246682,
    "median_prison_months": 36.0
   },
   {
    "offense": "Burglary",
    "cases": 221,
    "prison_rate": 0.5610859728506787,
-   "expected": 0.6202187897632389,
+   "expected": 0.620218789763239,
    "median_prison_months": 48.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 183,
    "prison_rate": 0.6994535519125683,
-   "expected": 0.6128611633530251,
+   "expected": 0.6128611633530249,
    "median_prison_months": 24.0
   },
   {
    "offense": "Theft",
    "cases": 147,
    "prison_rate": 0.3877551020408163,
-   "expected": 0.4788919089002892,
+   "expected": 0.47889190890028943,
    "median_prison_months": 24.0
   },
   {
    "offense": "Residential Burglary",
    "cases": 110,
    "prison_rate": 0.5818181818181818,
-   "expected": 0.756153539726619,
+   "expected": 0.7561535397266193,
    "median_prison_months": 54.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 80,
    "prison_rate": 0.4625,
-   "expected": 0.537602165856687,
+   "expected": 0.5376021658566869,
    "median_prison_months": 12.0
   },
   {
    "offense": "Identity Theft",
    "cases": 76,
    "prison_rate": 0.34210526315789475,
-   "expected": 0.3572380160334122,
+   "expected": 0.3572380160334124,
    "median_prison_months": 36.0
   },
   {
@@ -188,21 +188,21 @@
    "offense": "Armed Robbery",
    "cases": 63,
    "prison_rate": 0.9206349206349206,
-   "expected": 0.9708689803605056,
+   "expected": 0.9708689803605058,
    "median_prison_months": 96.0
   },
   {
    "offense": "Forgery",
    "cases": 63,
    "prison_rate": 0.36507936507936506,
-   "expected": 0.4055771845260166,
+   "expected": 0.40557718452601654,
    "median_prison_months": 30.0
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 61,
    "prison_rate": 0.5737704918032787,
-   "expected": 0.5606373125666602,
+   "expected": 0.5606373125666604,
    "median_prison_months": 36.0
   },
   {

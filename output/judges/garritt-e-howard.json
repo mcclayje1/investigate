@@ -6,51 +6,51 @@
  "main_courthouse": "Skokie Courthouse",
  "prison_rate": 0.49025069637883006,
  "prison_rate_cmp": 0.48946360153256707,
- "expected_prison_rate": 0.5340471691419917,
+ "expected_prison_rate": 0.5340471691419926,
  "prison_se": 0.013704345495601856,
  "cmp_cases": 1044,
  "median_prison_months": 48.0,
- "length_ratio": 1.0642272510661062,
+ "length_ratio": 1.064227251066106,
  "length_cases": 501,
  "trial_share": 0.029712163416898793,
  "specialty_court_share": 0.02042711234911792,
- "prison_diff_pp": -4.458356760942461,
+ "prison_diff_pp": -4.45835676094255,
  "prison_diff_ci95_pp": 2.6860517171379636,
  "n_black": 390.0,
  "n_white": 400.0,
  "n_hispanic": 210.0,
- "black_white_gap_pp": 14.964926697122044,
- "hispanic_white_gap_pp": -4.789070298546328,
+ "black_white_gap_pp": 14.964926697122033,
+ "hispanic_white_gap_pp": -4.789070298546329,
  "bench_decisions": 85.0,
  "bench_acquittal_rate": 0.6588235294117647,
  "expected_bench_acquittal_rate": 0.572107319405087,
  "slug": "garritt-e-howard",
  "published": true,
- "black_white_gap_vs_typical_pp": 1.9024259508097092,
+ "black_white_gap_vs_typical_pp": 1.9024259508096808,
  "by_year": [
   {
    "year": 2011,
    "cases": 276,
    "prison_rate": 0.5072463768115942,
-   "expected": 0.542498387925479
+   "expected": 0.5424983879254792
   },
   {
    "year": 2012,
    "cases": 266,
    "prison_rate": 0.47368421052631576,
-   "expected": 0.5588843678961325
+   "expected": 0.5588843678961327
   },
   {
    "year": 2013,
    "cases": 373,
    "prison_rate": 0.48257372654155495,
-   "expected": 0.5256512251563149
+   "expected": 0.5256512251563145
   },
   {
    "year": 2014,
    "cases": 162,
    "prison_rate": 0.5061728395061729,
-   "expected": 0.49678628422413407
+   "expected": 0.49678628422413346
   }
  ],
  "by_offense": [
@@ -58,7 +58,7 @@
    "offense": "Narcotics",
    "cases": 158,
    "prison_rate": 0.3924050632911392,
-   "expected": 0.4765931468470128,
+   "expected": 0.476593146847013,
    "median_prison_months": 33.0
   },
   {
@@ -79,14 +79,14 @@
    "offense": "Aggravated DUI",
    "cases": 123,
    "prison_rate": 0.21951219512195122,
-   "expected": 0.2632527644399898,
+   "expected": 0.2632527644399897,
    "median_prison_months": 36.0
   },
   {
    "offense": "Residential Burglary",
    "cases": 75,
    "prison_rate": 0.76,
-   "expected": 0.7292061641559339,
+   "expected": 0.7292061641559332,
    "median_prison_months": 60.0
   },
   {
@@ -100,28 +100,28 @@
    "offense": "Theft",
    "cases": 62,
    "prison_rate": 0.5806451612903226,
-   "expected": 0.4854787900308385,
+   "expected": 0.48547879003083844,
    "median_prison_months": 48.0
   },
   {
    "offense": "Identity Theft",
    "cases": 49,
    "prison_rate": 0.30612244897959184,
-   "expected": 0.2752525252525252,
+   "expected": 0.2752525252525253,
    "median_prison_months": 48.0
   },
   {
    "offense": "Forgery",
    "cases": 30,
    "prison_rate": 0.4666666666666667,
-   "expected": 0.43258341933264527,
+   "expected": 0.4325834193326454,
    "median_prison_months": 36.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 25,
    "prison_rate": 0.6,
-   "expected": 0.545866580866581,
+   "expected": 0.5458665808665809,
    "median_prison_months": 15.0
   },
   {
@@ -142,14 +142,14 @@
    "offense": "Aggravated Battery",
    "cases": 20,
    "prison_rate": 0.3,
-   "expected": 0.5044563279857398,
+   "expected": 0.5044563279857397,
    "median_prison_months": 30.0
   },
   {
    "offense": "Robbery",
    "cases": 19,
    "prison_rate": 0.47368421052631576,
-   "expected": 0.6791051440819242,
+   "expected": 0.6791051440819241,
    "median_prison_months": 48.0
   },
   {

@@ -6,27 +6,27 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.3392517438173748,
  "prison_rate_cmp": 0.3392517438173748,
- "expected_prison_rate": 0.5500361351560875,
- "prison_se": 0.012353661362608494,
+ "expected_prison_rate": 0.550036135156086,
+ "prison_se": 0.012353661362608454,
  "cmp_cases": 1577,
  "median_prison_months": 24.0,
- "length_ratio": 0.9468373607337066,
+ "length_ratio": 0.9468373607337074,
  "length_cases": 533,
  "trial_share": 0.033608116677235254,
  "specialty_court_share": 0.0031705770450221942,
- "prison_diff_pp": -21.078439133871274,
- "prison_diff_ci95_pp": 2.4213176270712644,
+ "prison_diff_pp": -21.078439133871118,
+ "prison_diff_ci95_pp": 2.421317627071257,
  "n_black": 1352.0,
  "n_white": 67.0,
  "n_hispanic": 152.0,
- "black_white_gap_pp": 23.69476719201445,
+ "black_white_gap_pp": 23.69476719201444,
  "hispanic_white_gap_pp": 12.184124982153023,
  "bench_decisions": 158.0,
  "bench_acquittal_rate": 0.5569620253164557,
- "expected_bench_acquittal_rate": 0.5229335165754713,
+ "expected_bench_acquittal_rate": 0.5229335165754714,
  "slug": "raymond-myles",
  "published": true,
- "black_white_gap_vs_typical_pp": 10.632266445702115,
+ "black_white_gap_vs_typical_pp": 10.632266445702086,
  "by_year": [
   {
    "year": 2011,
@@ -38,19 +38,19 @@
    "year": 2012,
    "cases": 322,
    "prison_rate": 0.27639751552795033,
-   "expected": 0.5400621465815267
+   "expected": 0.5400621465815272
   },
   {
    "year": 2013,
    "cases": 218,
    "prison_rate": 0.3165137614678899,
-   "expected": 0.5903321336385533
+   "expected": 0.5903321336385535
   },
   {
    "year": 2014,
    "cases": 284,
    "prison_rate": 0.35563380281690143,
-   "expected": 0.5781038864291498
+   "expected": 0.5781038864291491
   },
   {
    "year": 2015,
@@ -62,13 +62,13 @@
    "year": 2016,
    "cases": 247,
    "prison_rate": 0.4777327935222672,
-   "expected": 0.5470299614927852
+   "expected": 0.5470299614927857
   },
   {
    "year": 2017,
    "cases": 38,
    "prison_rate": 0.47368421052631576,
-   "expected": 0.5732499493284822
+   "expected": 0.5732499493284821
   }
  ],
  "by_offense": [
@@ -76,14 +76,14 @@
    "offense": "Narcotics",
    "cases": 1383,
    "prison_rate": 0.3123644251626898,
-   "expected": 0.537623756562105,
+   "expected": 0.5376237565621036,
    "median_prison_months": 24.0
   },
   {
    "offense": "Escape - Failure to Return",
    "cases": 129,
    "prison_rate": 0.5503875968992248,
-   "expected": 0.6668652045844768,
+   "expected": 0.6668652045844772,
    "median_prison_months": 24.0
   },
   {
@@ -101,13 +101,6 @@
    "median_prison_months": 36.0
   },
   {
-   "offense": "Burglary",
-   "cases": 3,
-   "prison_rate": 0.0,
-   "expected": 0.5433070866141733,
-   "median_prison_months": NaN
-  },
-  {
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 3,
    "prison_rate": 0.3333333333333333,
@@ -115,32 +108,18 @@
    "median_prison_months": 60.0
   },
   {
+   "offense": "Burglary",
+   "cases": 3,
+   "prison_rate": 0.0,
+   "expected": 0.5433070866141733,
+   "median_prison_months": null
+  },
+  {
    "offense": "Criminal Damage to Property",
    "cases": 2,
    "prison_rate": 0.0,
    "expected": 0.3756998880179171,
-   "median_prison_months": NaN
-  },
-  {
-   "offense": "Failure to Register as a Sex Offender",
-   "cases": 1,
-   "prison_rate": 0.0,
-   "expected": 0.65,
-   "median_prison_months": NaN
-  },
-  {
-   "offense": "Aggravated Battery Police Officer",
-   "cases": 1,
-   "prison_rate": 1.0,
-   "expected": 0.55,
-   "median_prison_months": 36.0
-  },
-  {
-   "offense": "Aggravated DUI",
-   "cases": 1,
-   "prison_rate": 0.0,
-   "expected": 0.2417910447761194,
-   "median_prison_months": NaN
+   "median_prison_months": null
   },
   {
    "offense": "Forgery",
@@ -150,6 +129,27 @@
    "median_prison_months": 24.0
   },
   {
+   "offense": "Failure to Register as a Sex Offender",
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.65,
+   "median_prison_months": null
+  },
+  {
+   "offense": "Retail Theft",
+   "cases": 1,
+   "prison_rate": 0.0,
+   "expected": 0.604982206405694,
+   "median_prison_months": null
+  },
+  {
+   "offense": "Aggravated Battery Police Officer",
+   "cases": 1,
+   "prison_rate": 1.0,
+   "expected": 0.55,
+   "median_prison_months": 36.0
+  },
+  {
    "offense": "Possession of Contraband in Penal Institution",
    "cases": 1,
    "prison_rate": 1.0,
@@ -157,11 +157,11 @@
    "median_prison_months": 48.0
   },
   {
-   "offense": "Retail Theft",
+   "offense": "Aggravated DUI",
    "cases": 1,
    "prison_rate": 0.0,
-   "expected": 0.604982206405694,
-   "median_prison_months": NaN
+   "expected": 0.2417910447761194,
+   "median_prison_months": null
   }
  ]
 }

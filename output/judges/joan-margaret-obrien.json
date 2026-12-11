@@ -6,27 +6,27 @@
  "main_courthouse": "Bridgeview Courthouse",
  "prison_rate": 0.6103559870550161,
  "prison_rate_cmp": 0.6042780748663101,
- "expected_prison_rate": 0.5732500612597665,
- "prison_se": 0.01107841989796736,
+ "expected_prison_rate": 0.5732500612597681,
+ "prison_se": 0.011078419897967356,
  "cmp_cases": 1496,
  "median_prison_months": 24.0,
  "length_ratio": 1.0378749118914623,
  "length_cases": 884,
  "trial_share": 0.02912621359223301,
  "specialty_court_share": 0.01423948220064725,
- "prison_diff_pp": 3.1028013606543614,
- "prison_diff_ci95_pp": 2.1713703000016022,
+ "prison_diff_pp": 3.102801360654206,
+ "prison_diff_ci95_pp": 2.171370300001602,
  "n_black": 1060.0,
  "n_white": 261.0,
  "n_hispanic": 167.0,
- "black_white_gap_pp": 16.795172767713055,
- "hispanic_white_gap_pp": 5.346641738402427,
+ "black_white_gap_pp": 16.79517276771307,
+ "hispanic_white_gap_pp": 5.346641738402434,
  "bench_decisions": 113.0,
  "bench_acquittal_rate": 0.6902654867256637,
- "expected_bench_acquittal_rate": 0.6791089894405674,
+ "expected_bench_acquittal_rate": 0.6791089894405675,
  "slug": "joan-margaret-obrien",
  "published": true,
- "black_white_gap_vs_typical_pp": 3.7326720214007203,
+ "black_white_gap_vs_typical_pp": 3.7326720214007167,
  "by_year": [
   {
    "year": 2011,
@@ -38,13 +38,13 @@
    "year": 2012,
    "cases": 14,
    "prison_rate": 0.35714285714285715,
-   "expected": 0.5743481230391091
+   "expected": 0.5743481230391092
   },
   {
    "year": 2013,
    "cases": 48,
    "prison_rate": 0.3958333333333333,
-   "expected": 0.5164240519298158
+   "expected": 0.5164240519298157
   },
   {
    "year": 2014,
@@ -56,25 +56,25 @@
    "year": 2015,
    "cases": 317,
    "prison_rate": 0.5993690851735016,
-   "expected": 0.5760061121286809
+   "expected": 0.5760061121286812
   },
   {
    "year": 2016,
    "cases": 220,
    "prison_rate": 0.6,
-   "expected": 0.5728769797718133
+   "expected": 0.5728769797718124
   },
   {
    "year": 2017,
    "cases": 219,
    "prison_rate": 0.5388127853881278,
-   "expected": 0.5679945600683507
+   "expected": 0.5679945600683503
   },
   {
    "year": 2018,
    "cases": 194,
    "prison_rate": 0.520618556701031,
-   "expected": 0.5004346384690338
+   "expected": 0.5004346384690336
   },
   {
    "year": 2019,
@@ -107,14 +107,14 @@
    "offense": "Narcotics",
    "cases": 252,
    "prison_rate": 0.4642857142857143,
-   "expected": 0.3974936043059736,
+   "expected": 0.39749360430597397,
    "median_prison_months": 12.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 166,
    "prison_rate": 0.6506024096385542,
-   "expected": 0.6372421266199058,
+   "expected": 0.637242126619906,
    "median_prison_months": 12.0
   },
   {
@@ -142,7 +142,7 @@
    "offense": "Residential Burglary",
    "cases": 56,
    "prison_rate": 0.7142857142857143,
-   "expected": 0.7308133545837718,
+   "expected": 0.7308133545837717,
    "median_prison_months": 72.0
   },
   {
@@ -156,7 +156,7 @@
    "offense": "Theft",
    "cases": 49,
    "prison_rate": 0.30612244897959184,
-   "expected": 0.2491061709618211,
+   "expected": 0.24910617096182117,
    "median_prison_months": 42.0
   },
   {
@@ -170,7 +170,7 @@
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 39,
    "prison_rate": 0.6410256410256411,
-   "expected": 0.6467649550155754,
+   "expected": 0.6467649550155755,
    "median_prison_months": 36.0
   },
   {
@@ -184,7 +184,7 @@
    "offense": "Identity Theft",
    "cases": 27,
    "prison_rate": 0.4444444444444444,
-   "expected": 0.44475537394354053,
+   "expected": 0.4447553739435404,
    "median_prison_months": 27.0
   },
   {

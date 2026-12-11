@@ -6,27 +6,27 @@
  "main_courthouse": "Skokie Courthouse",
  "prison_rate": 0.47874720357941836,
  "prison_rate_cmp": 0.4777216352779054,
- "expected_prison_rate": 0.5054031193855969,
- "prison_se": 0.009285847663161737,
+ "expected_prison_rate": 0.5054031193855966,
+ "prison_se": 0.009285847663161732,
  "cmp_cases": 2177,
  "median_prison_months": 36.0,
  "length_ratio": 1.0231789876380846,
  "length_cases": 1026,
  "trial_share": 0.02371364653243848,
  "specialty_court_share": 0.009861048857014791,
- "prison_diff_pp": -2.7681484107691503,
- "prison_diff_ci95_pp": 1.8200261419797006,
+ "prison_diff_pp": -2.7681484107691166,
+ "prison_diff_ci95_pp": 1.8200261419796995,
  "n_black": 887.0,
  "n_white": 521.0,
  "n_hispanic": 711.0,
- "black_white_gap_pp": 18.30005984661162,
- "hispanic_white_gap_pp": 5.973672355905162,
+ "black_white_gap_pp": 18.300059846611617,
+ "hispanic_white_gap_pp": 5.973672355905164,
  "bench_decisions": 28.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
  "slug": "timothy-j-chambers",
  "published": true,
- "black_white_gap_vs_typical_pp": 5.237559100299286,
+ "black_white_gap_vs_typical_pp": 5.237559100299265,
  "by_year": [
   {
    "year": 2011,
@@ -50,25 +50,25 @@
    "year": 2014,
    "cases": 197,
    "prison_rate": 0.39593908629441626,
-   "expected": 0.475777012968155
+   "expected": 0.4757770129681546
   },
   {
    "year": 2015,
    "cases": 326,
    "prison_rate": 0.48773006134969327,
-   "expected": 0.4699659669769507
+   "expected": 0.4699659669769506
   },
   {
    "year": 2016,
    "cases": 256,
    "prison_rate": 0.51171875,
-   "expected": 0.4693486582850057
+   "expected": 0.46934865828500594
   },
   {
    "year": 2017,
    "cases": 230,
    "prison_rate": 0.4826086956521739,
-   "expected": 0.5418535395752664
+   "expected": 0.5418535395752659
   },
   {
    "year": 2018,
@@ -80,13 +80,13 @@
    "year": 2019,
    "cases": 207,
    "prison_rate": 0.4492753623188406,
-   "expected": 0.49105713767923537
+   "expected": 0.49105713767923503
   },
   {
    "year": 2020,
    "cases": 102,
    "prison_rate": 0.49019607843137253,
-   "expected": 0.4243405040651748
+   "expected": 0.42434050406517465
   },
   {
    "year": 2021,
@@ -106,42 +106,42 @@
    "offense": "Aggravated DUI",
    "cases": 364,
    "prison_rate": 0.25,
-   "expected": 0.22771835498224233,
+   "expected": 0.2277183549822425,
    "median_prison_months": 36.0
   },
   {
    "offense": "Narcotics",
    "cases": 307,
    "prison_rate": 0.40390879478827363,
-   "expected": 0.42604071624896,
+   "expected": 0.4260407162489596,
    "median_prison_months": 24.0
   },
   {
    "offense": "Retail Theft",
    "cases": 273,
    "prison_rate": 0.6117216117216118,
-   "expected": 0.563212212946691,
+   "expected": 0.5632122129466913,
    "median_prison_months": 24.0
   },
   {
    "offense": "Burglary",
    "cases": 173,
    "prison_rate": 0.5317919075144508,
-   "expected": 0.6042583348352608,
+   "expected": 0.6042583348352613,
    "median_prison_months": 48.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 116,
    "prison_rate": 0.5689655172413793,
-   "expected": 0.6784915855538692,
+   "expected": 0.6784915855538695,
    "median_prison_months": 36.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 113,
    "prison_rate": 0.40707964601769914,
-   "expected": 0.538138464372587,
+   "expected": 0.5381384643725868,
    "median_prison_months": 12.0
   },
   {
@@ -169,21 +169,21 @@
    "offense": "Robbery",
    "cases": 81,
    "prison_rate": 0.5555555555555556,
-   "expected": 0.7173786918319307,
+   "expected": 0.717378691831931,
    "median_prison_months": 48.0
   },
   {
    "offense": "Armed Robbery",
    "cases": 70,
    "prison_rate": 0.8571428571428571,
-   "expected": 0.8952915376676984,
+   "expected": 0.8952915376676983,
    "median_prison_months": 102.0
   },
   {
    "offense": "Aggravated Battery Police Officer",
    "cases": 53,
    "prison_rate": 0.5471698113207547,
-   "expected": 0.5551782192166809,
+   "expected": 0.5551782192166808,
    "median_prison_months": 36.0
   },
   {
@@ -197,7 +197,7 @@
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 49,
    "prison_rate": 0.42857142857142855,
-   "expected": 0.5711725214147491,
+   "expected": 0.5711725214147493,
    "median_prison_months": 48.0
   },
   {

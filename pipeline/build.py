@@ -156,10 +156,15 @@ def per_judge_detail(c, judge):
 
 
 def clean(v):
+    """Recursively convert numpy scalars to Python and NaN/inf to None (valid JSON)."""
+    if isinstance(v, dict):
+        return {k: clean(x) for k, x in v.items()}
+    if isinstance(v, (list, tuple)):
+        return [clean(x) for x in v]
+    if hasattr(v, "item"):
+        v = v.item()
     if isinstance(v, float) and (math.isnan(v) or math.isinf(v)):
         return None
-    if hasattr(v, "item"):
-        return clean(v.item())
     return v
 
 
@@ -181,12 +186,11 @@ def main():
     df.to_csv(OUT / "judges.csv", index=False, float_format="%.4f")
 
     records = [{k: clean(v) for k, v in r.items()} for r in df.to_dict("records")]
-    (OUT / "judges.json").write_text(json.dumps(records, indent=1, default=str))
+    (OUT / "judges.json").write_text(json.dumps(records, indent=1, default=str, allow_nan=False))
     for r in records:
         if r["published"]:
-            detail = {**r, **per_judge_detail(c, r["judge"])}
-            detail = json.loads(json.dumps(detail, default=lambda v: clean(v)))
-            (OUT / "judges" / f"{r['slug']}.json").write_text(json.dumps(detail, indent=1, default=str))
+            detail = clean({**r, **per_judge_detail(c, r["judge"])})
+            (OUT / "judges" / f"{r['slug']}.json").write_text(json.dumps(detail, indent=1, default=str, allow_nan=False))
     print(f"{len(df)} judges, {int(df.published.sum())} published (>= {MIN_CASES} cases), "
           f"{int(df.cases.sum())} sentenced cases")
 

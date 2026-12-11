@@ -1,0 +1,39 @@
+---
+import Base from "../layouts/Base.astro";
+---
+<Base title="Methodology" description="How the Cook County Judge Tracker calculates judges' prison rates, peer comparisons, prison term lengths and bench-trial acquittal rates, and the limits of the data.">
+  <article class="prose">
+    <h1>Methodology</h1>
+    <p class="muted">What the numbers mean, how they're calculated, and what they can't tell you.</p>
+
+    <h2>Data source</h2>
+    <p>All figures come from case-level felony data published by the Cook County State's Attorney's Office on the <a href="https://datacatalog.cookcountyil.gov/">Cook County Open Data portal</a>: the Sentencing dataset (<code>tg8v-tm6u</code>) and the Dispositions dataset (<code>apwk-dzx8</code>). Both name the judge in every case. We use cases from 2011 through 2024; the office stopped updating these datasets at the end of 2024.</p>
+
+    <h2>What counts as a case</h2>
+    <p>Each defendant in each case counts once, using the most serious (primary) charge and the original sentence. Resentencing after a probation violation isn't counted. Only felonies are included (Class X and Classes 1–4). Judges get a profile once they have sentenced at least 200 such cases.</p>
+
+    <h2>Comparing a judge with peers</h2>
+    <p>Judges hear different kinds of cases, and suburban courthouses see a different mix of cases from 26th Street. A raw prison rate would mostly reflect that mix. So we compare each case with cases that <em>other</em> judges sentenced for the same offense category and felony class, in the same year and the same courthouse district. Averaged over all of a judge's cases, those peer rates give the <strong>expected</strong> prison rate for that judge's caseload. The <strong>difference from peers</strong> is the judge's actual prison rate minus that expected rate, in percentage points.</p>
+    <p>Each difference comes with a 95% margin of error. If the difference falls within the margin, we describe the judge as <strong>in line with peers</strong>.</p>
+
+    <h2>Other measures</h2>
+    <ul>
+      <li><strong>Prison term length</strong>: the median prison sentence, and how long the judge's prison terms are relative to peers' for the same kinds of cases (a geometric average).</li>
+      <li><strong>Bench-trial acquittals</strong>: in a bench trial the judge, not a jury, decides guilt. This is the share of those verdicts that were not guilty, shown for judges with at least 30. It's the measure here that most directly reflects the judge's own decision.</li>
+    </ul>
+
+    <h2>Limits of the data</h2>
+    <ul>
+      <li><strong>Most cases end in plea deals.</strong> About nine in ten felony sentences follow a guilty plea that prosecutors and defense attorneys negotiate. A judge's prison rate reflects those agreements as well as the judge's own choices.</li>
+      <li><strong>Criminal history isn't included.</strong> Under Illinois law, prior convictions can make probation unavailable or lengthen a sentence, and the data doesn't record them. If one courtroom's defendants have longer records, its numbers will look harsher.</li>
+      <li><strong>Assignments vary.</strong> Judges rotate between courtrooms and some handle specialty calls, such as drug or mental health court, that shape their cases.</li>
+      <li><strong>Records can be wrong.</strong> The source data contains data-entry errors, and judges' names are recorded inconsistently. We standardize the names, but some cases may be attributed incorrectly.</li>
+      <li><strong>The data is historical.</strong> It ends in 2024, so a judge who has since moved, retired or changed assignment may still appear.</li>
+    </ul>
+    <p>These statistics describe patterns in public records. They are not a judgment of any judge's fairness, integrity or legal ability, and they are not legal advice.</p>
+  </article>
+</Base>
+<style>
+  .prose { max-width: 720px; }
+  .prose li { margin-bottom: 0.5rem; }
+</style>

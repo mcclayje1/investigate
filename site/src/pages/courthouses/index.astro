@@ -1,0 +1,24 @@
+---
+import Base from "../../layouts/Base.astro";
+import { allCourthouses, publishedJudges } from "../../lib/data";
+import { num, pct } from "../../lib/format";
+const judges = publishedJudges();
+const rows = allCourthouses().map((c) => {
+  const js = judges.filter((j) => j.main_courthouse === c.key);
+  const cases = js.reduce((s, j) => s + j.cases, 0);
+  return { c, n: js.length, cases, prison: js.reduce((s, j) => s + j.prison_rate * j.cases, 0) / cases };
+});
+---
+<Base title="Cook County criminal courthouses" description="Felony judges and sentencing statistics for each Cook County criminal courthouse: 26th Street, Skokie, Rolling Meadows, Maywood, Bridgeview and Markham.">
+  <h1>Courthouses</h1>
+  <p class="muted">Cook County hears felony cases at the Leighton Criminal Court Building at 26th and California in Chicago and at five suburban district courthouses.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Courthouse</th><th>Address</th><th class="n">Judges</th><th class="n">Felony sentences</th><th class="n">To prison</th></tr></thead>
+      <tbody>{rows.map((r) => (
+        <tr><td><a href={`/courthouses/${r.c.slug}/`}>{r.c.name}</a></td><td class="muted">{r.c.address}</td>
+          <td class="n">{r.n}</td><td class="n">{num(r.cases)}</td><td class="n">{pct(r.prison)}</td></tr>
+      ))}</tbody>
+    </table>
+  </div>
+</Base>

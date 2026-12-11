@@ -1,0 +1,126 @@
+---
+import Base from "../../layouts/Base.astro";
+import PeerStrip from "../../components/PeerStrip.astro";
+import YearChart from "../../components/YearChart.astro";
+import { publishedJudges, judgeDetail, courthouse, prisonVerdict, DATA_END_YEAR } from "../../lib/data";
+import { pct, pp, num, months, ratioPct } from "../../lib/format";
+
+export function getStaticPaths() {
+  return publishedJudges().map((j) => ({ params: { slug: j.slug } }));
+}
+const { slug } = Astro.params;
+const j = judgeDetail(slug!);
+const peers = publishedJudges();
+const c = courthouse(j.main_courthouse);
+const v = prisonVerdict(j);
+const recent = j.last_year >= DATA_END_YEAR;
+const diffAbs = j.prison_diff_pp == null ? null : Math.abs(j.prison_diff_pp).toFixed(1);
+const offenses = j.by_offense.filter((o) => o.cases >= 20);
+const sameCourt = peers.filter((p) => p.main_courthouse === j.main_courthouse && p.slug !== j.slug)
+  .sort((a, b) => b.cases - a.cases).slice(0, 8);
+
+const description = `Judge ${j.judge} (Cook County${c ? `, ${c.short}` : ""}): ${pct(j.prison_rate)} of ${num(j.cases)} felony sentences were to prison, ${v.tone === "same" ? "in line with" : `${diffAbs} points ${v.tone === "more" ? "above" : "below"}`} peers handling the same charges. Sentencing data ${j.first_year}–${j.last_year}.`;
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: j.judge,
+  jobTitle: "Judge, Circuit Court of Cook County",
+  worksFor: { "@type": "GovernmentOrganization", name: "Circuit Court of Cook County" },
+};
+---
+<Base title={`Judge ${j.judge}: sentencing record`} description={description} jsonLd={jsonLd}>
+  <p class="crumbs small muted"><a href="/">Judges</a>{c && <> / <a href={`/courthouses/${c.slug}/`}>{c.short}</a></>}</p>
+  <h1>Judge {j.judge}</h1>
+  <p class="muted">Circuit Court of Cook County · {c ? c.name : "Courthouse unknown"} · Felony sentences {j.first_year}–{j.last_year}
+    {!recent && <> · <span class="pill">No sentences in the data after {j.last_year}</span></>}</p>
+
+  <p class="summary">
+    From {j.first_year} to {j.last_year}, Judge {j.judge} sentenced <strong>{num(j.cases)}</strong> felony defendants, and <strong>{pct(j.prison_rate)}</strong> were sent to prison.
+    {j.expected_prison_rate != null && <> For the same mix of charges, other judges at the same courthouse sent <strong>{pct(j.expected_prison_rate)}</strong> to prison. </>}
+    {v.tone === "more" && <>That is <strong>{diffAbs} percentage points more often</strong> than peers, beyond the margin of error (±{j.prison_diff_ci95_pp!.toFixed(1)}).</>}
+    {v.tone === "less" && <>That is <strong>{diffAbs} percentage points less often</strong> than peers, beyond the margin of error (±{j.prison_diff_ci95_pp!.toFixed(1)}).</>}
+    {v.tone === "same" && <>The difference ({pp(j.prison_diff_pp)}) is within the margin of error, so this judge's prison rate is in line with peers.</>}
+  </p>
+
+  <div class="tiles">
+    <div class="card tile">
+      <div class="label">Sentenced to prison</div>
+      <div class="value">{pct(j.prison_rate)}</div>
+      <div class="sub">Peers, same caseload: {pct(j.expected_prison_rate)}</div>
+    </div>
+    <div class="card tile">
+      <div class="label">Difference from peers</div>
+      <div class="value">{pp(j.prison_diff_pp)}</div>
+      <div class="sub"><span class={`pill ${v.tone}`}>{v.label}</span></div>
+    </div>
+    <div class="card tile">
+      <div class="label">Prison term length</div>
+      <div class="value">{months(j.median_prison_months)}</div>
+      <div class="sub">Median · {ratioPct(j.length_ratio)}</div>
+    </div>
+    <div class="card tile">
+      <div class="label">Bench-trial acquittals</div>
+      <div class="value">{pct(j.bench_acquittal_rate)}</div>
+      <div class="sub">{j.bench_acquittal_rate != null
+        ? <>Of {num(j.bench_decisions)} bench verdicts · peers {pct(j.expected_bench_acquittal_rate)}</>
+        : <>Fewer than 30 bench verdicts</>}</div>
+    </div>
+  </div>
+
+  <h2>Compared with every Cook County felony judge</h2>
+  <div class="card"><PeerStrip judges={peers} highlight={j.slug} /></div>
+
+  <h2>Year by year</h2>
+  <div class="card"><YearChart rows={j.by_year} judge={j.judge} /></div>
+  <details class="small">
+    <summary>Show yearly numbers</summary>
+    <div class="table-wrap" style="margin-top:8px">
+      <table>
+        <thead><tr><th>Year</th><th class="n">Sentences</th><th class="n">To prison</th><th class="n">Peers</th></tr></thead>
+        <tbody>{j.by_year.map((r) => <tr><td>{r.year}</td><td class="n">{num(r.cases)}</td><td class="n">{pct(r.prison_rate)}</td><td class="n">{pct(r.expected)}</td></tr>)}</tbody>
+      </table>
+    </div>
+  </details>
+
+  <h2>By type of offense</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Offense</th><th class="n">Sentences</th><th class="n">To prison</th><th class="n">Peers</th><th class="n">Difference</th><th class="n">Median prison term</th></tr></thead>
+      <tbody>
+        {offenses.map((o) => (
+          <tr>
+            <td>{o.offense}</td>
+            <td class="n">{num(o.cases)}</td>
+            <td class="n">{pct(o.prison_rate)}</td>
+            <td class="n">{pct(o.expected)}</td>
+            <td class="n">{o.expected == null ? "—" : pp((o.prison_rate - o.expected) * 100, 0)}</td>
+            <td class="n">{months(o.median_prison_months)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="muted small">Offenses with at least 20 sentences. Small groups can swing widely by chance.</p>
+
+  <h2>Other details</h2>
+  <ul class="facts">
+    <li><strong>{pct(j.trial_share, 1)}</strong> of sentences followed a trial; the rest followed guilty pleas.</li>
+    <li><strong>{pct(j.specialty_court_share, 1)}</strong> of sentences were drug court, mental health, veterans or 2nd Chance probation.</li>
+  </ul>
+
+  <p class="callout">Most felony cases in Cook County end in plea agreements that prosecutors negotiate, so these figures describe outcomes in Judge {j.judge}'s courtroom, not only the judge's own choices. The data does not include defendants' criminal history, which strongly affects sentencing under Illinois law. <a href="/methodology/">Methodology and limitations</a>.</p>
+
+  {sameCourt.length > 0 && c && (
+    <>
+      <h2>Other judges at {c.short}</h2>
+      <ul class="others">{sameCourt.map((p) => <li><a href={`/judges/${p.slug}/`}>{p.judge}</a> <span class="muted small">{pp(p.prison_diff_pp)}</span></li>)}</ul>
+    </>
+  )}
+</Base>
+<style>
+  .crumbs { margin-bottom: 8px; }
+  .summary { font-size: 1.0625rem; max-width: 760px; margin: 20px 0 24px; }
+  .facts { padding-left: 20px; }
+  .others { columns: 2; padding-left: 20px; }
+  details summary { cursor: pointer; color: var(--text-secondary); margin-top: 8px; }
+</style>

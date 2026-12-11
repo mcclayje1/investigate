@@ -6,15 +6,15 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.6098807495741057,
  "prison_rate_cmp": 0.6095890410958904,
- "expected_prison_rate": 0.5789742748268321,
+ "expected_prison_rate": 0.5789742748268318,
  "prison_se": 0.01820341623045402,
  "cmp_cases": 584,
  "median_prison_months": 36.0,
- "length_ratio": 0.979987464652871,
+ "length_ratio": 0.9799874646528706,
  "length_cases": 354,
  "trial_share": 0.03747870528109029,
  "specialty_court_share": 0.0017035775127768314,
- "prison_diff_pp": 3.0614766269058347,
+ "prison_diff_pp": 3.061476626905857,
  "prison_diff_ci95_pp": 3.567869581168988,
  "n_black": 460.0,
  "n_white": 30.0,
@@ -86,7 +86,7 @@
    "year": 2023,
    "cases": 98,
    "prison_rate": 0.6938775510204082,
-   "expected": 0.5241255258481791
+   "expected": 0.524125525848179
   },
   {
    "year": 2024,
@@ -107,7 +107,7 @@
    "offense": "Narcotics",
    "cases": 118,
    "prison_rate": 0.5338983050847458,
-   "expected": 0.43849362975233686,
+   "expected": 0.43849362975233674,
    "median_prison_months": 24.0
   },
   {
@@ -167,6 +167,13 @@
    "median_prison_months": 24.0
   },
   {
+   "offense": "Vehicular Hijacking",
+   "cases": 10,
+   "prison_rate": 1.0,
+   "expected": 0.9708333333333334,
+   "median_prison_months": 132.0
+  },
+  {
    "offense": "Escape - Failure to Return",
    "cases": 10,
    "prison_rate": 0.7,
@@ -174,24 +181,17 @@
    "median_prison_months": 24.0
   },
   {
-   "offense": "Vehicular Hijacking",
-   "cases": 10,
-   "prison_rate": 1.0,
-   "expected": 0.9708333333333332,
-   "median_prison_months": 132.0
-  },
-  {
    "offense": "Robbery",
    "cases": 10,
    "prison_rate": 0.8,
-   "expected": 0.654201605733368,
+   "expected": 0.6542016057333682,
    "median_prison_months": 36.0
   },
   {
-   "offense": "Driving With Suspended Or Revoked License",
+   "offense": "Aggravated Fleeing and Eluding",
    "cases": 9,
-   "prison_rate": 1.0,
-   "expected": 0.5941337799135965,
+   "prison_rate": 0.4444444444444444,
+   "expected": 0.5431116076277367,
    "median_prison_months": 12.0
   },
   {

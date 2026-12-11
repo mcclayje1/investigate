@@ -6,27 +6,27 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.5192307692307693,
  "prison_rate_cmp": 0.5189416716776909,
- "expected_prison_rate": 0.5349963896930744,
- "prison_se": 0.012022742911413545,
+ "expected_prison_rate": 0.5349963896930765,
+ "prison_se": 0.012022742911413488,
  "cmp_cases": 1663,
  "median_prison_months": 24.0,
- "length_ratio": 0.9592297385355364,
+ "length_ratio": 0.9592297385355358,
  "length_cases": 863,
  "trial_share": 0.09134615384615384,
  "specialty_court_share": 0.0024052916416115455,
- "prison_diff_pp": -1.6054718015383496,
- "prison_diff_ci95_pp": 2.356457610637055,
+ "prison_diff_pp": -1.6054718015385605,
+ "prison_diff_ci95_pp": 2.3564576106370434,
  "n_black": 1405.0,
  "n_white": 101.0,
  "n_hispanic": 152.0,
- "black_white_gap_pp": 28.508819439179835,
+ "black_white_gap_pp": 28.508819439179838,
  "hispanic_white_gap_pp": 16.41538915809912,
  "bench_decisions": 256.0,
  "bench_acquittal_rate": 0.40234375,
- "expected_bench_acquittal_rate": 0.548752408170119,
+ "expected_bench_acquittal_rate": 0.5487524081701192,
  "slug": "rickey-jones",
  "published": true,
- "black_white_gap_vs_typical_pp": 15.4463186928675,
+ "black_white_gap_vs_typical_pp": 15.446318692867486,
  "by_year": [
   {
    "year": 2011,
@@ -38,37 +38,37 @@
    "year": 2012,
    "cases": 272,
    "prison_rate": 0.4632352941176471,
-   "expected": 0.5227648146463088
+   "expected": 0.5227648146463094
   },
   {
    "year": 2013,
    "cases": 257,
    "prison_rate": 0.5719844357976653,
-   "expected": 0.5776873071706674
+   "expected": 0.5776873071706681
   },
   {
    "year": 2014,
    "cases": 244,
    "prison_rate": 0.5286885245901639,
-   "expected": 0.5669155339855843
+   "expected": 0.5669155339855848
   },
   {
    "year": 2015,
    "cases": 253,
    "prison_rate": 0.549407114624506,
-   "expected": 0.5245794222821585
+   "expected": 0.5245794222821583
   },
   {
    "year": 2016,
    "cases": 240,
    "prison_rate": 0.525,
-   "expected": 0.5406937674699465
+   "expected": 0.540693767469945
   },
   {
    "year": 2017,
    "cases": 112,
    "prison_rate": 0.5267857142857143,
-   "expected": 0.5111735875326621
+   "expected": 0.5111735875326625
   }
  ],
  "by_offense": [
@@ -76,7 +76,7 @@
    "offense": "Narcotics",
    "cases": 1600,
    "prison_rate": 0.5125,
-   "expected": 0.5307621630222678,
+   "expected": 0.5307621630222705,
    "median_prison_months": 24.0
   },
   {
@@ -94,18 +94,18 @@
    "median_prison_months": 24.0
   },
   {
-   "offense": "Possession of Contraband in Penal Institution",
-   "cases": 2,
-   "prison_rate": 0.5,
-   "expected": 1.0,
-   "median_prison_months": 36.0
-  },
-  {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 2,
    "prison_rate": 0.5,
    "expected": 0.9151182432432432,
    "median_prison_months": 84.0
+  },
+  {
+   "offense": "Possession of Contraband in Penal Institution",
+   "cases": 2,
+   "prison_rate": 0.5,
+   "expected": 1.0,
+   "median_prison_months": 36.0
   }
  ]
 }

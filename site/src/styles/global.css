@@ -1,0 +1,83 @@
+:root {
+  color-scheme: light;
+  --page: #f9f9f9;
+  --surface-1: #ffffff;
+  --text-primary: #191919;
+  --text-secondary: #666666;
+  --grid: #e7e7e7;
+  --axis: #c2c2c2;
+  --border: rgba(11, 11, 11, 0.1);
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --muted-mark: #b5b5b5;
+  --accent-wash: rgba(37, 125, 224, 0.1);
+  --link: #1b64be;
+  --font: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0b0b0b;
+    --surface-1: #191919;
+    --text-primary: #efefef;
+    --text-secondary: #9c9c9c;
+    --grid: #303030;
+    --axis: #474747;
+    --border: rgba(255, 255, 255, 0.1);
+    --series-1: #338ced;
+    --series-2: #e76624;
+    --muted-mark: #5a5a5a;
+    --accent-wash: rgba(51, 140, 237, 0.14);
+    --link: #6aabf1;
+  }
+}
+
+* { box-sizing: border-box; }
+html { font-family: var(--font); background: var(--page); color: var(--text-primary); line-height: 1.5; }
+body { margin: 0; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+h1, h2, h3 { line-height: 1.2; font-weight: 650; }
+h1 { font-size: 2rem; margin: 0 0 0.25rem; }
+h2 { font-size: 1.25rem; margin: 2.5rem 0 0.75rem; }
+h3 { font-size: 1rem; margin: 0 0 0.5rem; }
+p { margin: 0 0 1rem; }
+
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+.muted { color: var(--text-secondary); }
+.small { font-size: 0.875rem; }
+
+.site-header { border-bottom: 1px solid var(--border); background: var(--surface-1); }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
+.brand { font-weight: 700; color: var(--text-primary); text-decoration: none; letter-spacing: -0.01em; }
+.site-header nav a { margin-left: 20px; color: var(--text-secondary); text-decoration: none; font-size: 0.9375rem; }
+.site-header nav a:hover { color: var(--text-primary); }
+
+main { padding: 32px 0 64px; }
+.site-footer { border-top: 1px solid var(--border); padding: 24px 0 48px; font-size: 0.8125rem; color: var(--text-secondary); }
+
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+.tile .label { font-size: 0.8125rem; color: var(--text-secondary); }
+.tile .value { font-size: 1.75rem; font-weight: 600; margin: 2px 0; }
+.tile .sub { font-size: 0.8125rem; color: var(--text-secondary); }
+
+.pill { display: inline-block; font-size: 0.75rem; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--text-secondary); white-space: nowrap; }
+.pill.more::before, .pill.less::before, .pill.same::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 0; }
+.pill.more::before { background: var(--series-1); }
+.pill.less::before { background: transparent; border: 2px solid var(--series-1); width: 4px; height: 4px; }
+.pill.same::before { background: var(--muted-mark); }
+
+table { border-collapse: collapse; width: 100%; font-size: 0.9375rem; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--grid); vertical-align: middle; }
+th { font-size: 0.8125rem; font-weight: 600; color: var(--text-secondary); white-space: nowrap; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+.table-wrap { overflow-x: auto; background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; }
+.table-wrap table tr:last-child td { border-bottom: none; }
+
+.callout { border-left: 3px solid var(--axis); padding: 4px 0 4px 14px; color: var(--text-secondary); font-size: 0.9rem; margin: 1rem 0; }
+
+.tooltip { position: fixed; pointer-events: none; z-index: 50; background: var(--surface-1); color: var(--text-primary); border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.12); padding: 8px 10px; font-size: 0.8125rem; min-width: 140px; display: none; }
+.tooltip .tt-title { color: var(--text-secondary); margin-bottom: 4px; }
+.tooltip .tt-row { display: flex; align-items: center; gap: 8px; }
+.tooltip .tt-row strong { font-variant-numeric: tabular-nums; }
+.tooltip .tt-key { width: 12px; height: 2px; border-radius: 1px; flex: none; }

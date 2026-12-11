@@ -6,15 +6,15 @@
  "main_courthouse": "Rolling Meadows Courthouse",
  "prison_rate": 0.4391304347826087,
  "prison_rate_cmp": 0.4246575342465753,
- "expected_prison_rate": 0.4544164219658394,
+ "expected_prison_rate": 0.4544164219658395,
  "prison_se": 0.027360034479170302,
  "cmp_cases": 146,
  "median_prison_months": 36.0,
- "length_ratio": 1.1103896314808854,
+ "length_ratio": 1.1103896314808857,
  "length_cases": 47,
  "trial_share": 0.04782608695652174,
  "specialty_court_share": 0.043478260869565216,
- "prison_diff_pp": -2.97588877192641,
+ "prison_diff_pp": -2.975888771926416,
  "prison_diff_ci95_pp": 5.36256675791738,
  "n_black": 24.0,
  "n_white": 80.0,
@@ -62,7 +62,7 @@
    "year": 2016,
    "cases": 42,
    "prison_rate": 0.40476190476190477,
-   "expected": 0.42767158767158764
+   "expected": 0.4276715876715877
   },
   {
    "year": 2017,
@@ -80,7 +80,7 @@
    "year": 2019,
    "cases": 1,
    "prison_rate": 0.0,
-   "expected": NaN
+   "expected": null
   },
   {
    "year": 2020,
@@ -94,14 +94,14 @@
    "offense": "Domestic Battery",
    "cases": 91,
    "prison_rate": 0.37362637362637363,
-   "expected": 0.5,
+   "expected": 0.4999999999999998,
    "median_prison_months": 36.0
   },
   {
    "offense": "Aggravated Battery",
    "cases": 32,
    "prison_rate": 0.34375,
-   "expected": 0.3648752482085815,
+   "expected": 0.3648752482085816,
    "median_prison_months": 36.0
   },
   {
@@ -136,36 +136,29 @@
    "offense": "Other Offense",
    "cases": 7,
    "prison_rate": 0.2857142857142857,
-   "expected": 0.25435992578849714,
+   "expected": 0.25435992578849725,
    "median_prison_months": 24.0
   },
   {
    "offense": "Narcotics",
    "cases": 6,
    "prison_rate": 0.3333333333333333,
-   "expected": 0.20735781511212492,
+   "expected": 0.20735781511212484,
    "median_prison_months": 24.0
-  },
-  {
-   "offense": "Criminal Damage to Property",
-   "cases": 4,
-   "prison_rate": 0.25,
-   "expected": 0.37499999999999994,
-   "median_prison_months": 12.0
   },
   {
    "offense": "Unlawful Restraint",
    "cases": 4,
    "prison_rate": 0.25,
-   "expected": NaN,
+   "expected": null,
    "median_prison_months": 48.0
   },
   {
-   "offense": "Attempt Homicide",
-   "cases": 3,
-   "prison_rate": 1.0,
-   "expected": 1.0,
-   "median_prison_months": 84.0
+   "offense": "Criminal Damage to Property",
+   "cases": 4,
+   "prison_rate": 0.25,
+   "expected": 0.375,
+   "median_prison_months": 12.0
   },
   {
    "offense": "Residential Burglary",
@@ -175,11 +168,11 @@
    "median_prison_months": 72.0
   },
   {
-   "offense": "PROMIS Conversion",
-   "cases": 2,
-   "prison_rate": 0.5,
-   "expected": 0.7602960102960103,
-   "median_prison_months": 384.0
+   "offense": "Attempt Homicide",
+   "cases": 3,
+   "prison_rate": 1.0,
+   "expected": 1.0,
+   "median_prison_months": 84.0
   },
   {
    "offense": "Robbery",
@@ -187,6 +180,13 @@
    "prison_rate": 0.5,
    "expected": 0.5,
    "median_prison_months": 48.0
+  },
+  {
+   "offense": "PROMIS Conversion",
+   "cases": 2,
+   "prison_rate": 0.5,
+   "expected": 0.7602960102960103,
+   "median_prison_months": 384.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",

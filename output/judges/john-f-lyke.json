@@ -6,15 +6,15 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.5503597122302158,
  "prison_rate_cmp": 0.5471014492753623,
- "expected_prison_rate": 0.5598654174856508,
- "prison_se": 0.026238956431635586,
+ "expected_prison_rate": 0.5598654174856507,
+ "prison_se": 0.026238956431635582,
  "cmp_cases": 276,
  "median_prison_months": 36.0,
- "length_ratio": 1.03138273941849,
+ "length_ratio": 1.0313827394184893,
  "length_cases": 149,
  "trial_share": 0.014388489208633094,
  "specialty_court_share": 0.0035971223021582736,
- "prison_diff_pp": -1.2763968210288468,
+ "prison_diff_pp": -1.2763968210288357,
  "prison_diff_ci95_pp": 5.142835460600574,
  "n_black": 221.0,
  "n_white": 12.0,
@@ -44,13 +44,13 @@
    "year": 2023,
    "cases": 85,
    "prison_rate": 0.611764705882353,
-   "expected": 0.5447339723535953
+   "expected": 0.5447339723535956
   },
   {
    "year": 2024,
    "cases": 63,
    "prison_rate": 0.42857142857142855,
-   "expected": 0.50733762760064
+   "expected": 0.5073376276006399
   }
  ],
  "by_offense": [
@@ -58,21 +58,21 @@
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 74,
    "prison_rate": 0.6216216216216216,
-   "expected": 0.578885135480786,
+   "expected": 0.5788851354807861,
    "median_prison_months": 24.0
   },
   {
    "offense": "Narcotics",
    "cases": 57,
    "prison_rate": 0.3684210526315789,
-   "expected": 0.3875768552309196,
+   "expected": 0.38757685523091945,
    "median_prison_months": 12.0
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 19,
    "prison_rate": 0.631578947368421,
-   "expected": 0.5263200138483959,
+   "expected": 0.5263200138483958,
    "median_prison_months": 36.0
   },
   {
@@ -86,7 +86,7 @@
    "offense": "Sex Crimes",
    "cases": 11,
    "prison_rate": 0.45454545454545453,
-   "expected": 0.7123000129362802,
+   "expected": 0.7123000129362801,
    "median_prison_months": 84.0
   },
   {
@@ -100,7 +100,7 @@
    "offense": "Aggravated Battery Police Officer",
    "cases": 11,
    "prison_rate": 0.45454545454545453,
-   "expected": 0.566744187372726,
+   "expected": 0.5667441873727259,
    "median_prison_months": 36.0
   },
   {
@@ -118,13 +118,6 @@
    "median_prison_months": 60.0
   },
   {
-   "offense": "Robbery",
-   "cases": 6,
-   "prison_rate": 0.6666666666666666,
-   "expected": 0.7938155136268343,
-   "median_prison_months": 60.0
-  },
-  {
    "offense": "Vehicular Hijacking",
    "cases": 6,
    "prison_rate": 1.0,
@@ -132,11 +125,32 @@
    "median_prison_months": 90.0
   },
   {
+   "offense": "Robbery",
+   "cases": 6,
+   "prison_rate": 0.6666666666666666,
+   "expected": 0.7938155136268343,
+   "median_prison_months": 60.0
+  },
+  {
    "offense": "Domestic Battery",
    "cases": 6,
    "prison_rate": 0.3333333333333333,
-   "expected": 0.5694444444444444,
+   "expected": 0.5694444444444445,
    "median_prison_months": 54.0
+  },
+  {
+   "offense": "Homicide",
+   "cases": 5,
+   "prison_rate": 1.0,
+   "expected": 0.9800000000000001,
+   "median_prison_months": 216.0
+  },
+  {
+   "offense": "Aggravated Battery",
+   "cases": 5,
+   "prison_rate": 0.4,
+   "expected": 0.4533333333333333,
+   "median_prison_months": 84.0
   },
   {
    "offense": "Residential Burglary",
@@ -144,20 +158,6 @@
    "prison_rate": 0.8,
    "expected": 0.7348917748917749,
    "median_prison_months": 60.0
-  },
-  {
-   "offense": "Retail Theft",
-   "cases": 5,
-   "prison_rate": 0.4,
-   "expected": 0.4271278195488722,
-   "median_prison_months": 15.0
-  },
-  {
-   "offense": "Aggravated Fleeing and Eluding",
-   "cases": 5,
-   "prison_rate": 0.4,
-   "expected": 0.547376311844078,
-   "median_prison_months": 24.0
   }
  ]
 }

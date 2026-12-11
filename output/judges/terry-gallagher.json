@@ -6,33 +6,33 @@
  "main_courthouse": "Bridgeview Courthouse",
  "prison_rate": 0.4700854700854701,
  "prison_rate_cmp": 0.47368421052631576,
- "expected_prison_rate": 0.500442891394934,
+ "expected_prison_rate": 0.5004428913949339,
  "prison_se": 0.017771655722377915,
  "cmp_cases": 551,
  "median_prison_months": 36.0,
- "length_ratio": 0.9684213601851007,
+ "length_ratio": 0.9684213601851006,
  "length_cases": 246,
  "trial_share": 0.011965811965811967,
  "specialty_court_share": 0.015384615384615385,
- "prison_diff_pp": -2.6758680868618265,
+ "prison_diff_pp": -2.675868086861816,
  "prison_diff_ci95_pp": 3.4832445215860717,
  "n_black": 279.0,
  "n_white": 170.0,
  "n_hispanic": 92.0,
- "black_white_gap_pp": 2.369111323599375,
- "hispanic_white_gap_pp": -12.353323238557977,
+ "black_white_gap_pp": 2.3691113235993733,
+ "hispanic_white_gap_pp": -12.353323238557978,
  "bench_decisions": 5.0,
  "bench_acquittal_rate": null,
  "expected_bench_acquittal_rate": null,
  "slug": "terry-gallagher",
  "published": true,
- "black_white_gap_vs_typical_pp": -10.69338942271296,
+ "black_white_gap_vs_typical_pp": -10.693389422712979,
  "by_year": [
   {
    "year": 2021,
    "cases": 110,
    "prison_rate": 0.4636363636363636,
-   "expected": 0.5859810725442877
+   "expected": 0.5859810725442876
   },
   {
    "year": 2022,
@@ -65,7 +65,7 @@
    "offense": "Burglary",
    "cases": 61,
    "prison_rate": 0.6065573770491803,
-   "expected": 0.5862824204503367,
+   "expected": 0.5862824204503366,
    "median_prison_months": 36.0
   },
   {
@@ -86,7 +86,7 @@
    "offense": "Aggravated DUI",
    "cases": 37,
    "prison_rate": 0.43243243243243246,
-   "expected": 0.42602904363657035,
+   "expected": 0.4260290436365704,
    "median_prison_months": 36.0
   },
   {
@@ -97,18 +97,18 @@
    "median_prison_months": 36.0
   },
   {
-   "offense": "Identity Theft",
-   "cases": 31,
-   "prison_rate": 0.41935483870967744,
-   "expected": 0.18403639371381306,
-   "median_prison_months": 36.0
-  },
-  {
    "offense": "Theft",
    "cases": 31,
    "prison_rate": 0.25806451612903225,
-   "expected": 0.159005376344086,
+   "expected": 0.15900537634408604,
    "median_prison_months": 24.0
+  },
+  {
+   "offense": "Identity Theft",
+   "cases": 31,
+   "prison_rate": 0.41935483870967744,
+   "expected": 0.1840363937138131,
+   "median_prison_months": 36.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
@@ -121,7 +121,7 @@
    "offense": "Aggravated Battery Police Officer",
    "cases": 22,
    "prison_rate": 0.36363636363636365,
-   "expected": 0.4576477425447677,
+   "expected": 0.4576477425447678,
    "median_prison_months": 36.0
   },
   {
@@ -149,7 +149,7 @@
    "offense": "Aggravated Battery",
    "cases": 17,
    "prison_rate": 0.29411764705882354,
-   "expected": 0.4161096256684491,
+   "expected": 0.4161096256684492,
    "median_prison_months": 24.0
   },
   {

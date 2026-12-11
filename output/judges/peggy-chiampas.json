@@ -6,27 +6,27 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.5761523046092184,
  "prison_rate_cmp": 0.5756345177664974,
- "expected_prison_rate": 0.5992750409893326,
+ "expected_prison_rate": 0.5992750409893328,
  "prison_se": 0.013965130419418938,
  "cmp_cases": 985,
  "median_prison_months": 36.0,
- "length_ratio": 0.9700304530773644,
+ "length_ratio": 0.970030453077364,
  "length_cases": 561,
  "trial_share": 0.028056112224448898,
  "specialty_court_share": 0.021042084168336674,
- "prison_diff_pp": -2.3640523222835164,
+ "prison_diff_pp": -2.3640523222835386,
  "prison_diff_ci95_pp": 2.737165562206112,
  "n_black": 736.0,
  "n_white": 78.0,
  "n_hispanic": 168.0,
- "black_white_gap_pp": 1.782929841487247,
- "hispanic_white_gap_pp": -9.174876930278883,
+ "black_white_gap_pp": 1.782929841487245,
+ "hispanic_white_gap_pp": -9.174876930278888,
  "bench_decisions": 37.0,
  "bench_acquittal_rate": 0.4594594594594595,
- "expected_bench_acquittal_rate": 0.6417663653195651,
+ "expected_bench_acquittal_rate": 0.6417663653195652,
  "slug": "peggy-chiampas",
  "published": true,
- "black_white_gap_vs_typical_pp": -11.279570904825087,
+ "black_white_gap_vs_typical_pp": -11.279570904825107,
  "by_year": [
   {
    "year": 2017,
@@ -38,7 +38,7 @@
    "year": 2018,
    "cases": 89,
    "prison_rate": 0.5730337078651685,
-   "expected": 0.6324240808318075
+   "expected": 0.6324240808318079
   },
   {
    "year": 2019,
@@ -50,25 +50,25 @@
    "year": 2020,
    "cases": 84,
    "prison_rate": 0.5,
-   "expected": 0.538230928159689
+   "expected": 0.5382309281596889
   },
   {
    "year": 2021,
    "cases": 143,
    "prison_rate": 0.6573426573426573,
-   "expected": 0.6305304059202466
+   "expected": 0.6305304059202467
   },
   {
    "year": 2022,
    "cases": 154,
    "prison_rate": 0.564935064935065,
-   "expected": 0.6187495537046999
+   "expected": 0.6187495537047001
   },
   {
    "year": 2023,
    "cases": 131,
    "prison_rate": 0.549618320610687,
-   "expected": 0.6081847866152452
+   "expected": 0.6081847866152453
   },
   {
    "year": 2024,
@@ -89,7 +89,7 @@
    "offense": "Narcotics",
    "cases": 200,
    "prison_rate": 0.465,
-   "expected": 0.458955840213219,
+   "expected": 0.45895584021321895,
    "median_prison_months": 12.0
   },
   {
@@ -103,7 +103,7 @@
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 43,
    "prison_rate": 0.6511627906976745,
-   "expected": 0.5157385501098884,
+   "expected": 0.5157385501098886,
    "median_prison_months": 36.0
   },
   {
@@ -124,14 +124,14 @@
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 37,
    "prison_rate": 0.6216216216216216,
-   "expected": 0.6288077659868837,
+   "expected": 0.6288077659868835,
    "median_prison_months": 12.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 36,
    "prison_rate": 0.4444444444444444,
-   "expected": 0.4149948407870225,
+   "expected": 0.41499484078702253,
    "median_prison_months": 24.0
   },
   {
@@ -145,14 +145,14 @@
    "offense": "Aggravated Battery",
    "cases": 28,
    "prison_rate": 0.4642857142857143,
-   "expected": 0.5773633481595046,
+   "expected": 0.5773633481595045,
    "median_prison_months": 36.0
   },
   {
    "offense": "Escape - Failure to Return",
    "cases": 27,
    "prison_rate": 0.7407407407407407,
-   "expected": 0.7163337407218655,
+   "expected": 0.7163337407218654,
    "median_prison_months": 24.0
   },
   {
@@ -166,7 +166,7 @@
    "offense": "Residential Burglary",
    "cases": 21,
    "prison_rate": 0.5714285714285714,
-   "expected": 0.695025835406198,
+   "expected": 0.6950258354061981,
    "median_prison_months": 42.0
   },
   {
@@ -180,7 +180,7 @@
    "offense": "Armed Robbery",
    "cases": 18,
    "prison_rate": 0.8888888888888888,
-   "expected": 0.9218833950892125,
+   "expected": 0.9218833950892126,
    "median_prison_months": 96.0
   }
  ]

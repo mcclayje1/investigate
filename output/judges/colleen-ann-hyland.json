@@ -6,51 +6,51 @@
  "main_courthouse": "Bridgeview Courthouse",
  "prison_rate": 0.5400378310214375,
  "prison_rate_cmp": 0.5340537000654879,
- "expected_prison_rate": 0.5172754549677041,
- "prison_se": 0.007914598042960035,
+ "expected_prison_rate": 0.5172754549677043,
+ "prison_se": 0.007914598042960042,
  "cmp_cases": 3054,
  "median_prison_months": 24.0,
- "length_ratio": 1.018243712846033,
+ "length_ratio": 1.0182437128460329,
  "length_cases": 1579,
  "trial_share": 0.02080706179066835,
  "specialty_court_share": 0.004434589800443459,
- "prison_diff_pp": 1.6778245097783806,
- "prison_diff_ci95_pp": 1.551261216420167,
+ "prison_diff_pp": 1.6778245097783584,
+ "prison_diff_ci95_pp": 1.5512612164201682,
  "n_black": 1239.0,
  "n_white": 1323.0,
  "n_hispanic": 431.0,
- "black_white_gap_pp": 9.603315169589226,
- "hispanic_white_gap_pp": 0.8938575694213493,
+ "black_white_gap_pp": 9.603315169589214,
+ "hispanic_white_gap_pp": 0.8938575694213435,
  "bench_decisions": 110.0,
  "bench_acquittal_rate": 0.6727272727272727,
- "expected_bench_acquittal_rate": 0.5623092169441037,
+ "expected_bench_acquittal_rate": 0.5623092169441039,
  "slug": "colleen-ann-hyland",
  "published": true,
- "black_white_gap_vs_typical_pp": -3.459185576723108,
+ "black_white_gap_vs_typical_pp": -3.4591855767231383,
  "by_year": [
   {
    "year": 2011,
    "cases": 356,
    "prison_rate": 0.5337078651685393,
-   "expected": 0.6174254342905163
+   "expected": 0.6174254342905164
   },
   {
    "year": 2012,
    "cases": 346,
    "prison_rate": 0.4653179190751445,
-   "expected": 0.5391027427588393
+   "expected": 0.5391027427588385
   },
   {
    "year": 2013,
    "cases": 414,
    "prison_rate": 0.5072463768115942,
-   "expected": 0.5179297979916548
+   "expected": 0.517929797991655
   },
   {
    "year": 2014,
    "cases": 446,
    "prison_rate": 0.5246636771300448,
-   "expected": 0.5419030803782262
+   "expected": 0.5419030803782265
   },
   {
    "year": 2015,
@@ -62,31 +62,31 @@
    "year": 2016,
    "cases": 353,
    "prison_rate": 0.5722379603399433,
-   "expected": 0.4958191792939478
+   "expected": 0.49581917929394764
   },
   {
    "year": 2017,
    "cases": 264,
    "prison_rate": 0.6098484848484849,
-   "expected": 0.47579788898107034
+   "expected": 0.4757978889810702
   },
   {
    "year": 2018,
    "cases": 210,
    "prison_rate": 0.6523809523809524,
-   "expected": 0.4627410819844512
+   "expected": 0.46274108198445163
   },
   {
    "year": 2019,
    "cases": 230,
    "prison_rate": 0.6130434782608696,
-   "expected": 0.4759521111190798
+   "expected": 0.4759521111190797
   },
   {
    "year": 2020,
    "cases": 112,
    "prison_rate": 0.5446428571428571,
-   "expected": 0.48582273070422677
+   "expected": 0.4858227307042268
   },
   {
    "year": 2021,
@@ -100,63 +100,63 @@
    "offense": "Retail Theft",
    "cases": 598,
    "prison_rate": 0.6086956521739131,
-   "expected": 0.5486741225129668,
+   "expected": 0.5486741225129653,
    "median_prison_months": 24.0
   },
   {
    "offense": "Narcotics",
    "cases": 503,
    "prison_rate": 0.36381709741550694,
-   "expected": 0.4272333730480232,
+   "expected": 0.4272333730480241,
    "median_prison_months": 12.0
   },
   {
    "offense": "Burglary",
    "cases": 218,
    "prison_rate": 0.6330275229357798,
-   "expected": 0.6168696508436745,
+   "expected": 0.616869650843675,
    "median_prison_months": 48.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 213,
    "prison_rate": 0.596244131455399,
-   "expected": 0.47588370290540677,
+   "expected": 0.475883702905407,
    "median_prison_months": 36.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 212,
    "prison_rate": 0.6650943396226415,
-   "expected": 0.6685911042781841,
+   "expected": 0.6685911042781838,
    "median_prison_months": 12.0
   },
   {
    "offense": "Theft",
    "cases": 208,
    "prison_rate": 0.3125,
-   "expected": 0.3878126571760446,
+   "expected": 0.38781265717604485,
    "median_prison_months": 24.0
   },
   {
    "offense": "Residential Burglary",
    "cases": 152,
    "prison_rate": 0.6578947368421053,
-   "expected": 0.607770452754838,
+   "expected": 0.6077704527548385,
    "median_prison_months": 72.0
   },
   {
    "offense": "Forgery",
    "cases": 131,
    "prison_rate": 0.4122137404580153,
-   "expected": 0.27158378438908215,
+   "expected": 0.27158378438908226,
    "median_prison_months": 24.0
   },
   {
    "offense": "Identity Theft",
    "cases": 110,
    "prison_rate": 0.45454545454545453,
-   "expected": 0.44973375534123194,
+   "expected": 0.4497337553412319,
    "median_prison_months": 27.0
   },
   {
@@ -170,14 +170,14 @@
    "offense": "Other Offense",
    "cases": 73,
    "prison_rate": 0.4520547945205479,
-   "expected": 0.30110650152316826,
+   "expected": 0.30110650152316815,
    "median_prison_months": 18.0
   },
   {
    "offense": "Credit Card Cases",
    "cases": 72,
    "prison_rate": 0.4444444444444444,
-   "expected": 0.39399377855260204,
+   "expected": 0.3939937785526021,
    "median_prison_months": 24.0
   },
   {

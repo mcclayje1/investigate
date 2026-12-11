@@ -6,45 +6,45 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.7143746110765401,
  "prison_rate_cmp": 0.7158026233603998,
- "expected_prison_rate": 0.5916950551570124,
- "prison_se": 0.011368463858018147,
+ "expected_prison_rate": 0.5916950551570143,
+ "prison_se": 0.011368463858018128,
  "cmp_cases": 1601,
  "median_prison_months": 30.0,
- "length_ratio": 1.018868946469421,
+ "length_ratio": 1.0188689464694203,
  "length_cases": 1144,
  "trial_share": 0.02862476664592408,
  "specialty_court_share": 0.00809968847352025,
- "prison_diff_pp": 12.410756820338742,
- "prison_diff_ci95_pp": 2.2282189161715564,
+ "prison_diff_pp": 12.410756820338554,
+ "prison_diff_ci95_pp": 2.228218916171553,
  "n_black": 1233.0,
  "n_white": 112.0,
  "n_hispanic": 251.0,
- "black_white_gap_pp": 13.13891540626403,
+ "black_white_gap_pp": 13.138915406264069,
  "hispanic_white_gap_pp": -2.8248340700004824,
  "bench_decisions": 164.0,
  "bench_acquittal_rate": 0.7012195121951219,
  "expected_bench_acquittal_rate": 0.6337372173975677,
  "slug": "diane-gordon-cannon",
  "published": true,
- "black_white_gap_vs_typical_pp": 0.07641465995169483,
+ "black_white_gap_vs_typical_pp": 0.07641465995171615,
  "by_year": [
   {
    "year": 2011,
    "cases": 241,
    "prison_rate": 0.6597510373443983,
-   "expected": 0.579681293422047
+   "expected": 0.5796812934220471
   },
   {
    "year": 2012,
    "cases": 253,
    "prison_rate": 0.6640316205533597,
-   "expected": 0.5647652849951323
+   "expected": 0.5647652849951321
   },
   {
    "year": 2013,
    "cases": 232,
    "prison_rate": 0.7543103448275862,
-   "expected": 0.6416763375071814
+   "expected": 0.6416763375071813
   },
   {
    "year": 2014,
@@ -56,25 +56,25 @@
    "year": 2015,
    "cases": 151,
    "prison_rate": 0.7284768211920529,
-   "expected": 0.589636246558455
+   "expected": 0.5896362465584551
   },
   {
    "year": 2016,
    "cases": 230,
    "prison_rate": 0.7521739130434782,
-   "expected": 0.5854170120994454
+   "expected": 0.5854170120994464
   },
   {
    "year": 2017,
    "cases": 196,
    "prison_rate": 0.7755102040816326,
-   "expected": 0.6235711893140179
+   "expected": 0.6235711893140183
   },
   {
    "year": 2018,
    "cases": 163,
    "prison_rate": 0.7975460122699386,
-   "expected": 0.57032465612215
+   "expected": 0.5703246561221499
   },
   {
    "year": 2019,
@@ -100,49 +100,49 @@
    "offense": "Narcotics",
    "cases": 495,
    "prison_rate": 0.6666666666666666,
-   "expected": 0.522944036300578,
+   "expected": 0.5229440363005773,
    "median_prison_months": 24.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 188,
    "prison_rate": 0.7819148936170213,
-   "expected": 0.7734640829586459,
+   "expected": 0.773464082958646,
    "median_prison_months": 36.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 124,
    "prison_rate": 0.45161290322580644,
-   "expected": 0.33249929363749703,
+   "expected": 0.33249929363749714,
    "median_prison_months": 12.0
   },
   {
    "offense": "Burglary",
    "cases": 91,
    "prison_rate": 0.7582417582417582,
-   "expected": 0.6262239204951052,
+   "expected": 0.6262239204951051,
    "median_prison_months": 72.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 84,
    "prison_rate": 0.8333333333333334,
-   "expected": 0.579221825385613,
+   "expected": 0.5792218253856128,
    "median_prison_months": 12.0
   },
   {
    "offense": "Retail Theft",
    "cases": 62,
    "prison_rate": 0.7903225806451613,
-   "expected": 0.6296748916950047,
+   "expected": 0.6296748916950046,
    "median_prison_months": 18.0
   },
   {
    "offense": "Failure to Register as a Sex Offender",
    "cases": 61,
    "prison_rate": 0.8688524590163934,
-   "expected": 0.7326821102237341,
+   "expected": 0.7326821102237338,
    "median_prison_months": 36.0
   },
   {
@@ -156,14 +156,14 @@
    "offense": "Residential Burglary",
    "cases": 57,
    "prison_rate": 0.8421052631578947,
-   "expected": 0.6350329264789023,
+   "expected": 0.6350329264789021,
    "median_prison_months": 96.0
   },
   {
    "offense": "Escape - Failure to Return",
    "cases": 42,
    "prison_rate": 0.8571428571428571,
-   "expected": 0.6981732076898797,
+   "expected": 0.6981732076898796,
    "median_prison_months": 24.0
   },
   {
@@ -177,7 +177,7 @@
    "offense": "Aggravated Battery Police Officer",
    "cases": 37,
    "prison_rate": 0.6486486486486487,
-   "expected": 0.6386727203718354,
+   "expected": 0.6386727203718358,
    "median_prison_months": 36.0
   },
   {
@@ -191,14 +191,14 @@
    "offense": "Armed Robbery",
    "cases": 32,
    "prison_rate": 0.96875,
-   "expected": 0.9284219960842095,
+   "expected": 0.9284219960842093,
    "median_prison_months": 120.0
   },
   {
    "offense": "Sex Crimes",
    "cases": 25,
    "prison_rate": 0.84,
-   "expected": 0.8004858222056248,
+   "expected": 0.8004858222056249,
    "median_prison_months": 108.0
   }
  ]

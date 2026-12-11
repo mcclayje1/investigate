@@ -6,51 +6,51 @@
  "main_courthouse": "Maywood Courthouse",
  "prison_rate": 0.44437041972018654,
  "prison_rate_cmp": 0.44166666666666665,
- "expected_prison_rate": 0.43447620859018754,
- "prison_se": 0.010905139125102704,
+ "expected_prison_rate": 0.4344762085901875,
+ "prison_se": 0.010905139125102686,
  "cmp_cases": 1440,
  "median_prison_months": 48.0,
  "length_ratio": 1.0700821381466876,
  "length_cases": 618,
  "trial_share": 0.07928047968021319,
  "specialty_court_share": 0.01,
- "prison_diff_pp": 0.7190458076479112,
- "prison_diff_ci95_pp": 2.1374072685201297,
+ "prison_diff_pp": 0.7190458076479167,
+ "prison_diff_ci95_pp": 2.1374072685201266,
  "n_black": 580.0,
  "n_white": 357.0,
  "n_hispanic": 449.0,
- "black_white_gap_pp": 7.776195090188254,
- "hispanic_white_gap_pp": -13.590170216679251,
+ "black_white_gap_pp": 7.776195090188234,
+ "hispanic_white_gap_pp": -13.590170216679255,
  "bench_decisions": 199.0,
  "bench_acquittal_rate": 0.5778894472361809,
- "expected_bench_acquittal_rate": 0.5642410997169296,
+ "expected_bench_acquittal_rate": 0.5642410997169295,
  "slug": "noreen-valeria-love",
  "published": true,
- "black_white_gap_vs_typical_pp": -5.286305656124081,
+ "black_white_gap_vs_typical_pp": -5.286305656124118,
  "by_year": [
   {
    "year": 2011,
    "cases": 360,
    "prison_rate": 0.3972222222222222,
-   "expected": 0.4048865521562885
+   "expected": 0.4048865521562888
   },
   {
    "year": 2012,
    "cases": 397,
    "prison_rate": 0.47103274559193953,
-   "expected": 0.38966725662326673
+   "expected": 0.38966725662326646
   },
   {
    "year": 2013,
    "cases": 387,
    "prison_rate": 0.5167958656330749,
-   "expected": 0.4820992334488508
+   "expected": 0.4820992334488506
   },
   {
    "year": 2014,
    "cases": 356,
    "prison_rate": 0.38202247191011235,
-   "expected": 0.4623220110598641
+   "expected": 0.4623220110598638
   },
   {
    "year": 2015,
@@ -64,28 +64,28 @@
    "offense": "Narcotics",
    "cases": 196,
    "prison_rate": 0.4489795918367347,
-   "expected": 0.29928067049601575,
+   "expected": 0.2992806704960159,
    "median_prison_months": 48.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 194,
    "prison_rate": 0.19072164948453607,
-   "expected": 0.2311787081146635,
+   "expected": 0.23117870811466326,
    "median_prison_months": 36.0
   },
   {
    "offense": "Retail Theft",
    "cases": 148,
    "prison_rate": 0.5,
-   "expected": 0.5378921175395963,
+   "expected": 0.5378921175395968,
    "median_prison_months": 24.0
   },
   {
    "offense": "Burglary",
    "cases": 114,
    "prison_rate": 0.5263157894736842,
-   "expected": 0.43862395194610215,
+   "expected": 0.43862395194610276,
    "median_prison_months": 60.0
   },
   {
@@ -99,14 +99,14 @@
    "offense": "Residential Burglary",
    "cases": 94,
    "prison_rate": 0.5851063829787234,
-   "expected": 0.5866610556781197,
+   "expected": 0.58666105567812,
    "median_prison_months": 72.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 91,
    "prison_rate": 0.4175824175824176,
-   "expected": 0.4638459968289612,
+   "expected": 0.4638459968289613,
    "median_prison_months": 12.0
   },
   {
@@ -127,14 +127,14 @@
    "offense": "Aggravated Battery",
    "cases": 37,
    "prison_rate": 0.2702702702702703,
-   "expected": 0.27028919675978497,
+   "expected": 0.2702891967597849,
    "median_prison_months": 27.0
   },
   {
    "offense": "Sex Crimes",
    "cases": 36,
    "prison_rate": 0.4722222222222222,
-   "expected": 0.548138528138528,
+   "expected": 0.5481385281385281,
    "median_prison_months": 84.0
   },
   {
@@ -148,14 +148,14 @@
    "offense": "Criminal Damage to Property",
    "cases": 32,
    "prison_rate": 0.125,
-   "expected": 0.4385592901721932,
+   "expected": 0.43855929017219325,
    "median_prison_months": 19.5
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 32,
    "prison_rate": 0.46875,
-   "expected": 0.5080645161290324,
+   "expected": 0.5080645161290323,
    "median_prison_months": 72.0
   },
   {

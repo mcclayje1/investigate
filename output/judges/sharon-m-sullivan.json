@@ -6,57 +6,57 @@
  "main_courthouse": "Skokie Courthouse",
  "prison_rate": 0.5631713554987212,
  "prison_rate_cmp": 0.5605824232969319,
- "expected_prison_rate": 0.5382427634009291,
- "prison_se": 0.00987046094862949,
+ "expected_prison_rate": 0.5382427634009269,
+ "prison_se": 0.009870460948629489,
  "cmp_cases": 1923,
  "median_prison_months": 36.0,
  "length_ratio": 1.0085620871496062,
  "length_cases": 1065,
  "trial_share": 0.02404092071611253,
  "specialty_court_share": 0.0076726342710997444,
- "prison_diff_pp": 2.233965989600273,
- "prison_diff_ci95_pp": 1.9346103459313801,
+ "prison_diff_pp": 2.233965989600495,
+ "prison_diff_ci95_pp": 1.93461034593138,
  "n_black": 812.0,
  "n_white": 334.0,
  "n_hispanic": 748.0,
  "black_white_gap_pp": 17.483126381399753,
- "hispanic_white_gap_pp": 0.98913563716451,
+ "hispanic_white_gap_pp": 0.9891356371645079,
  "bench_decisions": 197.0,
  "bench_acquittal_rate": 0.7411167512690355,
  "expected_bench_acquittal_rate": 0.5953350519471937,
  "slug": "sharon-m-sullivan",
  "published": true,
- "black_white_gap_vs_typical_pp": 4.4206256350874185,
+ "black_white_gap_vs_typical_pp": 4.420625635087401,
  "by_year": [
   {
    "year": 2011,
    "cases": 445,
    "prison_rate": 0.5932584269662922,
-   "expected": 0.5862820476501209
+   "expected": 0.5862820476501203
   },
   {
    "year": 2012,
    "cases": 472,
    "prison_rate": 0.6186440677966102,
-   "expected": 0.5423363841337865
+   "expected": 0.5423363841337864
   },
   {
    "year": 2013,
    "cases": 441,
    "prison_rate": 0.6009070294784581,
-   "expected": 0.5488754178646528
+   "expected": 0.5488754178646521
   },
   {
    "year": 2014,
    "cases": 404,
    "prison_rate": 0.46782178217821785,
-   "expected": 0.4930191745414525
+   "expected": 0.49301917454145205
   },
   {
    "year": 2015,
    "cases": 193,
    "prison_rate": 0.47150259067357514,
-   "expected": 0.4892470719976436
+   "expected": 0.48924707199764367
   }
  ],
  "by_offense": [
@@ -64,42 +64,42 @@
    "offense": "Narcotics",
    "cases": 355,
    "prison_rate": 0.4788732394366197,
-   "expected": 0.48038654685896215,
+   "expected": 0.48038654685896165,
    "median_prison_months": 18.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 320,
    "prison_rate": 0.228125,
-   "expected": 0.20765961325409305,
+   "expected": 0.20765961325409243,
    "median_prison_months": 18.0
   },
   {
    "offense": "Retail Theft",
    "cases": 270,
    "prison_rate": 0.6851851851851852,
-   "expected": 0.6779466669286153,
+   "expected": 0.6779466669286159,
    "median_prison_months": 18.0
   },
   {
    "offense": "Burglary",
    "cases": 142,
    "prison_rate": 0.6619718309859155,
-   "expected": 0.6421932332279653,
+   "expected": 0.6421932332279645,
    "median_prison_months": 48.0
   },
   {
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 121,
    "prison_rate": 0.5454545454545454,
-   "expected": 0.5284310349786335,
+   "expected": 0.5284310349786333,
    "median_prison_months": 12.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 102,
    "prison_rate": 0.8137254901960784,
-   "expected": 0.7837802431852284,
+   "expected": 0.7837802431852283,
    "median_prison_months": 36.0
   },
   {
@@ -113,7 +113,7 @@
    "offense": "Robbery",
    "cases": 87,
    "prison_rate": 0.7931034482758621,
-   "expected": 0.62904732139477,
+   "expected": 0.6290473213947702,
    "median_prison_months": 36.0
   },
   {
@@ -127,7 +127,7 @@
    "offense": "Residential Burglary",
    "cases": 73,
    "prison_rate": 0.7671232876712328,
-   "expected": 0.7712096698327999,
+   "expected": 0.7712096698327995,
    "median_prison_months": 60.0
   },
   {
@@ -141,7 +141,7 @@
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 42,
    "prison_rate": 0.5952380952380952,
-   "expected": 0.5901535087719296,
+   "expected": 0.5901535087719298,
    "median_prison_months": 36.0
   },
   {
@@ -155,14 +155,14 @@
    "offense": "Aggravated Robbery",
    "cases": 30,
    "prison_rate": 0.7333333333333333,
-   "expected": 0.777022288056771,
+   "expected": 0.7770222880567708,
    "median_prison_months": 72.0
   },
   {
    "offense": "Other Offense",
    "cases": 25,
    "prison_rate": 0.44,
-   "expected": 0.5131296177891446,
+   "expected": 0.5131296177891448,
    "median_prison_months": 18.0
   }
  ]

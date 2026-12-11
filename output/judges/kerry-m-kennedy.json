@@ -6,27 +6,27 @@
  "main_courthouse": "Bridgeview Courthouse",
  "prison_rate": 0.46091094493541807,
  "prison_rate_cmp": 0.4626865671641791,
- "expected_prison_rate": 0.5495125631800037,
- "prison_se": 0.011563405894999552,
+ "expected_prison_rate": 0.5495125631800047,
+ "prison_se": 0.011563405894999547,
  "cmp_cases": 1407,
  "median_prison_months": 24.0,
  "length_ratio": 0.9733055523706838,
  "length_cases": 641,
  "trial_share": 0.007477906186267845,
  "specialty_court_share": 0.014295439074200136,
- "prison_diff_pp": -8.682599601582464,
- "prison_diff_ci95_pp": 2.266427555419912,
+ "prison_diff_pp": -8.682599601582563,
+ "prison_diff_ci95_pp": 2.266427555419911,
  "n_black": 609.0,
  "n_white": 596.0,
  "n_hispanic": 186.0,
- "black_white_gap_pp": 4.486697569622724,
- "hispanic_white_gap_pp": -7.452961155187465,
+ "black_white_gap_pp": 4.486697569622726,
+ "hispanic_white_gap_pp": -7.452961155187467,
  "bench_decisions": 37.0,
  "bench_acquittal_rate": 0.7567567567567568,
- "expected_bench_acquittal_rate": 0.6135863032765425,
+ "expected_bench_acquittal_rate": 0.6135863032765424,
  "slug": "kerry-m-kennedy",
  "published": true,
- "black_white_gap_vs_typical_pp": -8.575803176689611,
+ "black_white_gap_vs_typical_pp": -8.575803176689625,
  "by_year": [
   {
    "year": 2012,
@@ -44,31 +44,31 @@
    "year": 2015,
    "cases": 314,
    "prison_rate": 0.3980891719745223,
-   "expected": 0.5165017913428601
+   "expected": 0.5165017913428599
   },
   {
    "year": 2016,
    "cases": 341,
    "prison_rate": 0.4809384164222874,
-   "expected": 0.5913096847195601
+   "expected": 0.5913096847195608
   },
   {
    "year": 2017,
    "cases": 231,
    "prison_rate": 0.48917748917748916,
-   "expected": 0.5619551546175894
+   "expected": 0.5619551546175895
   },
   {
    "year": 2018,
    "cases": 185,
    "prison_rate": 0.4864864864864865,
-   "expected": 0.5890703752969952
+   "expected": 0.5890703752969949
   },
   {
    "year": 2019,
    "cases": 222,
    "prison_rate": 0.4369369369369369,
-   "expected": 0.5142660916138201
+   "expected": 0.51426609161382
   },
   {
    "year": 2020,
@@ -80,7 +80,7 @@
    "year": 2021,
    "cases": 47,
    "prison_rate": 0.5106382978723404,
-   "expected": 0.4651466144143788
+   "expected": 0.46514661441437866
   }
  ],
  "by_offense": [
@@ -88,14 +88,14 @@
    "offense": "Narcotics",
    "cases": 259,
    "prison_rate": 0.3667953667953668,
-   "expected": 0.4336234819975022,
+   "expected": 0.4336234819975021,
    "median_prison_months": 12.0
   },
   {
    "offense": "Retail Theft",
    "cases": 178,
    "prison_rate": 0.5112359550561798,
-   "expected": 0.6017194996135287,
+   "expected": 0.6017194996135289,
    "median_prison_months": 12.0
   },
   {
@@ -116,35 +116,35 @@
    "offense": "Aggravated DUI",
    "cases": 87,
    "prison_rate": 0.5402298850574713,
-   "expected": 0.5206288204434111,
+   "expected": 0.5206288204434109,
    "median_prison_months": 24.0
   },
   {
    "offense": "Theft",
    "cases": 85,
    "prison_rate": 0.27058823529411763,
-   "expected": 0.2419480871489853,
+   "expected": 0.24194808714898539,
    "median_prison_months": 24.0
   },
   {
    "offense": "Forgery",
    "cases": 69,
    "prison_rate": 0.17391304347826086,
-   "expected": 0.32645245604984907,
+   "expected": 0.326452456049849,
    "median_prison_months": 24.0
   },
   {
    "offense": "Identity Theft",
    "cases": 61,
    "prison_rate": 0.5573770491803278,
-   "expected": 0.4235832175487348,
+   "expected": 0.42358321754873474,
    "median_prison_months": 27.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 53,
    "prison_rate": 0.6226415094339622,
-   "expected": 0.8243810267304522,
+   "expected": 0.8243810267304521,
    "median_prison_months": 24.0
   },
   {
@@ -165,22 +165,22 @@
    "offense": "Credit Card Cases",
    "cases": 34,
    "prison_rate": 0.20588235294117646,
-   "expected": 0.43522408963585435,
+   "expected": 0.43522408963585446,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Other Offense",
+   "cases": 31,
+   "prison_rate": 0.3225806451612903,
+   "expected": 0.4184715821812596,
    "median_prison_months": 12.0
   },
   {
    "offense": "Aggravated Battery Police Officer",
    "cases": 31,
    "prison_rate": 0.4838709677419355,
-   "expected": 0.6153023070189488,
+   "expected": 0.6153023070189486,
    "median_prison_months": 36.0
-  },
-  {
-   "offense": "Other Offense",
-   "cases": 31,
-   "prison_rate": 0.3225806451612903,
-   "expected": 0.41847158218125957,
-   "median_prison_months": 12.0
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",

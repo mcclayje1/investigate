@@ -7,26 +7,26 @@
  "prison_rate": 0.5486725663716814,
  "prison_rate_cmp": 0.5463414634146342,
  "expected_prison_rate": 0.5807269894525283,
- "prison_se": 0.01295441608049198,
+ "prison_se": 0.012954416080491934,
  "cmp_cases": 1230,
  "median_prison_months": 24.0,
- "length_ratio": 0.9274020401003655,
+ "length_ratio": 0.9274020401003659,
  "length_cases": 670,
  "trial_share": 0.04746580852775543,
  "specialty_court_share": 0.004827031375703942,
  "prison_diff_pp": -3.438552603789413,
- "prison_diff_ci95_pp": 2.5390655517764276,
+ "prison_diff_ci95_pp": 2.539065551776419,
  "n_black": 986.0,
  "n_white": 55.0,
  "n_hispanic": 186.0,
- "black_white_gap_pp": 27.577313145823183,
- "hispanic_white_gap_pp": 15.219873012125204,
+ "black_white_gap_pp": 27.577313145823172,
+ "hispanic_white_gap_pp": 15.219873012125198,
  "bench_decisions": 102.0,
  "bench_acquittal_rate": 0.4411764705882353,
  "expected_bench_acquittal_rate": 0.5938316499361693,
  "slug": "steven-g-watkins",
  "published": true,
- "black_white_gap_vs_typical_pp": 14.514812399510848,
+ "black_white_gap_vs_typical_pp": 14.51481239951082,
  "by_year": [
   {
    "year": 2013,
@@ -50,7 +50,7 @@
    "year": 2018,
    "cases": 334,
    "prison_rate": 0.4161676646706587,
-   "expected": 0.5783003649334296
+   "expected": 0.5783003649334301
   },
   {
    "year": 2019,
@@ -74,7 +74,7 @@
    "year": 2022,
    "cases": 113,
    "prison_rate": 0.6371681415929203,
-   "expected": 0.5774154999231937
+   "expected": 0.577415499923194
   },
   {
    "year": 2023,
@@ -86,7 +86,7 @@
    "year": 2024,
    "cases": 103,
    "prison_rate": 0.6504854368932039,
-   "expected": 0.6071256474705968
+   "expected": 0.6071256474705969
   }
  ],
  "by_offense": [
@@ -94,28 +94,28 @@
    "offense": "Narcotics",
    "cases": 574,
    "prison_rate": 0.42160278745644597,
-   "expected": 0.5061058408870003,
+   "expected": 0.5061058408869997,
    "median_prison_months": 16.0
   },
   {
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 202,
    "prison_rate": 0.6435643564356436,
-   "expected": 0.6637222027823617,
+   "expected": 0.663722202782362,
    "median_prison_months": 24.0
   },
   {
    "offense": "Aggravated Battery Police Officer",
    "cases": 53,
    "prison_rate": 0.6981132075471698,
-   "expected": 0.6092003378202635,
+   "expected": 0.6092003378202637,
    "median_prison_months": 36.0
   },
   {
    "offense": "Escape - Failure to Return",
    "cases": 37,
    "prison_rate": 0.8108108108108109,
-   "expected": 0.7229167322971176,
+   "expected": 0.722916732297118,
    "median_prison_months": 24.0
   },
   {
@@ -129,22 +129,22 @@
    "offense": "Burglary",
    "cases": 33,
    "prison_rate": 0.5454545454545454,
-   "expected": 0.677629907699433,
+   "expected": 0.6776299076994331,
    "median_prison_months": 36.0
-  },
-  {
-   "offense": "Possession of Stolen Motor Vehicle",
-   "cases": 32,
-   "prison_rate": 0.59375,
-   "expected": 0.5509680100805151,
-   "median_prison_months": 48.0
   },
   {
    "offense": "Failure to Register as a Sex Offender",
    "cases": 32,
    "prison_rate": 0.65625,
-   "expected": 0.6005129492099894,
+   "expected": 0.6005129492099893,
    "median_prison_months": 30.0
+  },
+  {
+   "offense": "Possession of Stolen Motor Vehicle",
+   "cases": 32,
+   "prison_rate": 0.59375,
+   "expected": 0.550968010080515,
+   "median_prison_months": 48.0
   },
   {
    "offense": "Armed Robbery",
@@ -157,7 +157,7 @@
    "offense": "Driving With Suspended Or Revoked License",
    "cases": 23,
    "prison_rate": 0.6956521739130435,
-   "expected": 0.6243525000888536,
+   "expected": 0.6243525000888535,
    "median_prison_months": 12.0
   },
   {
@@ -192,7 +192,7 @@
    "offense": "Robbery",
    "cases": 16,
    "prison_rate": 0.625,
-   "expected": 0.6903387077150295,
+   "expected": 0.6903387077150296,
    "median_prison_months": 36.0
   }
  ]

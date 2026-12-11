@@ -7,26 +7,26 @@
  "prison_rate": 0.3982725527831094,
  "prison_rate_cmp": 0.3895705521472393,
  "expected_prison_rate": 0.4259575519418144,
- "prison_se": 0.01273257408867614,
+ "prison_se": 0.012732574088676145,
  "cmp_cases": 978,
  "median_prison_months": 36.0,
- "length_ratio": 0.9230495371257847,
+ "length_ratio": 0.9230495371257846,
  "length_cases": 359,
  "trial_share": 0.03934740882917467,
  "specialty_court_share": 0.03275529865125241,
  "prison_diff_pp": -3.6386999794575106,
- "prison_diff_ci95_pp": 2.4955845213805232,
+ "prison_diff_ci95_pp": 2.495584521380524,
  "n_black": 803.0,
  "n_white": 86.0,
  "n_hispanic": 77.0,
- "black_white_gap_pp": 16.053556020773062,
- "hispanic_white_gap_pp": 14.6774435938608,
+ "black_white_gap_pp": 16.053556020773065,
+ "hispanic_white_gap_pp": 14.677443593860803,
  "bench_decisions": 30.0,
  "bench_acquittal_rate": 0.4666666666666667,
  "expected_bench_acquittal_rate": 0.5781111207868305,
  "slug": "carl-b-boyd",
  "published": true,
- "black_white_gap_vs_typical_pp": 2.9910552744607273,
+ "black_white_gap_vs_typical_pp": 2.991055274460713,
  "by_year": [
   {
    "year": 2014,
@@ -50,13 +50,13 @@
    "year": 2018,
    "cases": 217,
    "prison_rate": 0.3317972350230415,
-   "expected": 0.41367992635191614
+   "expected": 0.4136799263519166
   },
   {
    "year": 2019,
    "cases": 181,
    "prison_rate": 0.3867403314917127,
-   "expected": 0.41280555241808536
+   "expected": 0.4128055524180855
   },
   {
    "year": 2020,
@@ -68,19 +68,19 @@
    "year": 2021,
    "cases": 86,
    "prison_rate": 0.43023255813953487,
-   "expected": 0.3987588699947127
+   "expected": 0.3987588699947128
   },
   {
    "year": 2022,
    "cases": 60,
    "prison_rate": 0.5166666666666667,
-   "expected": 0.5025240196513542
+   "expected": 0.5025240196513541
   },
   {
    "year": 2023,
    "cases": 123,
    "prison_rate": 0.4878048780487805,
-   "expected": 0.47272919192324775
+   "expected": 0.4727291919232478
   },
   {
    "year": 2024,
@@ -94,36 +94,29 @@
    "offense": "UUW - Unlawful Use of Weapon",
    "cases": 183,
    "prison_rate": 0.4644808743169399,
-   "expected": 0.44399645001595467,
+   "expected": 0.4439964500159546,
    "median_prison_months": 24.0
   },
   {
    "offense": "Narcotics",
    "cases": 109,
    "prison_rate": 0.25688073394495414,
-   "expected": 0.2546552018610946,
+   "expected": 0.2546552018610945,
    "median_prison_months": 12.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 65,
    "prison_rate": 0.2923076923076923,
-   "expected": 0.39381522527534496,
+   "expected": 0.39381522527534507,
    "median_prison_months": 12.0
   },
   {
    "offense": "Burglary",
    "cases": 58,
    "prison_rate": 0.3103448275862069,
-   "expected": 0.5099482348079009,
+   "expected": 0.509948234807901,
    "median_prison_months": 36.0
-  },
-  {
-   "offense": "Driving With Suspended Or Revoked License",
-   "cases": 46,
-   "prison_rate": 0.2826086956521739,
-   "expected": 0.43593685678154,
-   "median_prison_months": 12.0
   },
   {
    "offense": "Armed Robbery",
@@ -133,17 +126,24 @@
    "median_prison_months": 120.0
   },
   {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 46,
+   "prison_rate": 0.2826086956521739,
+   "expected": 0.43593685678153987,
+   "median_prison_months": 12.0
+  },
+  {
    "offense": "Residential Burglary",
    "cases": 45,
    "prison_rate": 0.5555555555555556,
-   "expected": 0.5593308434484904,
+   "expected": 0.5593308434484903,
    "median_prison_months": 48.0
   },
   {
    "offense": "Theft",
    "cases": 42,
    "prison_rate": 0.14285714285714285,
-   "expected": 0.16198034769463338,
+   "expected": 0.16198034769463343,
    "median_prison_months": 33.0
   },
   {
@@ -157,21 +157,21 @@
    "offense": "Aggravated Fleeing and Eluding",
    "cases": 38,
    "prison_rate": 0.34210526315789475,
-   "expected": 0.32329168195042557,
+   "expected": 0.3232916819504256,
    "median_prison_months": 12.0
   },
   {
    "offense": "Sex Crimes",
    "cases": 34,
    "prison_rate": 0.6764705882352942,
-   "expected": 0.7045698924731184,
+   "expected": 0.7045698924731183,
    "median_prison_months": 72.0
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 33,
    "prison_rate": 0.45454545454545453,
-   "expected": 0.4433857733450126,
+   "expected": 0.4433857733450125,
    "median_prison_months": 36.0
   },
   {
@@ -185,7 +185,7 @@
    "offense": "Forgery",
    "cases": 27,
    "prison_rate": 0.07407407407407407,
-   "expected": 0.2023655356988691,
+   "expected": 0.20236553569886911,
    "median_prison_months": 24.0
   },
   {

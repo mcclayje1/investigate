@@ -6,16 +6,16 @@
  "main_courthouse": "26TH Street",
  "prison_rate": 0.5210918114143921,
  "prison_rate_cmp": 0.518796992481203,
- "expected_prison_rate": 0.5613197413948804,
- "prison_se": 0.022213009532841544,
+ "expected_prison_rate": 0.5613197413948802,
+ "prison_se": 0.022213009532841547,
  "cmp_cases": 399,
  "median_prison_months": 31.5,
- "length_ratio": 0.9865272122493667,
+ "length_ratio": 0.9865272122493662,
  "length_cases": 204,
  "trial_share": 0.022332506203473945,
  "specialty_court_share": 0.01240694789081886,
- "prison_diff_pp": -4.252274891367735,
- "prison_diff_ci95_pp": 4.3537498684369424,
+ "prison_diff_pp": -4.252274891367714,
+ "prison_diff_ci95_pp": 4.353749868436943,
  "n_black": 331.0,
  "n_white": 17.0,
  "n_hispanic": 50.0,
@@ -32,7 +32,7 @@
    "year": 2019,
    "cases": 48,
    "prison_rate": 0.5208333333333334,
-   "expected": 0.5693692424488387
+   "expected": 0.5693692424488385
   },
   {
    "year": 2020,
@@ -44,25 +44,25 @@
    "year": 2021,
    "cases": 87,
    "prison_rate": 0.4942528735632184,
-   "expected": 0.6077531033125801
+   "expected": 0.6077531033125803
   },
   {
    "year": 2022,
    "cases": 91,
    "prison_rate": 0.4945054945054945,
-   "expected": 0.5859940371036793
+   "expected": 0.5859940371036794
   },
   {
    "year": 2023,
    "cases": 93,
    "prison_rate": 0.5806451612903226,
-   "expected": 0.5181270114673079
+   "expected": 0.518127011467308
   },
   {
    "year": 2024,
    "cases": 39,
    "prison_rate": 0.46153846153846156,
-   "expected": 0.5559018925279676
+   "expected": 0.5559018925279677
   }
  ],
  "by_offense": [
@@ -77,28 +77,35 @@
    "offense": "Narcotics",
    "cases": 107,
    "prison_rate": 0.3177570093457944,
-   "expected": 0.43036006169094815,
+   "expected": 0.4303600616909484,
    "median_prison_months": 12.0
   },
   {
    "offense": "Aggravated DUI",
    "cases": 21,
    "prison_rate": 0.42857142857142855,
-   "expected": 0.4137019471867321,
+   "expected": 0.41370194718673214,
    "median_prison_months": 18.0
   },
   {
    "offense": "Possession of Stolen Motor Vehicle",
    "cases": 20,
    "prison_rate": 0.65,
-   "expected": 0.6054689854168284,
+   "expected": 0.6054689854168285,
    "median_prison_months": 36.0
   },
   {
    "offense": "Aggravated Battery Police Officer",
    "cases": 16,
    "prison_rate": 0.4375,
-   "expected": 0.5117540741728358,
+   "expected": 0.5117540741728357,
+   "median_prison_months": 12.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 12,
+   "prison_rate": 0.5833333333333334,
+   "expected": 0.6336912495913026,
    "median_prison_months": 12.0
   },
   {
@@ -109,17 +116,10 @@
    "median_prison_months": 36.0
   },
   {
-   "offense": "Driving With Suspended Or Revoked License",
-   "cases": 12,
-   "prison_rate": 0.5833333333333334,
-   "expected": 0.6336912495913025,
-   "median_prison_months": 12.0
-  },
-  {
    "offense": "Sex Crimes",
    "cases": 9,
    "prison_rate": 0.8888888888888888,
-   "expected": 0.7474400871459694,
+   "expected": 0.7474400871459695,
    "median_prison_months": 60.0
   },
   {
@@ -140,15 +140,8 @@
    "offense": "Robbery",
    "cases": 6,
    "prison_rate": 0.5,
-   "expected": 0.6848220769789398,
+   "expected": 0.6848220769789397,
    "median_prison_months": 36.0
-  },
-  {
-   "offense": "Vehicular Hijacking",
-   "cases": 5,
-   "prison_rate": 1.0,
-   "expected": 0.9,
-   "median_prison_months": 72.0
   },
   {
    "offense": "Residential Burglary",
@@ -158,18 +151,25 @@
    "median_prison_months": 39.0
   },
   {
-   "offense": "Aggravated Robbery",
-   "cases": 5,
-   "prison_rate": 0.6,
-   "expected": 0.6213903743315508,
-   "median_prison_months": 156.0
-  },
-  {
    "offense": "Aggravated Fleeing and Eluding",
    "cases": 5,
    "prison_rate": 0.4,
    "expected": 0.5907412427336526,
    "median_prison_months": 22.0
+  },
+  {
+   "offense": "Vehicular Hijacking",
+   "cases": 5,
+   "prison_rate": 1.0,
+   "expected": 0.9,
+   "median_prison_months": 72.0
+  },
+  {
+   "offense": "Aggravated Robbery",
+   "cases": 5,
+   "prison_rate": 0.6,
+   "expected": 0.6213903743315508,
+   "median_prison_months": 156.0
   }
  ]
 }

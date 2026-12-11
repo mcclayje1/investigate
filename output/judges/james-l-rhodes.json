@@ -6,7 +6,7 @@
  "main_courthouse": "Markham Courthouse",
  "prison_rate": 0.37298387096774194,
  "prison_rate_cmp": 0.36885245901639346,
- "expected_prison_rate": 0.4698710171852202,
+ "expected_prison_rate": 0.4698710171852205,
  "prison_se": 0.019683170714923173,
  "cmp_cases": 488,
  "median_prison_months": 36.0,
@@ -14,31 +14,31 @@
  "length_cases": 175,
  "trial_share": 0.07459677419354839,
  "specialty_court_share": 0.004123711340206186,
- "prison_diff_pp": -10.10185581688267,
+ "prison_diff_pp": -10.101855816882704,
  "prison_diff_ci95_pp": 3.857901460124942,
  "n_black": 388.0,
  "n_white": 70.0,
  "n_hispanic": 27.0,
- "black_white_gap_pp": 24.63502876851232,
+ "black_white_gap_pp": 24.635028768512313,
  "hispanic_white_gap_pp": null,
  "bench_decisions": 83.0,
  "bench_acquittal_rate": 0.7228915662650602,
- "expected_bench_acquittal_rate": 0.5185001732213151,
+ "expected_bench_acquittal_rate": 0.518500173221315,
  "slug": "james-l-rhodes",
  "published": true,
- "black_white_gap_vs_typical_pp": 11.572528022199986,
+ "black_white_gap_vs_typical_pp": 11.572528022199961,
  "by_year": [
   {
    "year": 2011,
    "cases": 214,
    "prison_rate": 0.35514018691588783,
-   "expected": 0.4344293432965513
+   "expected": 0.43442934329655125
   },
   {
    "year": 2012,
    "cases": 242,
    "prison_rate": 0.371900826446281,
-   "expected": 0.48698251154440486
+   "expected": 0.4869825115444047
   },
   {
    "year": 2013,
@@ -70,7 +70,7 @@
    "offense": "Narcotics",
    "cases": 90,
    "prison_rate": 0.17777777777777778,
-   "expected": 0.29859983459101896,
+   "expected": 0.29859983459101885,
    "median_prison_months": 21.0
   },
   {
@@ -88,18 +88,18 @@
    "median_prison_months": 48.0
   },
   {
-   "offense": "Driving With Suspended Or Revoked License",
-   "cases": 35,
-   "prison_rate": 0.37142857142857144,
-   "expected": 0.45415756826407055,
-   "median_prison_months": 12.0
-  },
-  {
    "offense": "Burglary",
    "cases": 35,
    "prison_rate": 0.45714285714285713,
-   "expected": 0.4319638764613262,
+   "expected": 0.43196387646132617,
    "median_prison_months": 36.0
+  },
+  {
+   "offense": "Driving With Suspended Or Revoked License",
+   "cases": 35,
+   "prison_rate": 0.37142857142857144,
+   "expected": 0.4541575682640704,
+   "median_prison_months": 12.0
   },
   {
    "offense": "Theft",
@@ -112,7 +112,7 @@
    "offense": "Retail Theft",
    "cases": 27,
    "prison_rate": 0.4444444444444444,
-   "expected": 0.4101031231636187,
+   "expected": 0.4101031231636186,
    "median_prison_months": 24.0
   },
   {
@@ -147,29 +147,29 @@
    "offense": "Aggravated Fleeing and Eluding",
    "cases": 9,
    "prison_rate": 0.4444444444444444,
-   "expected": 0.4957719368113634,
+   "expected": 0.49577193681136333,
    "median_prison_months": 12.0
   },
   {
    "offense": "Forgery",
    "cases": 9,
    "prison_rate": 0.2222222222222222,
-   "expected": 0.24596774193548387,
+   "expected": 0.24596774193548385,
    "median_prison_months": 36.0
   },
   {
    "offense": "Robbery",
    "cases": 7,
    "prison_rate": 0.42857142857142855,
-   "expected": 0.5661957090528519,
+   "expected": 0.5661957090528518,
    "median_prison_months": 48.0
   },
   {
-   "offense": "Possession of Stolen Motor Vehicle",
+   "offense": "Aggravated Battery Police Officer",
    "cases": 7,
-   "prison_rate": 0.7142857142857143,
-   "expected": 0.3843984962406015,
-   "median_prison_months": 72.0
+   "prison_rate": 0.2857142857142857,
+   "expected": 0.25,
+   "median_prison_months": 30.0
   }
  ]
 }
