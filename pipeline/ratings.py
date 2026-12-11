@@ -29,7 +29,10 @@ OUT = ROOT / "output"
 CBA_PDFS = "https://www.chicagobar.org/common/Uploaded%20files/JEC%20PDFs/"
 SOURCES = [
     {"file": "isba_2022_general.pdf", "org": "ISBA", "election": "2022 General", "parser": "isba_pdf",
-     "url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf"},
+     "url": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Ratings.pdf",
+     # Link readers to ISBA's explanations, which state "recommended / not recommended for retention" for
+     # each judge; the ratings sheet only shows the ballot question with a Yes/No column, which reads like a result.
+     "link": "https://www.isba.org/sites/default/files/judicialevaluations/2022general/ISBA%202022%20General%20Election%20Cook%20Narratives.pdf"},
     {"file": "cba_2022_general_release.html", "org": "CBA", "election": "2022 General", "parser": "cba_2022_release",
      "url": "http://web.archive.org/web/20230607161637id_/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx",
      "link": "https://web.archive.org/web/20230607161637/https://www.chicagobar.org/chicagobar/CBA_TaggedContent/News_IItems/2022/JEC_Nov8.aspx"},
