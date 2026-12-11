@@ -1,0 +1,67 @@
+---
+import Base from "../layouts/Base.astro";
+import { allCorrections, publishedJudges } from "../lib/data";
+import { CORRECTIONS_EMAIL, CORRECTIONS_EMAIL_IS_PLACEHOLDER, REVIEW_DAYS, reportErrorHref } from "../lib/site";
+
+const corrections = allCorrections();
+const names = new Map(publishedJudges().map((j) => [j.slug, j.judge]));
+---
+<Base title="Corrections" description="How to report an error on the Cook County Judge Tracker, how we review correction requests, and a log of every correction we've made.">
+  <article class="prose">
+    <h1>Corrections</h1>
+    <p class="muted">We want every number on this site to be right. If you find a mistake, please tell us.</p>
+
+    {CORRECTIONS_EMAIL_IS_PLACEHOLDER && (
+      <p class="placeholder">Setup note: the corrections email address is a placeholder. Set <code>CORRECTIONS_EMAIL</code> in <code>site/src/lib/site.ts</code> before publishing.</p>
+    )}
+
+    <h2>How to report an error</h2>
+    <p>Email <a href={reportErrorHref("Correction request")}>{CORRECTIONS_EMAIL}</a>, or use the <strong>Report an error</strong> link on any judge's page, which fills in the page for you. Please include:</p>
+    <ul>
+      <li>the page and the specific number, rating or statement you believe is wrong;</li>
+      <li>what you believe is correct; and</li>
+      <li>how you know, such as a court record, an official document or a link to the original source.</li>
+    </ul>
+    <p>Judges, their staff, attorneys and members of the public are all welcome to write. Judges may also send context about their assignments, such as a specialty court call or a period away from a felony courtroom, which we'll consider adding to their page.</p>
+
+    <h2>What happens next</h2>
+    <ol>
+      <li>We acknowledge your request and review it within {REVIEW_DAYS} days.</li>
+      <li>We check the claim against the original source: the State's Attorney's data, the bar association's published rating, or court records.</li>
+      <li>If we made an error, we fix it and record the correction below and on the affected page, with the date and what changed. We don't quietly edit pages.</li>
+      <li>If the error is in the source data itself, we say so on the page and report it to the agency that publishes the data.</li>
+      <li>If we conclude the page is accurate, we reply explaining why, with the sources we relied on.</li>
+    </ol>
+
+    <h2>What we can and can't change</h2>
+    <p>We correct factual errors: wrong numbers, cases attributed to the wrong judge, ratings misattributed or misread, and mistakes in our method. We don't remove accurate information drawn from public records because a judge or anyone else disagrees with it, and we don't alter bar association ratings; disputes about a rating belong with the association that issued it.</p>
+
+    <h2>Correction log</h2>
+    {corrections.length === 0 ? (
+      <p class="muted">No corrections have been published yet.</p>
+    ) : (
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Page</th><th>What changed</th></tr></thead>
+          <tbody>
+            {corrections.map((c) => (
+              <tr>
+                <td class="nowrap">{c.date}</td>
+                <td>{c.slug
+                  ? <a href={`/judges/${c.slug}/`}>{names.get(c.slug) ?? c.slug}</a>
+                  : c.page ? <a href={c.page}>{c.page}</a> : "Site-wide"}</td>
+                <td>{c.summary}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
+  </article>
+</Base>
+<style>
+  .prose { max-width: 720px; }
+  .prose li { margin-bottom: 0.5rem; }
+  .placeholder { background: #fff6e0; border: 1px solid #f2c96b; border-radius: 8px; padding: 10px 14px; font-size: 0.9rem; }
+  .nowrap { white-space: nowrap; }
+</style>

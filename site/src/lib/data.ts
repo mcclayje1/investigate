@@ -128,3 +128,21 @@ export function ratingLabel(r: Rating): string {
   }
   return `${r.rating} as a candidate`;
 }
+
+// ---------- corrections log (site/src/data/corrections.json)
+import correctionsLog from "../data/corrections.json";
+
+export interface Correction {
+  date: string;        // YYYY-MM-DD the correction was published
+  slug?: string;       // judge page affected, if any
+  page?: string;       // or another page path, e.g. "/methodology/"
+  summary: string;     // what was wrong and what changed, in plain language
+}
+
+export function allCorrections(): Correction[] {
+  return [...(correctionsLog as Correction[])].sort((a, b) => b.date.localeCompare(a.date));
+}
+
+export function correctionsFor(slug: string): Correction[] {
+  return allCorrections().filter((c) => c.slug === slug);
+}

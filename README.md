@@ -25,6 +25,20 @@ npm run build      # static HTML in site/dist/
 
 Re-run `pipeline/build.py` and rebuild the site to refresh the numbers.
 
+## Corrections
+
+- Requests arrive by email at `CORRECTIONS_EMAIL` in `site/src/lib/site.ts`. **It's a placeholder
+  (`corrections@example.com`); set a real inbox before publishing.** The corrections page shows a
+  setup warning until you do.
+- To publish a correction, fix the data or code, then add an entry to `site/src/data/corrections.json`:
+
+  ```json
+  [{ "date": "2027-01-15", "slug": "mary-margaret-brosnahan", "summary": "What was wrong and what changed." }]
+  ```
+
+  Use `"page": "/methodology/"` instead of `slug` for a non-judge page. Entries appear in the log at
+  `/corrections/` and as a dated note at the top of the judge's page.
+
 ## Sources
 
 | Dataset | Portal id | Judge field | Coverage used |

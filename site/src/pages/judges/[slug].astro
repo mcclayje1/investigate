@@ -7,7 +7,8 @@ import SentenceMix from "../../components/SentenceMix.astro";
 import ClassTerms from "../../components/ClassTerms.astro";
 import CaseExplorer from "../../components/CaseExplorer.astro";
 import BarRatings from "../../components/BarRatings.astro";
-import { publishedJudges, judgeDetail, courthouse, prisonVerdict, DATA_END_YEAR, ratingsByElection } from "../../lib/data";
+import { publishedJudges, judgeDetail, courthouse, prisonVerdict, DATA_END_YEAR, ratingsByElection, correctionsFor } from "../../lib/data";
+import { reportErrorHref } from "../../lib/site";
 import { pct, pp, num, months, ratioPct } from "../../lib/format";
 
 export function getStaticPaths() {
@@ -19,6 +20,8 @@ const peers = publishedJudges();
 const c = courthouse(j.main_courthouse);
 const v = prisonVerdict(j);
 const ratingGroups = ratingsByElection(j.slug);
+const corrections = correctionsFor(j.slug);
+const reportHref = reportErrorHref(`Correction request: Judge ${j.judge}`, `/judges/${j.slug}/`);
 const recent = j.last_year >= DATA_END_YEAR;
 const diffAbs = j.prison_diff_pp == null ? null : Math.abs(j.prison_diff_pp).toFixed(1);
 const offenses = j.by_offense.filter((o) => o.cases >= 20);
@@ -38,7 +41,14 @@ const jsonLd = {
   <p class="crumbs small muted"><a href="/">Judges</a>{c && <> / <a href={`/courthouses/${c.slug}/`}>{c.short}</a></>}</p>
   <div class="title-row"><span class="title-icon"><Icon name="gavel" size={26} /></span><h1>Judge {j.judge}</h1></div>
   <p class="muted">Circuit Court of Cook County · {c ? c.name : "Courthouse unknown"} · Felony sentences {j.first_year}–{j.last_year}
-    {!recent && <> · <span class="pill">No sentences in the data after {j.last_year}</span></>}</p>
+    {!recent && <> · <span class="pill">No sentences in the data after {j.last_year}</span></>}
+    · <a class="report" href={reportHref}>Report an error</a></p>
+
+  {corrections.length > 0 && (
+    <div class="corrections">
+      {corrections.map((c) => <p><strong>Correction ({c.date}):</strong> {c.summary}</p>)}
+    </div>
+  )}
 
   <p class="summary">
     From {j.first_year} to {j.last_year}, Judge {j.judge} sentenced <strong>{num(j.cases)}</strong> felony defendants, and <strong>{pct(j.prison_rate)}</strong> were sent to prison.
@@ -131,6 +141,8 @@ const jsonLd = {
 
   <p class="callout">Most felony cases in Cook County end in plea agreements that prosecutors negotiate, so these figures describe outcomes in Judge {j.judge}'s courtroom, not only the judge's own choices. The data does not include defendants' criminal history, which strongly affects sentencing under Illinois law. <a href="/methodology/">Methodology and limitations</a>.</p>
 
+  <p class="small muted">See something wrong on this page? <a href={reportHref}>Report an error</a>. We review every request and log corrections publicly on our <a href="/corrections/">corrections page</a>.</p>
+
   {sameCourt.length > 0 && c && (
     <>
       <h2>Other judges at {c.short}</h2>
@@ -140,6 +152,10 @@ const jsonLd = {
 </Base>
 <style>
   .crumbs { margin-bottom: 8px; }
+  .report { white-space: nowrap; }
+  .corrections { background: #fff6e0; border: 1px solid #f2c96b; border-radius: 8px; padding: 10px 14px; margin: 16px 0 0; font-size: 0.9rem; }
+  .corrections p { margin: 0; }
+  .corrections p + p { margin-top: 6px; }
   .title-row { display: flex; align-items: center; gap: 14px; }
   .title-icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 12px; background: var(--surface-1); border: 1px solid var(--border); color: #555; flex: none; }
   .summary { font-size: 1.0625rem; max-width: 760px; margin: 20px 0 24px; }
